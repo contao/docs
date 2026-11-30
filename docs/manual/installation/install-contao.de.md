@@ -18,6 +18,9 @@ Managers](#installation-mit-dem-contao-manager) und zum anderen über die
 
 ## Installation mit dem Contao Manager
 
+Eine Schritt-für-Schritt-Anleitung für die ganze Installation mit Screenshots findest du im
+[Quickstart](../../installation/quickstart/).
+
 
 ### Contao Manager installieren
 
@@ -30,13 +33,13 @@ Bevor du Contao auf deinem Server installieren kannst, musst du den
 Nach der erfolgreichen Grundkonfiguration kann nun Contao installiert werden. Dazu wählst du die gewünschte Version 
 sowie die initiale Konfiguration aus und klickst auf die Schaltfläche »Installieren«. 
 
-![Contao per Contao Manager installieren]({{% asset "images/manual/installation/de/contao-per-contao-manager-installieren.png" %}}?classes=shadow)
+![Contao per Contao Manager installieren]({{% asset "images/manual/installation/de/contao-manager-setup.png" %}}?classes=shadow)
 
 Die Installation kann nun mehrere Minuten in Anspruch nehmen. Details zum Installationsprozess können durch Klick auf 
-folgendes Symbol ![Konsolenausgabe anzeigen/verstecken]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon) angezeigt 
+folgendes Symbol ![Konsolenausgabe anzeigen/verstecken]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon&lightbox=false) angezeigt 
 werden.
 
-![Contao wird installiert]({{% asset "images/manual/installation/de/contao-wird-installiert.png" %}}?classes=shadow)
+![Contao wird installiert]({{% asset "images/manual/installation/de/contao-manager-background-task.png" %}}?classes=shadow)
 
 
 ### Datenbanktabellen aktualisieren
