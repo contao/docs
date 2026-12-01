@@ -7,9 +7,11 @@ aliases:
 
 Since Contao 5 now uses Turbo and Stimulus for the backend, sometimes it might not be enough to register JS assets for the backend as described under [Adding Backend assets][AddingBackendAssets], especially when listening for the `DOMContentLoaded` event.
 
-In this case it might be necessary to add a custom Stimulus controller.
+Stimulus provides lifecycle callbacks for responding to these changes. Using it is optional, but it can help you manage
+initialization and cleanup as elements enter or leave the DOM.
 
 The following example assumes:
+
 - You're using [Webpack Encore][SymfonyWebpackEncore] for asset management.
 - You want to add code for a custom widget.
 
@@ -21,26 +23,12 @@ This guide is meant for bundle development.
 
 ```js
 // assets/controllers/my-custom-widget-controller.js
-import { Controller } from "@hotwired/stimulus";
+import { Controller } from '@hotwired/stimulus';
 
 export default class MyCustomWidgetController extends Controller {
     connect() {
-        // do your stuff
+        // Initialize your widget here
     }
-    
-    disconnect() {
-        this.#cleanup();
-    }
-    
-    beforeCache() {
-        this.#cleanup();
-    }
-    
-    #cleanup() {
-        // revert the markup before caching and when disconnecting
-    }
-    
-    
 }
 ```
 
@@ -48,23 +36,11 @@ export default class MyCustomWidgetController extends Controller {
 
 ```js
 // assets/backend.js
-import { Application } from "@hotwired/stimulus";
-import MyCustomWidgetController from "./controllers/my-custom-widget-controller";
+import { Application } from '@hotwired/stimulus';
+import MyCustomWidgetController from './controllers/my-custom-widget-controller';
 
 const application = Application.start();
-application.register("my-vendor-prefix--my-custom-widget", MyCustomWidgetController);
-
-// Call the beforeCache() function on all controllers implementing it. This
-// allows controllers to tear down things before the page gets put into cache.
-// Note that Stimulus' disconnect() function will not fire at this point and
-// thus cannot be used for this task.
-document.documentElement.addEventListener('turbo:before-cache', (e) => {
-    for (const controller of application.controllers) {
-        if ('function' === typeof controller.beforeCache) {
-            controller.beforeCache(e);
-        }
-    }
-});
+application.register('my-vendor-prefix--my-custom-widget', MyCustomWidgetController);
 ```
 
 ### Registering your Stimulus application
@@ -83,7 +59,8 @@ document.documentElement.addEventListener('turbo:before-cache', (e) => {
 
 Read more about developing Stimulus controllers [here][StimulusControllers].
 
-Regarding `#cleanup()` and `beforeCache()`, also check the notes on idempotency under [Turbo-compatible Stimulus controllers][StimulusBackend]
+If your controller modifies the DOM or needs cleanup, see [Turbo-compatible Stimulus controllers][StimulusBackend] for
+notes on idempotency, disconnecting and Turbo's cache.
 
 [AddingBackendAssets]: /guides/adding-back-end-assets
 [SymfonyWebpackEncore]: https://symfony.com/doc/current/frontend/encore
