@@ -29,10 +29,10 @@ This table only shows the options relevant to the core functionality of this wid
 ## Examples
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'jobTitles' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['jobTitles'] = [
     'inputType' => 'listWizard',
     'eval' => [
         'maxlength' => 32
@@ -43,8 +43,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'notnull' => false,
     ],
 
-],
-// …
+];
 ```
 
 ## Usage in Contao

@@ -32,8 +32,8 @@ This table only shows the options relevant to the core functionality of this wid
 If you simply want to select an option from a fixed set.
 
 ```php
-// …
-'example' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['example'] = [
     'label' => ['Example', 'Example radio buttons.'],
     'inputType' => 'radio',
     'options' => [
@@ -46,8 +46,7 @@ If you simply want to select an option from a fixed set.
         'length' => 8, // Must be large enough to store all possible values
         'default' => 'lorem',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -57,8 +56,8 @@ If you simply want to select an option from a fixed set.
 You can generate an options array from another table with the `foreignKey` property. 
 
 ```php
-// …
-'example' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['example'] = [
     'label' => ['Example', 'Example radio buttons.'],
     'inputType' => 'radio',
     'foreignKey' => 'tl_user.name', // Will use `name` as label, and the user `id` as value
@@ -67,8 +66,7 @@ You can generate an options array from another table with the `foreignKey` prope
         'unsigned' => true,
         'default' => 0,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}

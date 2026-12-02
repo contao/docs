@@ -25,8 +25,8 @@ This widget allows you to select one or more pages from the site structure.
 A single page picker.
 
 ```php
-// …
-'jumpTo' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['jumpTo'] = [
     'exclude' => true,
     'inputType' => 'pageTree',
     'foreignKey' => 'tl_page.title',
@@ -42,8 +42,7 @@ A single page picker.
         'type' => 'hasOne', 
         'load' => 'lazy',
     ],
-],
-// …
+];
 ```
 {{% /tab %}}
 
@@ -52,10 +51,10 @@ A single page picker.
 Allows you to select multiple pages and sort them afterwards.
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'pages' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['pages'] = [
     'exclude' => true,
     'inputType' => 'pageTree',
     'foreignKey' => 'tl_page.title',
@@ -73,8 +72,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'type' => 'hasMany', 
         'load' => 'lazy',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}

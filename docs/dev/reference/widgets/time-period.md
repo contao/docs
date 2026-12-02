@@ -27,10 +27,10 @@ Values are stored as a serialized array, so using blob is preferred.
 ## Example
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'time' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['time'] = [
     'inputType' => 'timePeriod',
     'options' => [
         's', 'm', 'h'
@@ -41,8 +41,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 ```yaml

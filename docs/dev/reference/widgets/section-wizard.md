@@ -22,10 +22,10 @@ This is the section wizard as used in the `tl_layout` DCA.
 
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// ...
-'modules' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['modules'] = [
     'search' => true,
     'inputType' => 'sectionWizard',
     'sql' => [
@@ -33,8 +33,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// ...
+];
 ```
 
 

@@ -26,8 +26,8 @@ This table only shows the options relevant to the core functionality of this wid
 ## Example
 
 ```php
-// …
-'serpPreview' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['serpPreview'] = [
     'inputType' => 'serpPreview',
     'eval' => [
         'title_tag_callback' => static fn (): string => '%s - Example Website',
@@ -35,8 +35,7 @@ This table only shows the options relevant to the core functionality of this wid
         'descriptionFields' => ['description', 'teaser'],
     ],
     'sql' => null,
-],
-// …
+];
 ```
 
 _Note:_ this hardcodes the format of the title tag, but ideally you would figure out the format of the title tag based

@@ -33,8 +33,8 @@ This table only shows the options relevant to the core functionality of this wid
 ## Example
 
 ```php
-// …
-'headline' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['headline'] = [
     'exclude' => true,
     'inputType' => 'inputUnit',
     'options' => ['h1', 'h2', 'h3', 'h4', 'h5', 'h6'],
@@ -48,7 +48,7 @@ This table only shows the options relevant to the core functionality of this wid
         'length' => 255,
         'default' => 'a:2:{s:5:"value";s:0:"";s:4:"unit";s:2:"h2";}',
     ],
-],
+];
 ```
 
 

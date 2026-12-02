@@ -51,16 +51,15 @@ Depending on the widget configuration, the widget persists different values to t
 If you simply want to toggle a property:
 
 ```php
-// …
-'myCheckbox' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['myCheckbox'] = [
     'label' => ['Checkbox', 'Help text'],
     'inputType' => 'checkbox',
     'sql' => [
         'type' => 'boolean',
         'default' => false,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -70,10 +69,10 @@ If you simply want to toggle a property:
 If you want the editor to select from a fixed set of properties, you may define them via the `options` field. The selected options will be stored as a serialized array, so make sure your database field can store enough data.
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'myCheckbox' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['myCheckbox'] = [
     'label' => ['Checkbox', 'Help text'], // Or a reference to the global language array
     'inputType' => 'checkbox',
     'options' => [
@@ -87,8 +86,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -98,10 +96,10 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
 You can also dynamically generate the options array to filter them as you wish. See the [options callback]({{% relref "reference/dca/callbacks#fields-field-options" %}}) for further examples.
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'myCheckbox' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['myCheckbox'] = [
     'label' => ['Checkbox', 'Help text'], // Or a reference to the global language array
     'inputType' => 'checkbox',
     'options_callback' => [
@@ -115,8 +113,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -126,8 +123,8 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
 You can generate an options array from another table with the `foreignKey` property. 
 
 ```php
-// …
-'myUsers' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['myUsers'] = [
     'label' => ['My Users', 'Help text'], // Or a reference to the global language array
     'inputType' => 'checkbox',
     'foreignKey' => 'tl_user.name', // Will use `name` as label, and the user `id` as value
@@ -136,8 +133,7 @@ You can generate an options array from another table with the `foreignKey` prope
         'notnull' => false,
         'default' => '',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}

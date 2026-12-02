@@ -65,8 +65,8 @@ class ContentImageSizeOptionsListener
 ## Example
 
 ```php
-// …
-'size' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['size'] = [
     'exclude' => true,
     'inputType' => 'imageSize',
     'reference' => &$GLOBALS['TL_LANG']['MSC'],
@@ -83,8 +83,7 @@ class ContentImageSizeOptionsListener
         'default' => '',
         'platformOptions' => ['collation' => 'ascii_bin'],
     ],
-],
-// …
+];
 ```
 
 

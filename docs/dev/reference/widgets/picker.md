@@ -48,8 +48,8 @@ a serialized array. Since you do not know the length in advance, a blob column i
 {{% tab title="News article" %}}
 
 ```php
-// …
-'myNewsReference' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['myNewsReference'] = [
     'label' => ['Referenced news', 'Help text'],
     'inputType' => 'picker',
     'sql' => [
@@ -62,8 +62,7 @@ a serialized array. Since you do not know the length in advance, a blob column i
         'load' => 'lazy',
         'table' => 'tl_news',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -71,10 +70,10 @@ a serialized array. Since you do not know the length in advance, a blob column i
 {{% tab title="Multiple content elements" %}}
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'myContentElements' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['myContentElements'] = [
     'label' => ['Referenced elements', 'Help text'],
     'inputType' => 'picker',
     'eval' => [
@@ -90,8 +89,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'load' => 'lazy',
         'table' => 'tl_content',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -104,10 +102,10 @@ If you use your own data container table with a custom driver, you will need to 
 cases it's enough to simply extend a `Contao\CoreBundle\Picker\AbstractTablePickerProvider` class:
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'myProducts' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['myProducts'] = [
     'label' => ['Referenced products', 'Help text'],
     'inputType' => 'picker',
     'eval' => [
@@ -123,8 +121,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'load' => 'lazy',
         'table' => 'tl_product',
     ],
-],
-// …
+];
 ```
 
 ```php
