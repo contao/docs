@@ -88,7 +88,7 @@ die Willkommensseite des Contao Managers sehen.
 ### Grundkonfiguration
 
 Bevor du nun Contao installierst, muss der Manager selbst konfiguriert werden. Lege dazu einen neuen Benutzer an, indem 
-du einen Benutzernamen vergibst und einen Passkey oder ein Passwort anlegst. Dieses Konto ist unabhängig von der späteren Contao Installation.
+du einen Benutzernamen vergibst und einen Passkey oder ein Passwort anlegst. Dieses Konto ist unabhängig von der späteren Contao-Installation.
 
 Der Contao Manager benötigt keine eigene Datenbank. Die Konfiguration des Contao Managers wird in der 
 `manager.json` und die Benutzerdaten in der `users.json` im Verzeichnis 

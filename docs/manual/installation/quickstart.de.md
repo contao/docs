@@ -126,7 +126,7 @@ Admin-Panel deines Hosting-Anbieters.
 ### Contao installieren
 
 13. Wähle auf der Seite **Contao-Installation** die Version. Bist du unsicher, lass **Contao 6.0 (Neuste)**
-    ausgewählt. Wähle **Contao 5.7 (Langzeit-Support)**, wenn du eine Version mit längerer Unterstützung möchtest.
+    ausgewählt. Wähle **Contao 5.7 (Langzeit-Support)**, wenn du eine Version mit längerer Unterstützung brauchst.
     Möchtest du eine fertige Beispiel-Website ansehen, setze den Haken bei **Beispiel-Webseite installieren**. Klicke
     dann auf **Installieren**.
 
