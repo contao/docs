@@ -44,25 +44,23 @@ Example:
 
 It is also possible to use simple tokens as case queries. This simple tokens are no longer written with `##` but with opening and closing brackets `{}`.
 
-Example for the Notification Center:
+Example for the opt-in text of the [Registration]({{% relref "user-modules.en.md#registration" %}}) frontend module. The
+example assumes that the `firstname` field is enabled:
 
-```
-Request for: ##form_origin##
-{if form_appointments != ""}
-   Appointment: ##form_appointments##
-{endif}
-
-{if form_formtype != "extended"}
-  Name: ##form_name##
-  Email: ##form_email##
-  Phone: ##form_phone##
+```text
+{if firstname != ""}
+Hello ##firstname##,
 {else}
-  First name: ##form_firstname##
-  Name: ##form_name##
-  Street: ##form_street##
-  Zip code: ##form_zipcode##
-  City: ##form_location##
+Hello,
 {endif}
+
+Thank you for registering on ##domain##.
+
+Please click on the following link to activate your account:
+
+##link##
+
+If you did not register, please ignore this email.
 ```
 
 Example for the newsletter module:
