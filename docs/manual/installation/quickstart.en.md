@@ -10,8 +10,7 @@ We assume here that you want to install either the latest version or the [Long T
 Contao Manager. This is the easiest and recommended way for beginners. Some hosting providers offer 1-click 
 installations. However, for the best user experience, we recommend using the Contao Manager or the console.
 
-This guide takes you step by step through the installation. You do not need any technical knowledge. It takes about
-15 minutes. Most of that time, your server works on its own.
+This guide takes you step by step through the installation.
 
 The [Contao Manager](../../installation/contao-manager/) is a small program that runs in your web browser. It
 downloads Contao, installs it and sets it up with a few clicks.

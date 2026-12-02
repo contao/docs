@@ -13,8 +13,7 @@ mit dem Contao Manager installieren willst. Das ist der einfachste und für Eins
 Einige Hosting-Anbieter bieten 1-Klick-Installationen an. Für das beste Nutzungserlebnis empfehlen wir jedoch, 
 bei der Installation von Contao den Contao Manager oder die Konsole zu verwenden.
 
-Diese Anleitung führt dich Schritt für Schritt durch die Installation. Du brauchst keine technischen Vorkenntnisse. Sie
-dauert etwa 15 Minuten. Die meiste Zeit arbeitet dein Server von allein.
+Diese Anleitung führt dich Schritt für Schritt durch die Installation.
 
 Der [Contao Manager](../../installation/contao-manager/) ist ein kleines Programm, das in deinem Webbrowser läuft.
 Er lädt Contao herunter, installiert es und richtet es mit wenigen Klicks ein.
