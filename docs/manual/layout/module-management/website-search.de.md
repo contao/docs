@@ -148,7 +148,7 @@ können. Dafür gibt es in Contao drei Lösungen:
 verweist, und bindest dieses in die Kopfzeile ein.
 
 2. Du erstellst ein Suchformular mit dem Formulargenerator. Diese Variante ist im Abschnitt 
-[Ein Suchformular erstellen](../../../formulargenerator/ein-suchformular-erstellen/), beschrieben.
+[Ein Suchformular erstellen]({{% relref "/form-generator/create-a-search-form" %}}), beschrieben.
 
 3. Du erstellst ein Suchformular mit dem Modul »Eigener HTML-Code«.
 

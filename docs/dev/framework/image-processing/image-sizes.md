@@ -251,7 +251,7 @@ foobar: Bild mit 1024 Pixel Breite
 
 ## Size Array
 
-The "size array" for the [legacy `Controller::addImageToTemplate`][Legacy] function, the [image and picture factory][Factory] 
+The "size array" for the [image and picture factory][Factory] 
 as well as the [image studio][Studio] can have different formats in Contao. The basic version is `[width, height, mode]` 
 where width and height are integers and the mode is one of the `ResizeConfiguration::MODE_*` constants (`crop`, `box` or 
 `proportional`).
@@ -290,6 +290,5 @@ $size = [0, 0, '_example'];
 
 [ConfigReference]: /reference/config/#contao-bundle-configuration
 [SizeConfiguration]: /framework/image-processing/image-sizes/#size-configuration
-[Legacy]: /framework/image-processing/legacy/
 [Factory]: /framework/image-processing/image-picture-factory/
 [Studio]: /framework/image-processing/image-studio/

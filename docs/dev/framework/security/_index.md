@@ -342,6 +342,5 @@ Instead of extending Contao's own permissions system you are also free to implem
 [RequestScope]: /framework/routing/#request-scope
 [SymfonyVoters]: https://symfony.com/doc/5.x/security/voters.html
 [SecurityHelperService]: /reference/services/#security-helper
-[PermissionsReference]: /reference/permissions/
 [BackEndRouteGuide]: /guides/back-end-routes/
 [SymfonyAuthenticator]: https://symfony.com/doc/6.4/security/custom_authenticator.html
