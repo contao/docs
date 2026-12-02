@@ -4,7 +4,7 @@ description: Renders an expandable list of keys and values.
 ---
 
 {{% notice "note" %}}
-This widget has been deprecated in Contao **5.7** in favor of the `Row Wizard` widget.
+This widget has been deprecated in Contao **5.7** in favor of the [_Row Wizard_]({{% relref "row-wizard" %}}) widget.
 {{% /notice %}}
 
 This widget allows you to enter multiple "key & value" (or "value & label") combinations. It allows you to copy and 
@@ -18,8 +18,8 @@ delete individual entries as well as re-arrange the order of the entries.
 This table only shows the options relevant to the core functionality of this widget. See the DCA reference for a 
 [full field reference][FieldsReference].
 
-| Key               | Value                       |
-|-------------------|-----------------------------|---
+| Key               | Value                       | Description
+|-------------------|-----------------------------|------------
 | `inputType`       | `keyValueWizard` (string)   |
 | `eval.maxlength`  | `integer`                   | Maximum number of characters that are allowed in the individual input fields.
 | `eval.keyLabel`   | `string`                    | The label for the "key" column of the wizard.

@@ -13,12 +13,12 @@ search:
 disableLanguageSwitch: true
 documentation_label: Documentation
 disableInlineCopyToClipBoard: true
-currentContaoVersion: '5.6'
-currentReleaseCandidate: '5.7'
+currentContaoVersion: '6.0'
+currentReleaseCandidate: '6.0'
 disableLandingPageButton: true
 banner:
   show: false
-  url: https://to.contao.org/conference
+  url: https://to.contao.org/summit
 hideAuthorName: true
 hideAuthorEmail: true
 hideAuthorDate: true
