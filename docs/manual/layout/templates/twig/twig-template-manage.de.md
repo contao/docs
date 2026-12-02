@@ -67,7 +67,7 @@ Möglichkeiten zur Anpassung von Templates sehr flexibel.
 
 ## Themespezifische Templates
 
-Im [Theme-Manager](../../../theme-manager/themes-verwalten) kannst du einen vorhandenen Unterordner mit einem Theme
+Im [Theme-Manager]({{% relref "/layout/theme-manager/manage-themes" %}}) kannst du einen vorhandenen Unterordner mit einem Theme
 verknüpfen. Das ist der **Theme-Ordner**.
 
 {{% notice warning %}}
@@ -78,12 +78,12 @@ Unterstriche enthalten.
 
 Templates im Theme-Ordner sind **themespezifische Templates**. Sie sind in Bezug
 auf ihre Behandlung etwas Besonderes, denn sie sind zwar am spezifischsten, aber dennoch nicht Teil der
-[Template-Hierarchie](../wiederverwendung/#templatehierarchie). Erst zur Laufzeit wird entschieden, ob ein
+[Template-Hierarchie]({{% relref "/layout/templates/twig/twig-template-reuse#templatehierarchie" %}}). Erst zur Laufzeit wird entschieden, ob ein
 themespezifisches Template verwendet wird.
 
 {{% notice info %}}
 Du kannst mit themespezifischen Templates grundsätzlich nur Templates anpassen, die als globale Templates in der
-[Template-Hierarchie](../wiederverwendung/#templatehierarchie) vorhanden sind.
+[Template-Hierarchie]({{% relref "/layout/templates/twig/twig-template-reuse#templatehierarchie" %}}) vorhanden sind.
 {{% /notice %}}
 
 Für die neuen Twig-Templates muss innerhalb des Theme-Ordners die gleiche Ordnerstruktur für die Templates eingehalten

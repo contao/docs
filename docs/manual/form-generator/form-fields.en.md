@@ -143,7 +143,7 @@ for e-mail addresses.
 **Maximum input length**: Here you can specify the maximum number of characters that can be entered in the text field.
 
 **Keyboard shortcut**: A keyboard shortcut allows a visitor to jump directly to a certain input field by pressing the 
-`[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number ([see backend keyboard shortcuts](/en/administration-area/call-and-structure-of-the-backend/)).
+`[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number ([see backend keyboard shortcuts]({{% relref "/administration-area/accessing-and-structure-of-the-backend" %}})).
 
 **Tab-Index:** Here you can determine the position of the form field within the tab order.
 
@@ -251,7 +251,7 @@ dimensions of the field via CSS.
 **Maximum input length**: Here you can specify the maximum number of characters that can be entered in the text field.
 
 **Keyboard shortcut**: A keyboard shortcut allows a visitor to jump directly to a certain input field by pressing the 
-`[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number ([see backend keyboard shortcuts](/en/administration-area/call-and-structure-of-the-backend/)).
+`[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number ([see backend keyboard shortcuts]({{% relref "/administration-area/accessing-and-structure-of-the-backend" %}})).
 
 **Tab Index:** Here you can determine the position of the form field within the tab order.
 
@@ -308,7 +308,7 @@ make a line a group heading, select the Group option.
 
 **Keyboard shortcut**: A keyboard shortcut allows a visitor to jump directly to a certain input field by pressing the 
 `[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number 
-([see backend keyboard shortcuts](/en/administration-area/call-and-structure-of-the-backend/)).
+([see backend keyboard shortcuts]({{% relref "/administration-area/accessing-and-structure-of-the-backend" %}})).
 
 **Tab Index:** Here you can determine the position of the form field within the tab order.
 
@@ -502,7 +502,7 @@ If you select this option, existing files are preserved, and new files are given
 
 **Keyboard shortcut**: A keyboard shortcut allows a visitor to jump directly to a certain input field by pressing the 
 `[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number 
-([see backend keyboard shortcuts](/en/administration-area/call-and-structure-of-the-backend/)).
+([see backend keyboard shortcuts]({{% relref "/administration-area/accessing-and-structure-of-the-backend" %}})).
 
 **Tab index:** Here you can determine the position of the form field within the tab order.
 
@@ -549,7 +549,7 @@ The `Range Slider` form field adds a field to the form for selecting a value or 
 
 **Keyboard shortcut**: A keyboard shortcut allows a visitor to jump directly to a certain input field by pressing the
 `[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number
-([see backend keyboard shortcuts](/en/administration-area/call-and-structure-of-the-backend/)).
+([see backend keyboard shortcuts]({{% relref "/administration-area/accessing-and-structure-of-the-backend" %}})).
 
 **Tab index:** Here you can determine the position of the form field within the tab order.
 
@@ -636,7 +636,7 @@ form data will not be lost under any circumstances.
 **CSS class:** Here you can enter one or more classes.
 
 **Keyboard shortcut**: A keyboard shortcut allows a visitor to jump directly to a certain input field by pressing the 
-`[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number ([see backend keyboard shortcuts](/en/administration-area/call-and-structure-of-the-backend/)).
+`[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number ([see backend keyboard shortcuts]({{% relref "/administration-area/accessing-and-structure-of-the-backend" %}})).
 
 **Tab Index:** Here you can determine the position of the form field within the tab order.
 
@@ -693,7 +693,7 @@ or an image button.
 **CSS class**: Here you can enter one or more CSS classes.
 
 **Keyboard shortcut**: A keyboard shortcut allows a visitor to jump directly to a certain input field by pressing the 
-`[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number ([see backend keyboard shortcuts](/en/administration-area/call-and-structure-of-the-backend/)).
+`[Alt]` or `[Strg]` key in connection with the shortcut key, e.g. a number ([see backend keyboard shortcuts]({{% relref "/administration-area/accessing-and-structure-of-the-backend" %}})).
 
 **Tab Index:** Here you can determine the position of the form field within the tab order.
 

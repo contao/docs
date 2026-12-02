@@ -182,7 +182,7 @@ rights will be inherited from a parent page.
 **Access rights**: Here you assign the rights to the individual access levels.
 
 For more information on the permissions system and the configuration of users and user groups, see the
-[system settings](/en/system/settings/) page.
+[system settings]({{% relref "/system/settings" %}}) page.
 
 
 ## Expert settings
@@ -216,7 +216,7 @@ settings, you can also disable the search function completely.
 The **Do not search** checkbox has been replaced by the **Search indexer** selection list in Contao **5.6**.
 {{% /notice %}}
 
-{{< version-tag "5.6" >}} **Search indexer:** Here you can specify whether the page should be included or excluded from the internal [website search](/en/layout/module-management/website-search/). By default, the setting of the metadata robots tag is observed and used. If necessary, this behavior can be adjusted per page:
+{{< version-tag "5.6" >}} **Search indexer:** Here you can specify whether the page should be included or excluded from the internal [website search]({{% relref "/layout/module-management/website-search" %}}). By default, the setting of the metadata robots tag is observed and used. If necessary, this behavior can be adjusted per page:
 
 - **Default (-):** Indexing according to the setting of the metadata robots tag.
 - **Always index:** Include the page, even if it has the robots tag *noindex*.
@@ -225,7 +225,7 @@ The **Do not search** checkbox has been replaced by the **Search indexer** selec
 
 ## Keyboard navigation
 
-From section [Back end shortcuts](/de/administrationsbereich/backend-tastaturkuerzel/) you already know that Contao
+From section [Back end shortcuts]({{% relref path="/administration-area/back-end-keyboard-shortcuts" lang="de" %}}) you already know that Contao
 supports navigation using shortcuts. This not only has a positive effect on accessibility but also speeds up the
 workflow. For this reason, the feature is also available in the front end and each page can optionally be provided with
 a keyboard shortcut and a tab index.

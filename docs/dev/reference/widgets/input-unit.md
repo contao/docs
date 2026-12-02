@@ -59,6 +59,6 @@ used in the deprecated style manager and for the deprecated margin options of co
 were things like `px`, `em`, `rem`, etc.
 
 
-[FieldsReference]: /reference/dca/fields
-[OptionsCallback]: /reference/dca/callbacks#fields-field-options
-[TextWidget]: /reference/widgets/text
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}
+[OptionsCallback]: {{% relref "/reference/dca/callbacks#fields-field-options" %}}
+[TextWidget]: {{% relref "/reference/widgets/text" %}}

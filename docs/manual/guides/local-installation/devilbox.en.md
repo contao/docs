@@ -40,7 +40,7 @@ The individual steps (especially for the entries `NEW_UID` and` NEW_GID`) are we
 For Contao itself, the other entries should be set to something like this:
 
 - `HTTPD_DOCROOT_DIR=DOCUMENT-ROOT` (DOCUMENT-ROOT = `public` (until and with Contao 4.11 `web`), also see 
-[hosting-configuration](   https://docs.contao.org/manual/en/installation/system-requirements/#hosting-configuration)   
+[hosting-configuration](   {{% relref "/installation/system-requirements#hosting-configuration" %}})   
 - `HTTPD_SERVER=apache-2.4`
 - `PHP_SERVER=8.2`
 - `MYSQL_SERVER=mariadb-10.3`

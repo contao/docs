@@ -19,8 +19,8 @@ Der Editor ist für Contao bereits vorkonfiguriert, aber eine individuelle Konfi
 Deine individuelle Konfiguration erfolgt über das Template `be_tinyMCE.html5`. Hier findest du die von Contao gesetzte
 Konfiguration vor und kannst die Angaben updatesicher anpassen.
 
-Erstelle über den [Navigationsbereich](../../administrationsbereich/aufruf-und-aufbau-des-backends/#der-navigationsbereich) 
-»Layout« unter »Templates« ein neues [Template](../../theme-manager/templates-verwalten). 
+Erstelle über den [Navigationsbereich]({{% relref "/administration-area/accessing-and-structure-of-the-backend#der-navigationsbereich" %}}) 
+»Layout« unter »Templates« ein neues [Template]({{% relref "/layout/templates" %}}). 
 Wähle über `Original-Template` das Template `be_tinyMCE.html5` aus und gebe als `Zielverzeichnis` das Hauptverzeichnis an. 
 
 {{% notice info %}}
@@ -30,7 +30,7 @@ Template nur dort findet. Alle Zeilen innerhalb von `<script>...</script>` bis a
 {{% /notice %}}
 
 {{% notice tip %}}
-Es kann auch [Template Vererbung](../../layout/templates/php/vererbung/) benutzt werden, um nur Teile
+Es kann auch [Template Vererbung]({{% relref "/layout/templates/php/template-inheritance" %}}) benutzt werden, um nur Teile
 des Standard `be_tinyMCE` Templates nach den eigenen Bedürfnissen anzupassen.
 {{% /notice %}}
 
@@ -83,17 +83,17 @@ Template löschen. Es wird dann wieder die Contao-Standardkonfiguration des Edit
 
 ### Die TinyMCE »extended_valid_elements« Definition
 
-Im Bereich »`Einstellungen > Sicherheitseinstellungen`« kannst du [Erlaubte HTML-Tags](/de/system/einstellungen/#sicherheitseinstellungen) definieren. Es kann vorkommen, dass diese Angaben allein nicht ausreichen. 
+Im Bereich »`Einstellungen > Sicherheitseinstellungen`« kannst du [Erlaubte HTML-Tags]({{% relref "/system/settings#sicherheitseinstellungen" %}}) definieren. Es kann vorkommen, dass diese Angaben allein nicht ausreichen. 
 
 Falls du beispielsweise mit verfügbaren »Font-Awesome« das [Contao-Logo](https://fontawesome.com/icons/contao?s=&f=brands) in einem 
-[Inhaltselement](/de/artikelverwaltung/inhaltselemente/) vom Typ »Aufzählung« wie folgt einsetzt, werden deine 
+[Inhaltselement]({{% relref "/article-management/content-elements" %}}) vom Typ »Aufzählung« wie folgt einsetzt, werden deine 
 Angaben nach dem »Speichern« nicht übernommen.
 
 ```html
 <i class="fa fa-contao" aria-hidden="true">Contao Logo</i>
 ```
 
-Auch wenn das HTML-Element `<i>` bereits im Bereich [Erlaubte HTML-Tags](/de/system/einstellungen/#sicherheitseinstellungen) 
+Auch wenn das HTML-Element `<i>` bereits im Bereich [Erlaubte HTML-Tags]({{% relref "/system/settings#sicherheitseinstellungen" %}}) 
 berücksichtigt wird, musst du dies zusätzlich für den TinyMCE freigeben. Ergänze hierzu im Template die Zeile 
 beginnend mit »extended_valid_elements«:
 

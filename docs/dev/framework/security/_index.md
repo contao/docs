@@ -319,7 +319,7 @@ class BackendController
 
 {{% notice info %}}
 We do not need to check whether a user is logged in this case, since the Contao firewall automatically checks this
-for this controller with the configured routing parameters (see also the [back end route guide](/guides/back-end-routes/)).
+for this controller with the configured routing parameters (see also the [back end route guide]({{% relref "/guides/back-end-routes" %}})).
 {{% /notice %}}
 
 {{% notice tip %}}
@@ -334,13 +334,13 @@ Instead of extending Contao's own permissions system you are also free to implem
 [SymfonyAuthenticationListener]: https://github.com/symfony/symfony/blob/5.4/src/Symfony/Component/Security/Http/Firewall/AbstractAuthenticationListener.php
 [SymfonyUserProvider]: https://symfony.com/doc/5.x/security/user_provider.html
 [SymfonyAccessControl]: https://symfony.com/doc/5.x/security/access_control.html
-[ContaoConfiguration]: /getting-started/initial-setup/symfony-application/contao-4.9/#configure-your-contao-installation
+[ContaoConfiguration]: {{% relref "/getting-started/initial-setup/symfony-application/contao-5.3#configure-your-contao-installation" %}}
 [ContaoSecurityYaml]: https://github.com/contao/contao/tree/HEAD/manager-bundle/skeleton/config/security.yaml
 [SymfonyFormLogin]: https://symfony.com/doc/5.x/security/form_login.html
 [SymfonyUserChecker]: https://symfony.com/doc/5.x/security/user_checkers.html
 [SymfonyRequestMatcherService]: https://symfony.com/doc/5.x/security/firewall_restriction.html#restricting-by-service
-[RequestScope]: /framework/routing/#request-scope
+[RequestScope]: {{% relref "/framework/routing#request-scope" %}}
 [SymfonyVoters]: https://symfony.com/doc/5.x/security/voters.html
-[SecurityHelperService]: /reference/services/#security-helper
-[BackEndRouteGuide]: /guides/back-end-routes/
+[SecurityHelperService]: {{% relref "/reference/services#security-helper" %}}
+[BackEndRouteGuide]: {{% relref "/guides/back-end-routes" %}}
 [SymfonyAuthenticator]: https://symfony.com/doc/6.4/security/custom_authenticator.html

@@ -49,7 +49,7 @@ There you can also see under which conditions the spacing is set:
 - Margin for all elements within `mod_article` if they contain a class starting with `ce_` or `mod_`.
 - No margin for `mod_article` with additional `grid` designation.
 
-The Contao grid can be integrated via your [page layout](/en/layout/theme-manager/manage-page-layouts/) in 
+The Contao grid can be integrated via your [page layout]({{% relref "/layout/theme-manager/manage-page-layouts" %}}) in 
 the section **CSS framework** &gt; *12-column grid*.
 
 For "2-column" display of two content elements of type "text" you can enter the CSS class `grid6` in the 
@@ -59,7 +59,7 @@ and below 768 pixels in "1 column".
 {{% notice info %}}
 The old Contao grid works with the above restrictions. However, it is recommended to use a current grid solution. 
 Alternatively, there are [numerous extensions](https://extensions.contao.org/?q=grid) available for 
-simple [installation](/en/installation/install-extensions/).
+simple [installation]({{% relref "/installation/install-extensions" %}}).
 {{% /notice %}}
 
 
@@ -68,8 +68,8 @@ simple [installation](/en/installation/install-extensions/).
 You are not restricted to the use of the »Contao-Grid«. With the 
 »[CSS Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)« you can implement appropriate 
 representations at any time using your own CSS specifications. Let's assume you need two or more content elements 
-of the type »[Text](/en/article-management/content-elements/#text)« in 
-an »[article](/en/article-management/articles/)« and you want to split them into two columns.
+of the type »[Text]({{% relref "/article-management/content-elements#text" %}})« in 
+an »[article]({{% relref "/article-management/articles" %}})« and you want to split them into two columns.
 
 For the grid definition you always need an enclosing HTML container. This is already available in the form of the article. 
 The content elements are listed below each other in the article, in the respective order. 
@@ -101,7 +101,7 @@ content elements of type »Text«. With the following specifications you can rea
 {{< /tabs >}}
 
 If you want to set a grid only specifically within individual areas of an article, you can realize the enclosing 
-HTML containers with the content element of the type »[HTML](/en/article-management/content-elements/#html)«. Create 
+HTML containers with the content element of the type »[HTML]({{% relref "/article-management/content-elements#html" %}})«. Create 
 two content elements with the specifications »&lt;div class="mygrid"&gt;« and »&lt;/div&gt;«. Your text elements must then be 
 located within these two content elements of type »HTML«.
 

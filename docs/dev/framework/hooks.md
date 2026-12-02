@@ -230,5 +230,5 @@ class ParseArticlesListener
 
 [HookReference]: {{% relref "reference/hooks" %}}
 [invoke]: https://www.php.net/manual/en/language.oop5.magic.php#object.invoke
-[contaoConfig]: /getting-started/starting-development/#contao-configuration-translations
+[contaoConfig]: {{% relref "/getting-started/starting-development#contao-configuration-translations" %}}
 [PhpAttributes]: https://www.php.net/manual/en/language.attributes.overview.php

@@ -50,14 +50,14 @@ You can now include the file `theme.scss` in your page layout, similar to the us
 The file `_elements.scss` does not need to be selected additionally. Your website should display red H1 headlines 
 and blue text paragraphs.
 
-You can now edit the file `theme.scss` directly using the Contao [file manager](/en/file-manager/), set a 
+You can now edit the file `theme.scss` directly using the Contao [file manager]({{% relref "/file-manager" %}}), set a 
 different color value for the variable `$main-color` and save the changes. 
 The H1 caption is printed with the changed color value.
 
 
 ### Note I - Handling of Partials
 
-Use the Contao [file manager](/en/file-manager/) to enter a different color value for the paragraph in the 
+Use the Contao [file manager]({{% relref "/file-manager" %}}) to enter a different color value for the paragraph in the 
 file `_elements.scss` and save the changes. Unfortunately, this change is not immediately applied in the frontend!
 
 To make your change effective in the Sass partial file, you have to edit the file `theme.scss` (just insert a blank 
@@ -81,7 +81,7 @@ by the [scssphp/scssphp developer](https://github.com/scssphp/scssphp/blob/maste
 
 If you follow the instructions above, you can easily work with `.scss` or `.less` in Contao. This is especially true 
 if you mainly use variables or Sass partials. The advantage is that you can work directly with the 
-Contao [file manager](/en/file-manager/).
+Contao [file manager]({{% relref "/file-manager" %}}).
 
 On the other hand, you may not have access to all the current functions of the CSS preprocessor versions, 
 which makes troubleshooting difficult.

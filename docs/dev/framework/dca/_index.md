@@ -136,7 +136,7 @@ The service tag can have the following options:
 | -------- | --------- | ---------------------------------------------------------------------------------------------------------- |
 | name     | `string`  | Must be `contao.callback`.                                                                                 |
 | table    | `string`  | The name of the data container for which the callback should be registered.                                |
-| target   | `string`  | Which type of callback should be registered (see [reference](/reference/dca/callbacks/)).                  |
+| target   | `string`  | Which type of callback should be registered (see [reference]({{% relref "/reference/dca/callbacks" %}})).                  |
 | method   | `string`  | _Optional:_ the method name in the service - otherwise infered from the target (e.g. `onGroupCallback`).   |
 | priority | `integer` | _Optional:_ priority of the callback. By default it will be executed _after_ all legacy callbacks according to the loading order of the bundles, when using a default priority of `0`. |
 {{% /tab %}}
@@ -253,9 +253,9 @@ drivers in order to get an idea on what is possible and how it needs to be done:
 * [DC_Table](https://github.com/contao/contao/blob/5.x/core-bundle/contao/drivers/DC_Table.php)
 
 
-[1]: /framework/hooks/
-[2]: /reference/dca/callbacks/
-[3]: /framework/models/
-[4]: /reference/dca/
+[1]: {{% relref "/framework/hooks" %}}
+[2]: {{% relref "/reference/dca/callbacks" %}}
+[3]: {{% relref "/framework/models" %}}
+[4]: {{% relref "/reference/dca" %}}
 [invoke]: https://www.php.net/manual/en/language.oop5.magic.php#object.invoke
-[contaoConfig]: /getting-started/starting-development/#contao-configuration-translations
+[contaoConfig]: {{% relref "/getting-started/starting-development#contao-configuration-translations" %}}

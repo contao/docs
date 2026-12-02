@@ -32,7 +32,7 @@ The "Response Context" is here to solve this problem.
 
 ## Process overview
 
-1. Contao determines the responsible [Page Controller](/framework/page-controllers/) based on the URL that
+1. Contao determines the responsible [Page Controller]({{% relref "/framework/page-controllers" %}}) based on the URL that
 was requested by the visitor.
 2. The Controller knows in which context it is used. It has access to the `Request` and produces the `Response`.
 It now defines the `ResponseContext` and its capabilities. It then renders the different fragments into its content.
@@ -188,4 +188,4 @@ The Response Context will likely be the place where additional possibilities wil
 - ...
 
 
-[CspHandler]: /framework/csp/
+[CspHandler]: {{% relref "/framework/csp" %}}

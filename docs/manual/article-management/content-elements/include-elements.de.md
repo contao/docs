@@ -38,7 +38,7 @@ Aliaselemente verwenden dasselbe HTML-Markup wie das Originalelement.
 ## Formular
 
 Das Inhaltselement »Formular« fügt dem Artikel ein Formular hinzu. Informationen zur Erstellung und Verwaltung von 
-Formularen findest du im Abschnitt [Formulargenerator](/de/formulargenerator/).
+Formularen findest du im Abschnitt [Formulargenerator]({{% relref "/form-generator" %}}).
 
 
 ### Include-Einstellungen
@@ -49,7 +49,7 @@ Formularen findest du im Abschnitt [Formulargenerator](/de/formulargenerator/).
 ## Modul
 
 Das Inhaltselement »Modul« fügt dem Artikel ein Frontend-Modul hinzu. Wie du Module erstellst und konfigurierst, weißt 
-du ja bereits aus dem Abschnitt [Modulverwaltung](/de/layout/modulverwaltung/).
+du ja bereits aus dem Abschnitt [Modulverwaltung]({{% relref "/layout/module-management" %}}).
 
 
 ### Include-Einstellungen

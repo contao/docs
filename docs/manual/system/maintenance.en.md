@@ -20,12 +20,12 @@ logged in back end users can bypass the maintenance mode using the front end pre
 This mode is useful, if more in depth work needs to be done in the back end, the effects of which should not be
 immediately visible in the front end.
 
-The maintenance mode has been rewritten for Contao version 4.13. Via the [command line](/en/cli/maintenance-mode/), 
+The maintenance mode has been rewritten for Contao version 4.13. Via the [command line]({{% relref "/cli/maintenance-mode" %}}), 
 the complete Contao installation (back- and front end) can be put into maintenance mode. This feature is very useful 
 if you want to update your system.
 
 Furthermore you have the possibility to set the front end for each 
-[website root](/en/site-structure/website-root/#website-settings) into maintenance mode.
+[website root]({{% relref "/site-structure/pages-as-central-elements/website-root#website-settings" %}}) into maintenance mode.
 
 
 ## Crawler
@@ -171,6 +171,6 @@ update the XML sitemaps after a change in the page structure.
 ![Purge data manually]({{% asset "images/manual/system/en/purge-data-manually.png" %}}?classes=shadow)
 
 
-[BackendSettings]: /en/system/settings/
+[BackendSettings]: {{% relref "/system/settings" %}}
 [SymfonyUrlCommands]: https://symfony.com/doc/4.4/routing.html#generating-urls-in-commands
 [HttpClientOptions]: https://symfony.com/doc/current/reference/configuration/framework.html#reference-http-client

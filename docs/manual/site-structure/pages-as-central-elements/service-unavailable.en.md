@@ -11,7 +11,7 @@ weight: 90
 
 
 This page is called when a root page is in maintenance mode. Maintenance mode can be enabled in the 
-[Website root](/en/site-structure/pages-as-central-elements/website-root/).
+[Website root]({{% relref "/site-structure/pages-as-central-elements/website-root" %}}).
 
 
 ## Name and type
@@ -135,7 +135,7 @@ rights will be inherited from a parent page.
 **Access rights**: Here you assign the rights to the individual access levels.
 
 For more information on the permissions system and the configuration of users and user groups, see the
-[system settings](/en/system/settings/) page.
+[system settings]({{% relref "/system/settings" %}}) page.
 
 
 ## Expert settings

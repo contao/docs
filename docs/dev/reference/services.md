@@ -806,10 +806,10 @@ class MyService
 [SimpleTokenUsage]: https://github.com/contao/contao/blob/5.x/core-bundle/tests/String/SimpleTokenParserTest.php
 [ExpressionLanguage]: https://symfony.com/doc/current/components/expression_language.html
 [ExpressionProvider]: https://symfony.com/doc/current/components/expression_language/extending.html#components-expression-language-provider
-[RequestTokens]: /framework/request-tokens/
+[RequestTokens]: {{% relref "/framework/request-tokens" %}}
 [DoctrineBundle]: https://symfony.com/doc/current/reference/configuration/doctrine.html
 [RequestStack]: https://symfony.com/doc/current/service_container/request.html
-[ResponseContext]: /framework/response-context/
-[ContainerConfig]: /reference/config/
+[ResponseContext]: {{% relref "/framework/response-context" %}}
+[ContainerConfig]: {{% relref "/reference/config" %}}
 [SymfonyMailer]: https://symfony.com/doc/current/mailer.html
-[ContentUrlGenerator]: /framework/routing/content-routing/
+[ContentUrlGenerator]: {{% relref "/framework/routing/content-routing" %}}

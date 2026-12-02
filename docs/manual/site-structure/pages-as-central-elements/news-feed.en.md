@@ -15,7 +15,7 @@ This page type creates an RSS, Atom or JSON feed from your news archives.
 Each news or blog archive can be exported as an RSS, Atom or JSON feed if desired. Feeds are XML and JSON files with 
 your posts that can be subscribed to with an RSS reader and integrated into another website, for example.
 
-The feeds can be integrated via the [page layout](/en/layout/theme-manager/manage-page-layouts/#rss-atom-feeds) in 
+The feeds can be integrated via the [page layout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) in 
 the header area of the page. By "header" we do not mean the header of your page layout, but the `head` tag of the HTML 
 source code.
 

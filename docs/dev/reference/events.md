@@ -693,7 +693,7 @@ class IndexDocumentListener
 
 
 [SymfonyEventDispatcher]: https://symfony.com/doc/current/event_dispatcher.html
-[ContaoHooks]: /framework/hooks
-[BackEndRoutes]: /guides/back-end-routes
+[ContaoHooks]: {{% relref "/framework/hooks" %}}
+[BackEndRoutes]: {{% relref "/guides/back-end-routes" %}}
 [webignition/robots-txt-file]: https://github.com/webignition/robots-txt-file
 [KnpMenuBundle]: https://symfony.com/doc/current/bundles/KnpMenuBundle/index.html

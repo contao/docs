@@ -54,4 +54,4 @@ The key value wizard widget is used in the _Description list_ content element fo
 the list of description terms (the "key") and description details (the "value").
 
 
-[FieldsReference]: /reference/dca/fields
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}

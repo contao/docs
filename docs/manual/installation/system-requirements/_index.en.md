@@ -11,7 +11,7 @@ any web server that provides a current version of PHP and MySQL.
 
 {{% notice note %}}
 If you use the Contao Manager to install and update your Contao instances, you should also note
-its [System requirements](https://docs.contao.org/manual/en/installation/contao-manager/#system-requirements). 
+its [System requirements]({{% relref "/installation/contao-manager#system-requirements" %}}). 
 {{% /notice %}}
 
 
@@ -70,7 +70,7 @@ $ vendor/bin/contao-console debug:container contao.image.imagine
 
 All required extensions are enabled by default in current PHP versions. However, some hosting providers
 explicitly disable them. The requirements are automatically checked during installation via the
-[Contao Manager](../../installation/contao-manager) or [Composer](https://getcomposer.org).
+[Contao Manager]({{% relref "/installation/contao-manager" %}}) or [Composer](https://getcomposer.org).
 
 {{% notice tip %}}
 <sup>2</sup> In case the PHP Sodium extension is not available in your environment you can additionally require the

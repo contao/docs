@@ -43,7 +43,7 @@ Die einzelnen Schritte (gerade auch für die Einträge `NEW_UID` und `NEW_GID`) 
 gut beschrieben. Für Contao selbst sollten die weiteren Einträge so gesetzt werden:
 
 - `HTTPD_DOCROOT_DIR=DOCUMENT-ROOT` (DOCUMENT-ROOT = `public` (bis und mit Contao 4.11 `web`), siehe auch 
-[Hosting-Konfiguration](https://docs.contao.org/manual/de/installation/systemvoraussetzungen/#hosting-konfiguration))
+[Hosting-Konfiguration]({{% relref "/installation/system-requirements#hosting-konfiguration" %}}))
 - `HTTPD_SERVER=apache-2.4`
 - `PHP_SERVER=8.2`
 - `MYSQL_SERVER=mariadb-10.3`
@@ -147,7 +147,7 @@ in der Navigation auf die Seite `Virtual Hosts`. Hier solltest du nun eine Liste
 und auch gleich aufrufen können. Du kannst jetzt die Contao-Installation über den Contao Manager aufrufen. In unserem 
 Beispiel also über: `contao4.loc/contao-manager.phar.php`. 
 
-Die weitere Vorgehensweise ist dann identisch wie in [Contao installieren](../../../installation/contao-installieren/) 
+Die weitere Vorgehensweise ist dann identisch wie in [Contao installieren]({{% relref "/installation/install-contao" %}}) 
 beschrieben.
 
 
@@ -190,7 +190,7 @@ vendor/bin/contao-console cache:warmup --env=dev -v
 
 ## Angaben im Contao-Installtool
 
-Die Angaben im [Contao-Installtool](/de/installation/contao-installtool/) sind grundsätzlich identisch. Du musst 
+Die Angaben im [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) sind grundsätzlich identisch. Du musst 
 lediglich bei `Datenbankverbindung` auf folgende Einträge achten:
 
 | Eintrag             | Wert                  |

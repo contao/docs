@@ -150,7 +150,7 @@ werden dürfen.
 
 **Tastaturkürzel:** Mit einem Tastaturkürzel kann ein Besucher direkt zu einem bestimmten Eingabefeld springen, indem 
 er die `[Alt]`- bzw. `[Strg]`-Taste in Verbindung mit dem Tastaturkürzel, z. B. einer Zahl, 
-drückt ([vgl. Backend-Tastaturkürzel](../../administrationsbereich/backend-tastaturkuerzel/)).
+drückt ([vgl. Backend-Tastaturkürzel]({{% relref "/administration-area/back-end-keyboard-shortcuts" %}})).
 
 **Tab-Index:** Hier kannst du die Position des Formularfeldes innerhalb der Tabulator-Reihenfolge bestimmen.
 
@@ -263,7 +263,7 @@ werden dürfen.
 
 **Tastaturkürzel:** Mit einem Tastaturkürzel kann ein Besucher direkt zu einem bestimmten Eingabefeld springen, indem 
 er die `[Alt]`- bzw. `[Strg]`-Taste in Verbindung mit dem Tastaturkürzel, z. B. einer Zahl, 
-drückt ([vgl. Backend-Tastaturkürzel](../../administrationsbereich/backend-tastaturkuerzel/)).
+drückt ([vgl. Backend-Tastaturkürzel]({{% relref "/administration-area/back-end-keyboard-shortcuts" %}})).
 
 **Tab-Index:** Hier kannst du die Position des Formularfeldes innerhalb der Tabulator-Reihenfolge bestimmen.
 
@@ -321,7 +321,7 @@ einer Überschrift versehen. Um eine Zeile zu einer Gruppenüberschrift zu mache
 
 **Tastaturkürzel:** Mit einem Tastaturkürzel kann ein Besucher direkt zu einem bestimmten Eingabefeld springen, indem 
 er die `[Alt]`- bzw. `[Strg]`-Taste in Verbindung mit dem Tastaturkürzel, z. B. einer Zahl, 
-drückt ([vgl. Backend-Tastaturkürzel](../../administrationsbereich/backend-tastaturkuerzel/)).
+drückt ([vgl. Backend-Tastaturkürzel]({{% relref "/administration-area/back-end-keyboard-shortcuts" %}})).
 
 **Tab-Index:** Hier kannst du die Position des Formularfeldes innerhalb der Tabulator-Reihenfolge bestimmen.
 
@@ -519,7 +519,7 @@ numerischen Suffix versehen.
 
 **Tastaturkürzel:** Mit einem Tastaturkürzel kann ein Besucher direkt zu einem bestimmten Eingabefeld springen, indem 
 er die `[Alt]`- bzw. `[Strg]`-Taste in Verbindung mit dem Tastaturkürzel, z. B. einer Zahl, 
-drückt ([vgl. Backend-Tastaturkürzel](../../administrationsbereich/backend-tastaturkuerzel/)).
+drückt ([vgl. Backend-Tastaturkürzel]({{% relref "/administration-area/back-end-keyboard-shortcuts" %}})).
 
 **Tab-Index:** Hier kannst du die Position des Formularfeldes innerhalb der Tabulator-Reihenfolge bestimmen.
 
@@ -566,7 +566,7 @@ Das Formularfeld `Range-Slider` fügt dem Formular ein Feld hinzu zur Auswahl ei
 
 **Tastaturkürzel:** Mit einem Tastaturkürzel kann ein Besucher direkt zu einem bestimmten Eingabefeld springen, indem
 er die `[Alt]`- bzw. `[Strg]`-Taste in Verbindung mit dem Tastaturkürzel, z. B. einer Zahl,
-drückt ([vgl. Backend-Tastaturkürzel](../../administrationsbereich/backend-tastaturkuerzel/)).
+drückt ([vgl. Backend-Tastaturkürzel]({{% relref "/administration-area/back-end-keyboard-shortcuts" %}})).
 
 **Tab-Index:** Hier kannst du die Position des Formularfeldes innerhalb der Tabulator-Reihenfolge bestimmen.
 
@@ -657,7 +657,7 @@ Rechenaufgabe lösen. Es gehen unter keinen Umständen abgesendete Formulardaten
 
 **Tastaturkürzel:** Mit einem Tastaturkürzel kann ein Besucher direkt zu einem bestimmten Eingabefeld springen, indem 
 er die `[Alt]`- bzw. `[Strg]`-Taste in Verbindung mit dem Tastaturkürzel, z. B. einer Zahl, 
-drückt ([vgl. Backend-Tastaturkürzel](../../administrationsbereich/backend-tastaturkuerzel/)).
+drückt ([vgl. Backend-Tastaturkürzel]({{% relref "/administration-area/back-end-keyboard-shortcuts" %}})).
 
 **Tab-Index:** Hier kannst du die Position des Formularfeldes innerhalb der Tabulator-Reihenfolge bestimmen.
 
@@ -716,7 +716,7 @@ Bildschaltfläche ein.
 
 **Tastaturkürzel:** Mit einem Tastaturkürzel kann ein Besucher direkt zu einem bestimmten Eingabefeld springen, indem 
 er die `[Alt]`- bzw. `[Strg]`-Taste in Verbindung mit dem Tastaturkürzel, z. B. einer Zahl, 
-drückt ([vgl. Backend-Tastaturkürzel](../../administrationsbereich/backend-tastaturkuerzel/)).
+drückt ([vgl. Backend-Tastaturkürzel]({{% relref "/administration-area/back-end-keyboard-shortcuts" %}})).
 
 **Tab-Index:** Hier kannst du die Position des Formularfeldes innerhalb der Tabulator-Reihenfolge bestimmen.
 

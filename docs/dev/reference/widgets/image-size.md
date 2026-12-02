@@ -93,6 +93,6 @@ The image size widget is used very often in contao. Examples are the text, image
 widget stores a serialized [image size array][ImageSizeArray] in the database which can then be used to resize images
 in your controller for example.
 
-[FieldsReference]: /reference/dca/fields
-[ImageSizeArray]: /framework/image-processing/image-sizes#size-array
-[TextWidget]: /reference/widgets/text
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}
+[ImageSizeArray]: {{% relref "/framework/image-processing/image-sizes#size-array" %}}
+[TextWidget]: {{% relref "/reference/widgets/text" %}}

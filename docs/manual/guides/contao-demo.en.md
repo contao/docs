@@ -13,8 +13,8 @@ The [Contao demo](https://demo.contao.org/contao) represents a complete website 
 You can view the demo on [contao.org](https://contao.org/) and test it including backend access or you can install the Contao demo and 
 extend it according to your needs.
 
-The following information is not a complete tutorial regarding a [local Contao installation](/en/guides/local-installation/), CSS 
-or [SASS/SCSS](/en/guides/sass-less-integration/) usage. Only some of the options that you could use for customization are listed here. 
+The following information is not a complete tutorial regarding a [local Contao installation]({{% relref "/guides/local-installation" %}}), CSS 
+or [SASS/SCSS]({{% relref "/guides/sass-less-integration" %}}) usage. Only some of the options that you could use for customization are listed here. 
 These should serve as suggestions and are independent of the numerous other options in Contao.
 
 
@@ -31,7 +31,7 @@ The Contao demo uses `.scss` files for the design. The `app.scss` is used direct
 settings and then compiled and provided as a final `.css` file via Contao.
 
 {{% notice info %}} 
-What you should consider here, is described in more detail in this article "[Sass/Less Integration](/en/guides/sass-less-integration/)". 
+What you should consider here, is described in more detail in this article "[Sass/Less Integration]({{% relref "/guides/sass-less-integration" %}})". 
 {{% /notice %}}
 
 
@@ -39,11 +39,11 @@ What you should consider here, is described in more detail in this article "[Sas
 
 With the knowledge of the above Contao options (via "[scssphp/scssphp](https://github.com/scssphp/scssphp)") you can edit the `.scss` files 
 directly in the Contao backend. For example, if you want to adjust the color values of the demo, you can make and save 
-changes via the Contao [file manager](/en/file-manager/) in the file "`contaodemo/theme/src/scss/variables/_colors.scss`". Further 
+changes via the Contao [file manager]({{% relref "/file-manager" %}}) in the file "`contaodemo/theme/src/scss/variables/_colors.scss`". Further 
 SASS variables can be found in the files "`_sizes.scss`", "`_fonts.scss`" and "`_animation.scss`".
 
 However, in order for the changes to these ([SASS partial](https://sass-lang.com/guide/#partials)) files to be applied, you must then touch 
-and save "`app.scss`" once (see also: "[Sass/Less Integration](/en/guides/sass-less-integration/)").
+and save "`app.scss`" once (see also: "[Sass/Less Integration]({{% relref "/guides/sass-less-integration" %}})").
 
 
 ## Dart Sass
@@ -56,7 +56,7 @@ The "[scssphp/scssphp](https://github.com/scssphp/scssphp)" library used by Cont
 This may also apply to existing SASS extensions, e.g. for the "[Visual Studio Code](https://code.visualstudio.com/)" editor etc.
 {{% /notice %}}
 
-In this case, in conjunction with a [local Contao installation](/en/guides/local-installation/) and a pure "Dart Sass" installation (see below), 
+In this case, in conjunction with a [local Contao installation]({{% relref "/guides/local-installation" %}}) and a pure "Dart Sass" installation (see below), 
 it is therefore more optimal to compile the `.scss` files locally according to the requirements and then only reference 
 the final `.css` file (i.e. `app.css`) in Contao.
 

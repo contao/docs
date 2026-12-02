@@ -8,7 +8,7 @@ tags: [Twig]
 
 {{% notice info %}}
 This section covers Twig templates. The documentation for legacy PHP templates (`.html5`
-extension) can be found in [this article](legacy).
+extension) can be found in [this article]({{% relref "/framework/templates/legacy" %}}).
 {{% /notice %}}
 
 
@@ -34,14 +34,14 @@ promise.
 ## Contao Twig Handbook
 
 All right! Get yourself a big coffee and start your deep-dive into the Contao-Twig ecosystem here:
- 1. [Getting started](getting-started) <span style="color:gray">— A quick Twig 101</span>
- 2. [Architecture](architecture) <span style="color:gray">— About the inner workings and how things are set up</span>
- 3. [Creating templates](creating-templates) <span style="color:gray">— How to use the various template features</span>
- 4. [Debugging](debugging) <span style="color:gray">— Problem-solving and developer experience</span>
+ 1. [Getting started]({{% relref "/framework/templates/getting-started" %}}) <span style="color:gray">— A quick Twig 101</span>
+ 2. [Architecture]({{% relref "/framework/templates/architecture" %}}) <span style="color:gray">— About the inner workings and how things are set up</span>
+ 3. [Creating templates]({{% relref "/framework/templates/creating-templates" %}}) <span style="color:gray">— How to use the various template features</span>
+ 4. [Debugging]({{% relref "/framework/templates/debugging" %}}) <span style="color:gray">— Problem-solving and developer experience</span>
 
 {{% notice tip %}}
 If you already got some understanding of the system and want to get started quickly, please have a look at our
-[quick reference handbook](quick-reference), where we are collecting examples to cater for the most typical scenarios.     
+[quick reference handbook]({{% relref "/framework/templates/quick-reference" %}}), where we are collecting examples to cater for the most typical scenarios.     
 {{% /notice %}}
 
 

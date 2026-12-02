@@ -6,7 +6,7 @@ aliases:
 ---
 
 
-After the [database](/en/cli/migrate/) has been created, Contao [users](/en/user-management/users/) can be created here.
+After the [database]({{% relref "/cli/migrate" %}}) has been created, Contao [users]({{% relref "/user-management/users" %}}) can be created here.
 
 
 ## contao:user:list
@@ -63,6 +63,6 @@ php vendor/bin/contao-console contao:user:password --help
 
 
 {{% notice warning %}}
-For security reasons, outside of a [local installation](/en/guides/local-installation/), a password should not be passed 
+For security reasons, outside of a [local installation]({{% relref "/guides/local-installation" %}}), a password should not be passed 
 as an option directly on the CLI, as the password is then saved in plain text in the bash history.
 {{% /notice %}}

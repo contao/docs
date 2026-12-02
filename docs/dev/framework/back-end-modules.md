@@ -143,6 +143,6 @@ $GLOBALS['BE_MOD']['content']['themes'] = [
 You don't have to specify a class name, you can also specify a service ID as the first array element.
 
 
-[DCAdocs]: /framework/dca/
-[DCAref]: /reference/dca/
-[BackEndRoutes]: /guides/back-end-routes/
+[DCAdocs]: {{% relref "/framework/dca" %}}
+[DCAref]: {{% relref "/reference/dca" %}}
+[BackEndRoutes]: {{% relref "/guides/back-end-routes" %}}

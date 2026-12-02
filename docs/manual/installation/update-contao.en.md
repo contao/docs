@@ -70,7 +70,7 @@ icon ![Show/Hide Console Output]({{% asset "icons/konsolenausgabe.png" %}}?class
 
 ### Update database tables
 
-Open the [Contao install tool](../contao-installtool/) and check if any changes to your database are necessary after 
+Open the [Contao install tool]({{% relref "/installation/contao-installtool" %}}) and check if any changes to your database are necessary after 
 the update. If necessary, make the suggested changes and then close the install tool.
 
 Your Contao installation is now up to date.
@@ -78,7 +78,7 @@ Your Contao installation is now up to date.
 ## Updating via the command line {#update-via-the-command-line}
 
 {{% notice info %}}
- To update Contao via the command line you need to have Composer [installed](../install-contao/#install-composer). 
+ To update Contao via the command line you need to have Composer [installed]({{% relref "/installation/install-contao#install-composer" %}}). 
  {{% /notice %}}
 
 {{% notice info %}}
@@ -130,7 +130,7 @@ $ composer update
 
 ### Update database tables
 
-Open the [Contao install tool](../contao-installtool/) and check if any changes to your database are necessary after 
+Open the [Contao install tool]({{% relref "/installation/contao-installtool" %}}) and check if any changes to your database are necessary after 
 the update. If necessary, make the suggested changes and then close the install tool.
 
 Instead of using the Contao install tool, (with Contao 4.9 or later) you can use the command
@@ -157,7 +157,7 @@ What do you need on your computer?
 
 - any directory you work in (your working directory)
 - PHP, ideally in the same version as used on your hosting
-- Composer (we assume here that you [install](../install-contao/#install-composer) Composer globally)
+- Composer (we assume here that you [install]({{% relref "/installation/install-contao#install-composer" %}}) Composer globally)
 - copies of the `composer.json` and `composer.lock` of the Contao installation at your hoster
 
 What do you _not_ need?
@@ -204,7 +204,7 @@ Finally you have to update the database tables.
 
 ### Update database tables
 
-Open the [Contao-Installtool](../contao-installtool/) and check if changes to your database are necessary. If necessary, 
+Open the [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) and check if changes to your database are necessary. If necessary, 
 make the suggested changes and then close the install tool.
 
 Instead of the Contao install tool, (with Contao 4.9 or later) you can use the command line and run the command 

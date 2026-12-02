@@ -35,7 +35,7 @@ It is still possible to manage the installation of Contao 4 and extensions direc
 
 ### System requirements
 
-The system requirements are basically the same as for [Contao](/en/installation/system-requirements/). The Contao 
+The system requirements are basically the same as for [Contao]({{% relref "/installation/system-requirements" %}}). The Contao 
 Manager automatically checks if the requirements are met.
 
 For the latest version you'll need:
@@ -100,8 +100,8 @@ server does not have enough memory. Please note that your dependency resolution 
 [sent](https://association.contao.org/) to a [Contao Association](https://association.contao.org/) cloud service.
 
 After the successful basic configuration, Contao can now be 
-[installed](/en/installation/install-contao/#installing-contao-with-the-contao-manager). The
-[quick start](../../installation/quickstart/) shows all steps with screenshots.
+[installed]({{% relref "/installation/install-contao#installing-contao-with-the-contao-manager" %}}). The
+[quick start]({{% relref "/installation/quickstart" %}}) shows all steps with screenshots.
 
 ## Frequently asked questions about the Contao Manager
 
@@ -158,7 +158,7 @@ During the basic installation, the manager recognizes that Contao is already ins
 
 ### Can I rename the ».phar« file?
 Yes. You can use any file name you want. However, the Contao Manager is no longer accessible from the Backend. 
-In this case, you can change the [config.yaml](/en/system/settings/#config-yml) accordingly. Afterwards, you have to 
+In this case, you can change the [config.yaml]({{% relref "/system/settings#config-yml" %}}) accordingly. Afterwards, you have to 
 empty the application cache 
 once using the Contao Manager ("Maintenance" &gt; "Application Cache" &gt; "Rebuild Production Cache") or the console.
 ```yaml

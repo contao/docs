@@ -192,12 +192,12 @@ vendor/bin/contao-console contao:migrate
 ```
 
 
-[ContaoInstallation]: /de/installation/contao-installieren/
-[ContaoInstallTool]: /de/installation/contao-installtool/
-[HostingConfig]: /de/installation/systemvoraussetzungen/#hosting-konfiguration
-[ContaoManager]: /de/installation/contao-manager/
-[TwigTemplates]: /de/layout/templates/twig/
+[ContaoInstallation]: {{% relref "/installation/install-contao" %}}
+[ContaoInstallTool]: {{% relref "/installation/contao-installtool" %}}
+[HostingConfig]: {{% relref "/installation/system-requirements#hosting-konfiguration" %}}
+[ContaoManager]: {{% relref "/installation/contao-manager" %}}
+[TwigTemplates]: {{% relref "/layout/templates/twig" %}}
 [ConfigTranslations]: https://docs.contao.org/dev/getting-started/starting-development/#contao-configuration-translations
-[ManageStylesheets]: /de/layout/theme-manager/stylesheets-verwalten/
-[ExportStylesheets]: /de/layout/theme-manager/stylesheets-verwalten/#stylesheets-exportieren
-[LayoutStylesheets]: /de/layout/theme-manager/seitenlayouts-verwalten/#stylesheets
+[ManageStylesheets]: {{% relref "/layout/theme-manager/manage-stylesheets" %}}
+[ExportStylesheets]: {{% relref "/layout/theme-manager/manage-stylesheets#stylesheets-exportieren" %}}
+[LayoutStylesheets]: {{% relref "/layout/theme-manager/manage-page-layouts#stylesheets" %}}

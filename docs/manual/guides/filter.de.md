@@ -82,7 +82,7 @@ wie folgt aussehen und muss dann innerhalb von Contao abgebildet werden:
 <script>const filterizr = new Filterizr('.filter-container');</script>
 ```
 
-Die obige HTML-Struktur kann mit den Contao eigenen [Inhaltselementen](/de/artikelverwaltung/inhaltselemente/) erstellt 
+Die obige HTML-Struktur kann mit den Contao eigenen [Inhaltselementen]({{% relref "/article-management/content-elements" %}}) erstellt 
 werden. Hierbei verwenden wir für die HTML-Blöcke das Inhaltselement vom Typ »HTML« und für die eigentlichen Inhalte 
 ein oder mehrere Element(e) vom Typ »Text«. Die Umsetzung im Contao Backend wäre daher:
 
@@ -123,7 +123,7 @@ benötigte CSS-Klasse `filtr-item`.
 ### Mit Template-Anpassung
 
 Es fehlt nur noch die Zuordnung unserer Kategorien über das HTML5 Data-Attribut. Im Inhaltselement vom Typ »Text« 
-fehlt diese Eingabemöglichkeit. Wir können dies über angepasste [Contao Templates](/de/templates/) realisieren. 
+fehlt diese Eingabemöglichkeit. Wir können dies über angepasste [Contao Templates]({{% relref "/layout/templates" %}}) realisieren. 
 
 Bei Eingabe von bestimmten, per Konvention festgelegten, Angaben im Bereich »Experteneinstellungen CSS-ID/Klasse« 
 sollen diese über das Template als HTML5 Data-Attribut ausgegeben werden. Bei Eingabe von `filtr-item DATA-Hund` im Bereich 
@@ -135,7 +135,7 @@ CSS-Klasse möchten wir folgende Ausgabe erzielen:
 ...
 ```
 
-Erstelle dir hierzu in dem von dir unter »Themes« vorgegebenen [Template-Verzeichnis](/de/layout/templates/php/verwaltung/) 
+Erstelle dir hierzu in dem von dir unter »Themes« vorgegebenen [Template-Verzeichnis]({{% relref "/layout/templates/php/manage-template" %}}) 
 zwei neue Templates basierend auf »ce_text.html5« und »block_searchable.html5«. 
 
 Beispielsweise als »ce_text_filter.html5« und »block_searchable_filter.html5« und benutze das neue 
@@ -202,11 +202,11 @@ if ( substr_count($strCSS, $strDelimiter) > 0 ) {
 
 {{% notice tip %}}
 Das Script erwartet die Inhalte innerhalb eines HTML-Blocks `<div class="filter-container">...</div>`. Zur 
-übersichtlicheren Backend-Darstellung könntest du die Contao [Accordeon](/de/artikelverwaltung/inhaltselemente/#akkordeon) 
+übersichtlicheren Backend-Darstellung könntest du die Contao [Accordeon]({{% relref "/article-management/content-elements#akkordeon" %}}) 
 Elemente »Umschlag Anfang« und »Umschlag Ende« zweckentfremden. Im Element »Umschlag Anfang« setzt du dann die 
 CSS-Klasse `filter-container` ein.<br><br>
 Weiterhin haben wir einfachheitshalber die JavaScript-Referenzen direkt im Inhaltselement eingetragen. Alternativ
-könntest du diese auch als [JavaScript Asset im Template](/de/layout/templates/php/assets/) hinterlegen.
+könntest du diese auch als [JavaScript Asset im Template]({{% relref "/layout/templates/php/template-assets" %}}) hinterlegen.
 {{% /notice %}}
 
 {{% notice note %}}
@@ -257,8 +257,8 @@ PaletteManipulator::create()
 
 ```
 
-Damit Contao diese Angaben übernimmt musst du im Anschluss über den [Contao Manager](/de/installation/contao-manager/) 
-im Bereich »Systemwartung« den »Anwendungs-Cache« aktualisieren. Rufe dann das [Contao-Installtool](/de/installation/contao-installtool/) auf. Dieses erkennt 
+Damit Contao diese Angaben übernimmt musst du im Anschluss über den [Contao Manager]({{% relref "/installation/contao-manager" %}}) 
+im Bereich »Systemwartung« den »Anwendungs-Cache« aktualisieren. Rufe dann das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) auf. Dieses erkennt 
 das neue Feld und bietet dir die Erstellung in der Datenbanktabelle »tl_content« an. Bei jeder Änderung der Datei 
 »contao/dca/tl_content.php« wird dies dann erneut notwendig.
 
@@ -362,7 +362,7 @@ Die »RSCE« Erweiterung orientiert sich an den bestehenden Contao-Konventionen.
 im angegebenen Template-Verzeichnis deines Themes angelegt werden.
 
 Dabei handelt es sich einerseits um eine ».php« Konfigurationsdatei mit Contao 
-[DCA Informationen](https://docs.contao.org/dev/reference/dca/) und einer ».html5« [Template-Datei](/de/layout/templates/) 
+[DCA Informationen](https://docs.contao.org/dev/reference/dca/) und einer ».html5« [Template-Datei]({{% relref "/layout/templates" %}}) 
 zur Ausgabe. Bei den Dateinamen musst du folgende Konvention berücksichtigen:
 
 Der Name der Template-Datei muss mit »rsce_« beginnen, die Konfigurationsdatei muss den selben Namen wie das Template 
@@ -442,7 +442,7 @@ und diese statt der bisherigen Inhaltselemente vom Typ »HTML« verwenden.
 {{% /notice %}}
 
 {{% notice info %}}
-Die Erweiterung »[MetaModels](/de/erweiterungen/metamodels/)« verfolgt einen ähnlichen Ansatz und konfrontiert dich 
+Die Erweiterung »[MetaModels]({{% relref "/extensions/metamodels" %}})« verfolgt einen ähnlichen Ansatz und konfrontiert dich 
 dabei nicht mit einer direkten Contao »DCA Konfiguration«. Allerdings geht diese Erweiterung weit über die hier 
 erfoderlichen Anforderungen hinaus. Die Lernkurve (s. [Dokumentation](https://metamodels.readthedocs.io/de/latest/)) 
 ist entsprechend höher.

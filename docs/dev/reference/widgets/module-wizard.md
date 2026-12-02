@@ -38,4 +38,4 @@ $GLOBALS['TL_DCA']['tl_example']['fields']['modules'] = [
 
 
 [PageLayouts]: https://docs.contao.org/manual/en/layout/theme-manager/manage-page-layouts/
-[FieldsReference]: /reference/dca/fields
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}

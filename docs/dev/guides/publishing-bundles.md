@@ -207,7 +207,7 @@ layers to hide technical details from non-developers.
 [repo]: https://getcomposer.org/doc/05-repositories.md
 [extensions]: https://extensions.contao.org
 [CCA]: https://github.com/contao-community-alliance/composer-plugin/blob/master/README.md
-[Plugin]: /framework/managed-edition/manager-plugin/
+[Plugin]: {{% relref "/framework/manager-plugin" %}}
 [metadata]: https://github.com/contao/package-metadata/blob/master/docs/en/README.md
 [version]: https://getcomposer.org/doc/04-schema.md#version
 [repositories]: https://getcomposer.org/doc/04-schema.md#repositories

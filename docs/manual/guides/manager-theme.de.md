@@ -9,9 +9,9 @@ tags:
 ---
 
 
-Bei der Installation über den [Contao Manager](/de/installation/contao-manager/) kannst du optional ein verfügbares Theme angeben.
+Bei der Installation über den [Contao Manager]({{% relref "/installation/contao-manager" %}}) kannst du optional ein verfügbares Theme angeben.
 Wir zeigen dir hier, wie dieses Theme erstellt werden kann. Das ist nicht allein für Theme Anbieter interessant. Du kannst dabei 
-grundsätzlich deine eigene Seitenstruktur, inkl. Erweiterungen und Layout, bei der [Neuinstallation](/de/installation/contao-installieren/) 
+grundsätzlich deine eigene Seitenstruktur, inkl. Erweiterungen und Layout, bei der [Neuinstallation]({{% relref "/installation/install-contao" %}}) 
 über den Manager anlegen lassen.
 
 ![Contao per Contao Manager installieren]({{% asset "images/manual/guides/de/manager-theme-de.png" %}}?classes=shadow)
@@ -19,8 +19,8 @@ grundsätzlich deine eigene Seitenstruktur, inkl. Erweiterungen und Layout, bei 
 
 ## Theme-Manager
 
-Über den »[Theme-Manager](/de/theme-manager/)« im Backend kannst du vorhandene Themes als `.cto` Datei 
-[exportieren und importieren](/de/theme-manager/themes-verwalten/). Diese exportierte `.cto` ist so aber nicht für die Nutzung im Contao Manager
+Über den »[Theme-Manager]({{% relref "/layout/theme-manager" %}})« im Backend kannst du vorhandene Themes als `.cto` Datei 
+[exportieren und importieren]({{% relref "/layout/theme-manager/manage-themes" %}}). Diese exportierte `.cto` ist so aber nicht für die Nutzung im Contao Manager
 geeignet! Es erfordert hierzu weiterer Angaben. 
 
 
@@ -44,15 +44,15 @@ du auch zusätzlich deine »config/config.yaml«, mit Einstellungen, wie z. B. `
 
 ### Assets und die »theme.xml«
 
-Diese Daten deiner bestehenden Installation erhälst du über den »[Theme-Manager](/de/theme-manager/)« im Backend. Die exportierte
+Diese Daten deiner bestehenden Installation erhälst du über den »[Theme-Manager]({{% relref "/layout/theme-manager" %}})« im Backend. Die exportierte
 »`.cto`« Datei ist eigentlich ein »`.zip`« Archiv. Daher kannst du die Datei entsprechend umbenennen und entpacken. Im Anschluß
 findest du hier die Verzeichnisse »files«, »templates« und die Datei »theme.xml«.
 
 
 ### SQL-Dump
 
-Den aktuellen SQL-Dump deiner Theme-Installation musst du über den [Backup-Befehl](/de/cli/datenbank-backups/) auf der Konsole oder
-über den [Contao Manger](/de/installation/contao-manager/) (`Systemwartung - Datenbank-Migrationen und -Backups`) erstellen. Ein 
+Den aktuellen SQL-Dump deiner Theme-Installation musst du über den [Backup-Befehl]({{% relref "/cli/db-backups" %}}) auf der Konsole oder
+über den [Contao Manger]({{% relref "/installation/contao-manager" %}}) (`Systemwartung - Datenbank-Migrationen und -Backups`) erstellen. Ein 
 normaler PHPMyAdmin Export wäre z. B. nicht ausreichend. Das Verzeichnis »var/backups« mit deinem aktuellen SQL-Dump kopierst du anschließend 
 in das obige, entpackte Verzeichnis. In diesem Verzeichnis darf dabei nur ein einziger SQL-Dump vorliegen. 
 
@@ -63,7 +63,7 @@ php vendor/bin/contao-console contao:backup:create
 ```
 
 {{% notice tip %}}
-Über die [Konfigurationsmöglichkeiten](/de/cli/datenbank-backups/#konfigurationsmoeglichkeiten) kannst du hierbei auch verschiedene 
+Über die [Konfigurationsmöglichkeiten]({{% relref "/cli/db-backups#konfigurationsmoeglichkeiten" %}}) kannst du hierbei auch verschiedene 
 Datenbanktabellen wie z. B. »tl_log« ausschließen.
 {{% /notice %}}
 

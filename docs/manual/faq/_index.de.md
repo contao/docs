@@ -18,17 +18,17 @@ deine Vorschläge hinzufügen kannst. Anschließend kannst du über GitHub einen
 
 {{% faq "Ich habe mein Administrator-Passwort vergessen, wie kann ich es zurücksetzen?" %}}
 Falls es in der Datenbank-Tabelle »tl_user« mehrere Datensätze gibt, bei denen das Admin-Flag gesetzt ist, kannst du den Wert 
-zunächst bei allen zurücksetzen, um anschließend im Contao [Install-Tool](/de/installation/contao-installtool/) 
+zunächst bei allen zurücksetzen, um anschließend im Contao [Install-Tool]({{% relref "/installation/contao-installtool" %}}) 
 einen neuen Administrator anzulegen.
 {{% /faq %}}
 
 {{% faq "Kann ich mit Contao mehrere Webseiten pflegen?" %}}
-Ja. Contao unterstützt den [Multidomain-Betrieb](/de/layout/seitenstruktur/multidomain-betrieb/) und 
-[Mehrsprachige Webseiten](/de/layout/seitenstruktur/mehrsprachige-webseiten/).
+Ja. Contao unterstützt den [Multidomain-Betrieb]({{% relref "/site-structure/multi-domain-operation" %}}) und 
+[Mehrsprachige Webseiten]({{% relref "/site-structure/multilingual-websites" %}}).
 {{% /faq %}}
 
 {{% faq "Kann ich mit Contao »Mehrsprachige Webseiten« pflegen?" %}}
-Ja. Contao unterstützt [Mehrsprachige Webseiten](/de/layout/seitenstruktur/mehrsprachige-webseiten/).
+Ja. Contao unterstützt [Mehrsprachige Webseiten]({{% relref "/site-structure/multilingual-websites" %}}).
 {{% /faq %}}
 
 {{% faq "Wie aktiviere ich den Contao Debug-Modus?" %}}
@@ -64,11 +64,11 @@ vendor/bin/contao-console cache:warmup
 ## Template
 
 {{% faq "Wie kann ich alle Variablen meines Templates anzeigen?" %}}
-Die Information hierzu findest du unter [Template-Daten anzeigen](/de/layout/templates/php/data/).
+Die Information hierzu findest du unter [Template-Daten anzeigen]({{% relref "/layout/templates/php/template-data" %}}).
 {{% /faq %}}
 
 {{% faq "Wie kann ich den TinyMCE-Editor konfigurieren?" %}}
-Die Information hierzu findest du unter [TinyMCE-Editor Konfiguration](/de/anleitungen/tinymce-konfiguration/).
+Die Information hierzu findest du unter [TinyMCE-Editor Konfiguration]({{% relref "/guides/tinymce-configuration" %}}).
 {{% /faq %}}
 
 {{% faq "Wie kann ich eine CSS-Klasse zu allen Überschriften hinzufügen?" %}}
@@ -95,7 +95,7 @@ Twig Komponente nicht verwenden, keine Auswirkung hat.
 
 {{% faq "Meldung: Ihr Datenbank-Server läuft nicht im Strict-Mode!" %}}
 Es handelt sich um einen Hinweis wie du den Strict Mode aktivieren kannst. Weitere Informationen findest du 
-[hier](../installation/systemvoraussetzungen/#mysql-mindestanforderungen).
+[hier]({{% relref "/installation/system-requirements#mysql-mindestanforderungen" %}}).
 {{% /faq %}}
 
 
@@ -108,7 +108,7 @@ Starte anschließend über den Manager oder der Konsole `composer install`.
 {{% /faq %}}
 
 {{% faq "Wie kann ich den Contao Backend-Pfad ändern?" %}}
-Du kannst in der [config.yaml](/de/system/einstellungen/#config-yml) den Eintrag `route_prefix` hinzufügen.
+Du kannst in der [config.yaml]({{% relref "/system/settings#config-yml" %}}) den Eintrag `route_prefix` hinzufügen.
 Anschließend musst du über den Contao-Manager (»Systemwartung« > »Prod.-Cache erneuern«) oder über die Konsole 
 einmalig den Anwendungs-Cache leeren.
 
@@ -121,7 +121,7 @@ contao:
 {{% /faq %}}
 
 {{% faq "Es wird keine E-Mail über mein Formular versendet, was muss ich machen?" %}}
-Überprüfe in der `parameters.yaml` die [SMTP-Angaben](/de/system/einstellungen/#e-mail-versand-konfiguration) deines Hosters oder 
+Überprüfe in der `parameters.yaml` die [SMTP-Angaben]({{% relref "/system/settings#e-mail-versand-konfiguration" %}}) deines Hosters oder 
 füge diese hinzu. Anschließend musst du über den Contao-Manager (»Systemwartung« > »Prod.-Cache erneuern«) oder über die 
 Konsole einmalig den Anwendungs-Cache leeren.
 {{% /faq %}}
@@ -130,7 +130,7 @@ Konsole einmalig den Anwendungs-Cache leeren.
 Die im Bereich »Einstellungen > E-Mail-Adresse des Systemadministrators« gesetzte E-Mail-Adresse wird u. a. auch als
 Absender für Formulare herangezogen. Du kannst im Bereich »Seitenstruktur« für den Seitentyp »Startpunkt einer Webseite«
 eine zusätzliche E-Mail-Adresse eintragen. Anschließend wird diese dann als Absender genutzt.
-Ab Contao 4.10 kannst du dies [konfigurieren](/de/system/einstellungen/#verschiedene-e-mail-konfigurationen-und-absenderadressen).
+Ab Contao 4.10 kannst du dies [konfigurieren]({{% relref "/system/settings#verschiedene-e-mail-konfigurationen-und-absenderadressen" %}}).
 {{% /faq %}}
 
 {{% faq "Wie kann ich das Sprachkürzel der URL hinzufügen?" %}}
@@ -142,13 +142,13 @@ Dazu fügst du einen entsprechenden **URL-Suffix** in den Einstellungen deiner �
 {{% /faq %}}
 
 {{% faq "Warum werden meine HTML-Angaben im TinyMCE-Editor nicht übernommen?" %}}
-Antworten findest du im Bereich [TinyMCE-Editor Konfiguration](/de/anleitungen/tinymce-konfiguration/).
+Antworten findest du im Bereich [TinyMCE-Editor Konfiguration]({{% relref "/guides/tinymce-configuration" %}}).
 {{% /faq %}}
 
 ## Dateiverwaltung
 
 {{% faq "Meine Bilder werden im Frontend nicht angezeigt, was kann ich machen?" %}}
-Überprüfe in der [Dateiverwaltung](/de/dateiverwaltung/), ob das Verzeichnis mit deinen Bildern als »Öffentlich« 
+Überprüfe in der [Dateiverwaltung]({{% relref "/file-manager" %}}), ob das Verzeichnis mit deinen Bildern als »Öffentlich« 
 gekennzeichnet ist.
 Stelle außerdem sicher, dass sich keine veraltete `.htaccess` Datei im Order `/public` oder einem übergeordneten Ordner deiner Installation befindet.
 {{% /faq %}}
@@ -166,7 +166,7 @@ Ja. Über einen DCA-Eintrag:
 ## Theme
 
 {{% faq "Warum werden Änderungen an meinen SCSS-Dateien nicht übernommen?" %}}
-Bei Änderungen an einer [SCSS Partial-Datei](/de/anleitungen/sass-less-integration#hinweis-i-umgang-mit-partials) musst 
+Bei Änderungen an einer [SCSS Partial-Datei]({{% relref "/guides/sass-less-integration#hinweis-i-umgang-mit-partials" %}}) musst 
 du im Anschluss in der »Systemwartung« den Scriptcache leeren.
 {{% /faq %}}
 
@@ -174,26 +174,26 @@ du im Anschluss in der »Systemwartung« den Scriptcache leeren.
 ## Contao Manager
 
 {{% faq "Wozu benötige ich den Contao Manager?" %}}
-Du benötigst den Contao Manager, um Contao und Erweiterung zu installieren/aktualisieren/deinstallieren. Weiterführende Informationen findest du unter [Über den Contao Manager](/de/installation/contao-manager/).
+Du benötigst den Contao Manager, um Contao und Erweiterung zu installieren/aktualisieren/deinstallieren. Weiterführende Informationen findest du unter [Über den Contao Manager]({{% relref "/installation/contao-manager" %}}).
 {{% /faq %}}
 
 {{% faq "Kann ich den Contao Manager einer bestehenden Installation hinzufügen?" %}}
-Ja, der [Contao Manager](/de/installation/contao-manager/#kann-der-contao-manager-zu-einer-bestehenden-installation-hinzugefuegt-werden) 
+Ja, der [Contao Manager]({{% relref "/installation/contao-manager#kann-der-contao-manager-zu-einer-bestehenden-installation-hinzugefuegt-werden" %}}) 
 erkennt bei der Installation deine bestehende Contao Installation.
 {{% /faq %}}
 
 {{% faq "Wie kann man den Contao Manager aktualisieren?" %}}
-Der [Contao Manager](/de/installation/contao-manager/#haeufige-fragen-zum-contao-manager) führt beim Aufruf automatisch 
+Der [Contao Manager]({{% relref "/installation/contao-manager#haeufige-fragen-zum-contao-manager" %}}) führt beim Aufruf automatisch 
 im Hintergrund eine Prüfung durch. Sollte eine neue Version verfügbar sein, aktualisiert sich der Contao Manager selbst.
 {{% /faq %}}
 
 {{% faq "Was ist die Composer Resolver Cloud?" %}}
 Die [Composer Resolver Cloud](https://composer-resolver.cloud/) erlaubt die Installation von Composer-Abhängigkeiten 
-über den [Contao Manager](/de/installation/contao-manager/), selbst wenn dein Server nicht über genug Arbeitsspeicher verfügt.
+über den [Contao Manager]({{% relref "/installation/contao-manager" %}}), selbst wenn dein Server nicht über genug Arbeitsspeicher verfügt.
 {{% /faq %}}
 
 {{% faq "Wie kann ich über den Contao-Manager den »Anwendungs-Cache« erneuern?" %}}
-Falls du den »Anwendungs-Cache« erneuern möchtest kannst du dies im [Contao Manager](/de/installation/contao-manager/) 
+Falls du den »Anwendungs-Cache« erneuern möchtest kannst du dies im [Contao Manager]({{% relref "/installation/contao-manager" %}}) 
 im Bereich »Systemwartung/Anwendungs-Cache« durchführen.
 {{% /faq %}}
 
@@ -207,7 +207,7 @@ Anschließend sollte der Contao Manager wieder laufen.
 
 {{% faq "Kann ich die ».phar« Datei umbenennen?" %}}
 Ja. Du kannst einen beliebigen Dateinamen verwenden. Allerdings ist der Contao Manager dann nicht mehr über das Backend erreichbar.
-In diesem Fall kannst du die [config.yaml](/de/system/einstellungen/#config-yml) entsprechend anpassen. Anschließend musst du über den 
+In diesem Fall kannst du die [config.yaml]({{% relref "/system/settings#config-yml" %}}) entsprechend anpassen. Anschließend musst du über den 
 Contao Manager (»Systemwartung« > »Prod.-Cache erneuern«) oder über die Konsole einmalig den Anwendungs-Cache leeren.
 
 ```yaml

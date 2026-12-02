@@ -120,4 +120,4 @@ $dolor = Input::get('dolor');
 ```
 
 
-[PageController]: /framework/page-controllers/
+[PageController]: {{% relref "/framework/page-controllers" %}}

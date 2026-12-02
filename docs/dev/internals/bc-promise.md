@@ -21,7 +21,7 @@ Therefore, our BC promise deviates from the Symfony BC promise in some regards:
 
 * Our BC promise does not cover classes and methods marked as `@experimental`. Being able to add experimental code
   is a great opportunity for us to release new features early without having to worry about the backwards compatibility
-  of the yet unstable API. You'll find more details in the [respective chapter](/internals/experimental-features).
+  of the yet unstable API. You'll find more details in the [respective chapter]({{% relref "/internals/experimental-features" %}}).
 
 * Our BC promise does not cover templates. Templates are subject to change very often and you have to compare
   them with every update of Contao. Generally, we try to only ever apply template changes in major and minor
@@ -65,4 +65,4 @@ so we can analyze and discuss if there is a possible solution.
 [SF_BC_Promise]: https://symfony.com/doc/current/contributing/code/bc.html
 [Semver]: https://semver.org/
 [Monorepo_Issues]: https://github.com/contao/contao/issues
-[Contao_ME]: /getting-started/initial-setup/managed-edition/
+[Contao_ME]: {{% relref "/getting-started/initial-setup/managed-edition" %}}

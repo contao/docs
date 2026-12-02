@@ -16,7 +16,7 @@ See also the dedicated [framework article][FrameworkInsertTags] about Insert Tag
 
 {{% notice note %}}
 Using the `replaceInsertTags` hook has been deprecated and will no longer work in Contao 6. See
-[here](/framework/insert-tags/#register-custom-insert-tags) on how to register custom insert tags.
+[here]({{% relref "/framework/insert-tags#register-custom-insert-tags" %}}) on how to register custom insert tags.
 {{% /notice %}}
 
 
@@ -159,4 +159,4 @@ class ReplaceInsertTagsListener
 
 * [\Controller\InsertTags#L1016-L1035](https://github.com/contao/contao/blob/4.7.6/core-bundle/src/Resources/contao/library/Contao/InsertTags.php#L1016-L1035)
 
-[FrameworkInsertTags]: /framework/insert-tags/
+[FrameworkInsertTags]: {{% relref "/framework/insert-tags" %}}

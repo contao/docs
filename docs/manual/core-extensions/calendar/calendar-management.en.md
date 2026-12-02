@@ -42,7 +42,7 @@ the front end.
 ### Comments
 
 You already know the Contao comment function from the "News/Blog" extension or the include element with the same name 
-[(comments)](/en/article-management/content-elements/include-elements/#comments). It is also available for calendars and 
+[(comments)]({{% relref "/article-management/content-elements/include-elements#comments" %}}). It is also available for calendars and 
 events.
 
 **Enable comments:** Here you activate the comment function for the calendar.
@@ -90,7 +90,7 @@ spambots.
 Each calendar can be exported as RSS feed if desired. RSS feeds are XML files containing your contributions, which can 
 be subscribed to with an RSS reader and integrated into another website, for example.
 
-The feeds can be integrated via the [page layout](/en/layout/theme-manager/manage-page-layouts/#rss-atom-feeds) in the 
+The feeds can be integrated via the [page layout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) in the 
 header of the page. The "header" is not the header of your page layout, but the `<head>` tag of the HTML source code.
 
 To create a new feed click on ![Manage calendar feeds]({{% asset "icons/rss.svg" %}}?classes=icon "Manage calendar feeds") 
@@ -322,7 +322,7 @@ are both exported in the RSS feed and offered for download on the website.
 
 **Disable comments:** Here you deactivate the comment function for an event.
 
-{{< version-tag "5.6" >}} **Search indexer:** Here you can specify whether the event should be included or excluded from the internal [website search](/en/layout/module-management/website-search/). By default, events inherit the search indexer setting from the page that contains the "event reader" module. If necessary, this behavior can be adjusted per event:
+{{< version-tag "5.6" >}} **Search indexer:** Here you can specify whether the event should be included or excluded from the internal [website search]({{% relref "/layout/module-management/website-search" %}}). By default, events inherit the search indexer setting from the page that contains the "event reader" module. If necessary, this behavior can be adjusted per event:
 
 - **Default:** Indexing according to the search indexer setting from the page with the "event reader" module. If no selection has been made there (-), indexing takes place according to the setting of the metadata robots tag.
 - **Always index:** Include the event, even if it has the robots tag *noindex* or the page with the "event reader" module has a different setting.
@@ -349,4 +349,4 @@ click on the desired event ![Edit event]({{% asset "icons/edit.svg" %}}?classes=
 ![Edit event]({{% asset "icons/children.svg" %}}?classes=icon "Edit event") and then on 
 ![Create a new content element]({{% asset "icons/new.svg" %}}?classes=icon "Create a new content element") **New**.
 
-In the events, all [content elements](/en/article-management/content-elements/) of Contao are available to you.
+In the events, all [content elements]({{% relref "/article-management/content-elements" %}}) of Contao are available to you.

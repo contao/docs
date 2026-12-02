@@ -3,7 +3,7 @@ title: "Experimental Features"
 description: "Experimental features allow us to gather real-world usage."
 ---
 
-Almost everything in Contao benefits from our [Backward Compatibility Promise](/internals/bc-promise). It ensures developers
+Almost everything in Contao benefits from our [Backward Compatibility Promise]({{% relref "/internals/bc-promise" %}}). It ensures developers
 know on what parts of Contao they can rely on and makes it easier to update to later versions.
 
 However, sometimes making a promise on an API is hard. Especially when we plan to introduce a huge new feature. Even though

@@ -150,7 +150,7 @@ $GLOBALS['TL_DCA']['tl_example']['list']['operations'] = [
 {{% notice "tip" %}}
 You do not have to define any settings for standard operations. Instead, you can give a list
 of which operations should be available for your data container. Contao will also check the appropriate
-[`contao_dc.<data-container>` permission](/framework/security/) for these operations.
+[`contao_dc.<data-container>` permission]({{% relref "/framework/security" %}}) for these operations.
 
 ```php
 // contao/dca/tl_example.php

@@ -91,4 +91,4 @@ your application auto-configures itself via the `Manager Plugin`s of all the ins
 bundles. You can still control all of it  through a global, application-wide `Manager Plugin` 
 that is loaded at the very end but it maybe requires a bit more code.
 
-To learn more about the `Manager Plugin` visit [its dedicated article](manager-plugin). 
+To learn more about the `Manager Plugin` visit [its dedicated article]({{% relref "/framework/manager-plugin" %}}). 

@@ -56,7 +56,7 @@ information about the `backend` scope.
 
 
 Be sure to have imported your bundle's Controllers in your `routes.yaml` *before*
-the `ContaoCoreBundle` routes. If you are developing a bundle for the Contao Managed Edition, be sure to [load your routes](/framework/manager-plugin/#the-routingplugininterface) in your `Plugin` class.
+the `ContaoCoreBundle` routes. If you are developing a bundle for the Contao Managed Edition, be sure to [load your routes]({{% relref "/framework/manager-plugin#the-routingplugininterface" %}}) in your `Plugin` class.
 
 ```yaml
 # config/routes.yaml
@@ -146,6 +146,6 @@ And that's it. Your controller should now be callable from the main back end men
 the sidebar.
 
 
-[BackEndMenuEvent]: /reference/events/#contao-backend-menu-build
+[BackEndMenuEvent]: {{% relref "/reference/events#contao-backend-menu-build" %}}
 [AsEventListenerAttribute]: https://symfony.com/doc/5.x/event_dispatcher.html#defining-event-listeners-with-php-attributes
-[RequestScope]: /framework/routing/#request-scope
+[RequestScope]: {{% relref "/framework/routing#request-scope" %}}

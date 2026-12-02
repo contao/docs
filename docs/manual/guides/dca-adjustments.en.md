@@ -16,12 +16,12 @@ practical configuration options. Here you can find a selection of helpful exampl
 Starting with Contao 4.9, the respective customizations are expected in the »contao/dca« directory. If the directories 
 do not exist yet, you have to create them first. For each Contao table you need a separate file, 
 for example »contao/dca/tl_content.php«. After that, you need to recreate the application cache via the 
-[Contao Manager](/en/installation/contao-manager/) or via the console. This step is required after every change.
+[Contao Manager]({{% relref "/installation/contao-manager" %}}) or via the console. This step is required after every change.
 
 
 {{% notice info %}}
 Do you know other practical examples? Then add your information to this collection. Detailed information how
-you can contribute to the documentation [can be found here](/en/contributing/).
+you can contribute to the documentation [can be found here]({{% relref "/contributing" %}}).
 {{% /notice %}}
 
 
@@ -62,7 +62,7 @@ $GLOBALS['TL_DCA']['tl_content']['fields']['caption']['eval']['allowHtml'] = tru
 
 {{% expand "Hide a field in the back end" %}}
 To hide the field, you change the palette and remove the field from the configuration settings of the
-[module Personal data](/en/layout/module-management/user-modules/#personal-data):
+[module Personal data]({{% relref "/layout/module-management/user-modules#personal-data" %}}):
 
 ```php
 // contao/dca/tl_member.php
@@ -91,7 +91,7 @@ unset($GLOBALS['TL_DCA']['tl_member']['fields']['company']);
 ```
 
 Note: with this change, the column `company` will be suggested for deletion when you run
-[Update tables](/en/installation/contao-installtool/#update-tables) in the Contao Install Tool!
+[Update tables]({{% relref "/installation/contao-installtool#update-tables" %}}) in the Contao Install Tool!
 {{% /expand %}}
 
 {{% expand "Show IDs in page tree" %}}

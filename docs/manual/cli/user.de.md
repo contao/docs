@@ -6,7 +6,7 @@ aliases:
 ---
 
 
-Hierüber können, nachdem die [Datenbank](/de/cli/migrate/) erstellt wurde, Contao-[Benutzer](/de/benutzerverwaltung/benutzer/) angelegt, 
+Hierüber können, nachdem die [Datenbank]({{% relref "/cli/migrate" %}}) erstellt wurde, Contao-[Benutzer]({{% relref "/user-management/users" %}}) angelegt, 
 aufgelistet und Passwörter geändert werden. 
 
 
@@ -64,6 +64,6 @@ php vendor/bin/contao-console contao:user:password --help
 
 
 {{% notice warning %}}
-Aus Sicherheitsgründen sollte außerhalb einer [lokalen Installation](/de/anleitungen/lokale-installation/) ein Passwort nicht als 
+Aus Sicherheitsgründen sollte außerhalb einer [lokalen Installation]({{% relref "/guides/local-installation" %}}) ein Passwort nicht als 
 Option direkt auf der Konsole übergeben werden, da das Passwort dann im Klartext in der Bash-History gespeichert wird.
 {{% /notice %}}

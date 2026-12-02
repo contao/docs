@@ -6,13 +6,13 @@ aliases:
 weight: 15
 ---
 
-We assume here that you want to install either the latest version or the [Long Term Support Version](https://docs.contao.org/manual/en/installation/update-contao/#long-term-support-versions) with the 
+We assume here that you want to install either the latest version or the [Long Term Support Version]({{% relref "/installation/update-contao#long-term-support-versions" %}}) with the 
 Contao Manager. This is the easiest and recommended way for beginners. Some hosting providers offer 1-click 
 installations. However, for the best user experience, we recommend using the Contao Manager or the console.
 
 This guide takes you step by step through the installation.
 
-The [Contao Manager](../../installation/contao-manager/) is a small program that runs in your web browser. It
+The [Contao Manager]({{% relref "/installation/contao-manager" %}}) is a small program that runs in your web browser. It
 downloads Contao, installs it and sets it up with a few clicks.
 
 
@@ -38,7 +38,7 @@ way to copy files between your computer and your server. Your hosting provider g
 {{% notice note %}}
 The Contao Manager needs PHP 8.1 or newer on your server. If your server has an older PHP version, the Contao Manager
 downloads an older version of itself that still works with it. Then the features of the latest version are missing,
-but you can still install and update Contao. See [system requirements](../../installation/contao-manager/#system-requirements)
+but you can still install and update Contao. See [system requirements]({{% relref "/installation/contao-manager#system-requirements" %}})
 for details.
 {{% /notice %}}
 
@@ -170,4 +170,4 @@ This is the account you use to log in to the Contao back end, where you edit you
     To manage extensions and updates later, click **Launch Contao Manager** instead, or open
     `https://example.com/contao-manager.phar.php` again.
 
-Next, you can [create the first start page](../../guides/add-first-index-page/).
+Next, you can [create the first start page]({{% relref "/guides/add-first-index-page" %}}).

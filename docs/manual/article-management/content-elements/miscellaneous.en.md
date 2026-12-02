@@ -12,7 +12,7 @@ weight: 28
 
 ## Accordion
 
-**This is a [nested content element](/en/article-management/content-elements/#nested-content-element).**
+**This is a [nested content element]({{% relref "/article-management/content-elements#nested-content-element" %}}).**
 
 The accordion effect allows you to create several sections, of which only one is open at a time. If one section is 
 selected, the first one closes automatically. The model for the implementation in Contao is the package 
@@ -65,7 +65,7 @@ The element generates the following HTML code:
 
 ## Element group
 
-**This is a [nested content element](/en/article-management/content-elements/#nested-content-element).**
+**This is a [nested content element]({{% relref "/article-management/content-elements#nested-content-element" %}}).**
 
 You can use element groups to group content and thus increase the overview in the back end. You can also use this
 element if you want to create a single child element in the content slider or accordion with multiple content elements.
@@ -98,7 +98,7 @@ The element generates the following HTML code:
 
 ## Content slider
 
-**This is a [nested content element](/en/article-management/content-elements/#nested-content-element).**
+**This is a [nested content element]({{% relref "/article-management/content-elements#nested-content-element" %}}).**
 
 The content element "Content slider" is used to create a slider from various content elements. The model for the 
 implementation in Contao is the package [Swiper](https://swiperjs.com/).

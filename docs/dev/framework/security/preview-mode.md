@@ -68,4 +68,4 @@ class FoobarController extends AbstractContentElementController
 ```
 
 
-[TokenChecker]: /reference/services#tokenchecker
+[TokenChecker]: {{% relref "/reference/services#tokenchecker" %}}

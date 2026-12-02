@@ -288,7 +288,7 @@ $size = [0, 0, '_example'];
 ```
 
 
-[ConfigReference]: /reference/config/#contao-bundle-configuration
-[SizeConfiguration]: /framework/image-processing/image-sizes/#size-configuration
-[Factory]: /framework/image-processing/image-picture-factory/
-[Studio]: /framework/image-processing/image-studio/
+[ConfigReference]: {{% relref "/reference/config#contao-bundle-configuration" %}}
+[SizeConfiguration]: {{% relref "/framework/image-processing/image-sizes#size-configuration" %}}
+[Factory]: {{% relref "/framework/image-processing/image-picture-factory" %}}
+[Studio]: {{% relref "/framework/image-processing/image-studio" %}}

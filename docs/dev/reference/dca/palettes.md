@@ -171,4 +171,4 @@ Container Array via string replacement for example. This can be a cumbersome
 tasks, especially if you want to add or remove fields at specific positions or
 groups. The [Contao Palette Manipulator][PaletteManipulator] can help in such a case.
 
-[PaletteManipulator]: ../../../framework/dca/palettemanipulator/
+[PaletteManipulator]: {{% relref "/framework/dca/palettemanipulator" %}}

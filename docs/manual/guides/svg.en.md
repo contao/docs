@@ -23,10 +23,10 @@ For our example, we use the Contao logo in SVG format (`contao.svg`):
 ```
 
 Copy the SVG file into a directory below "files" that is marked as "Public". As with other image formats, you will 
-see a preview in the [file manager](/en/file-manager/).
+see a preview in the [file manager]({{% relref "/file-manager" %}}).
 
-Then you can select the SVG file in the [content element](/en/article-management/content-elements/) of type "Image". 
-Optionally, the settings for the "[image size](/en/article-management/content-elements/#image)" can also be defined here, 
+Then you can select the SVG file in the [content element]({{% relref "/article-management/content-elements" %}}) of type "Image". 
+Optionally, the settings for the "[image size]({{% relref "/article-management/content-elements#image" %}})" can also be defined here, 
 similar to other image formats. Contao creates the following source code:
 
 ```html
@@ -37,7 +37,7 @@ similar to other image formats. Contao creates the following source code:
 </div>
 ```
 
-With different "[image size](/en/article-management/content-elements/#image)" settings we get the following 
+With different "[image size]({{% relref "/article-management/content-elements#image" %}})" settings we get the following 
 representation(s) via the "`img`" HTML element:
 
 ![SVG Contao Brand 40px]({{% asset "images/manual/guides/de/svg/contao-gray.svg" %}}?width=40px)![SVG Contao Brand 60px]({{% asset "images/manual/guides/de/svg/contao-gray.svg" %}}?width=60px)![SVG Contao Brand 80px]({{% asset "images/manual/guides/de/svg/contao-gray.svg" %}}?width=80px)![SVG Contao Brand 100px]({{% asset "images/manual/guides/de/svg/contao-gray.svg" %}}?width=100px)
@@ -49,11 +49,11 @@ The integration of SVG files using the HTML element "`img`" is one variant. More
 the SVG file "`inline`". The content of the SVG file "`<svg>...</svg>`" is directly stored in the HTML source code. 
 In this form you can then influence the presentation with CSS information.
 
-For implementation we use a [template](/en/layout/templates/) together with the Insert-Tag `{{file::*}}`. 
+For implementation we use a [template]({{% relref "/layout/templates" %}}) together with the Insert-Tag `{{file::*}}`. 
 Create a new template "mysvgicon.html5" in the directory "mysvgfolder" below the directory "Templates" and copy 
 the complete SVG code into the template file.
 
-Then you can embed the file in a [content element](/en/article-management/content-elements/) using the 
+Then you can embed the file in a [content element]({{% relref "/article-management/content-elements" %}}) using the 
 insert `{{file::mysvgfolder/mysvgicon.html5}}` tag and control it with CSS information. The output when used 
 within the content element of type "Text" (shortened):
 
@@ -111,7 +111,7 @@ block with the CSS-Class "ce_text". If you specifically want to change the SVG s
 With CSS you can color your "inline" SVG files. Do you want to change the color of 
 your SVG files without further CSS adjustments?
 
-The [insert-tag](/en/article-management/insert-tags/) `{{file::*}}` supports the passing of arguments. 
+The [insert-tag]({{% relref "/article-management/insert-tags" %}}) `{{file::*}}` supports the passing of arguments. 
 You can use it to define the color value, for example:
 
 `{{file::mysvgfolder/mysvgicon.html5?color=#ff0000}}`

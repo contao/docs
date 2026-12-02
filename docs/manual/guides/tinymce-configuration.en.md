@@ -17,8 +17,8 @@ preconfigured for Contao. A custom configuration is optional.
 Your individual configuration is done via the template `be_tinyMCE.html5`. Here you can find the configuration set 
 by Contao and you can change the settings in an update proof way.
 
-Create a new [template](/en/layout/templates/) from  "Layout > Templates" in the 
-[navigation area](/en/administration-area/call-and-structure-of-the-backend/#the-navigation-area) and
+Create a new [template]({{% relref "/layout/templates" %}}) from  "Layout > Templates" in the 
+[navigation area]({{% relref "/administration-area/accessing-and-structure-of-the-backend#the-navigation-area" %}}) and
 select the template `be_tinyMCE.html5`.
 
 {{% notice info %}}
@@ -28,7 +28,7 @@ be closed with a comma. After saving the template, your changes are applied imme
 {{% /notice %}}
 
 {{% notice tip %}}
-You can also use [template inheritance](/en/layout/templates/php/template-inheritance/) in order to
+You can also use [template inheritance]({{% relref "/layout/templates/php/template-inheritance" %}}) in order to
 only adjust parts of the default `be_tinyMCE` template to your needs.
 {{% /notice %}}
 
@@ -81,7 +81,7 @@ Then the Contao default configuration of the editor will be used again.
 ### The TinyMCE "extended_valid_elements" definition
 
 In the "`Settings > Security`" section you can define 
-[allowed HTML tags](/en/system/settings/#security-settings). It might happen that this information 
+[allowed HTML tags]({{% relref "/system/settings#security-settings" %}}). It might happen that this information 
 alone is not sufficient.
 
 For example, if you use the [Contao logo](https://fontawesome.com/icons/contao?s=&f=brands) in a content element of 
@@ -92,7 +92,7 @@ type "Enumeration" with available "Font Awesome" as follows, your entries will n
 ```
 
 Even if the HTML element `<i>` is already included in the area 
-[Allowed HTML tags](/en/system/settings/#security-settings), you have to enable this for the TinyMCE. 
+[Allowed HTML tags]({{% relref "/system/settings#security-settings" %}}), you have to enable this for the TinyMCE. 
 For this, add "extended_valid_elements" to the beginning of the line in the template:
 
 ```js

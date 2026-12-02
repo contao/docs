@@ -11,7 +11,7 @@ aliases:
 Aktualisierung an deinem System vornehmen möchtest.
 
 Ausserdem hast du die Möglichkeit das Frontend für jeden 
-[Startpunkt einer Website](/de/seitenstruktur/website-startseite/#website-einstellungen) in den 
+[Startpunkt einer Website]({{% relref "/site-structure/pages-as-central-elements/website-root#website-einstellungen" %}}) in den 
 Wartungsmodus zu versetzen.
 
 
@@ -32,7 +32,7 @@ php vendor/bin/contao-console contao:maintenance-mode [options] [<state>]
 | `disable` oder `off` | Hebt den Wartungsmodus für die Contao-Installation auf. |
 
 {{% notice note %}}
-Wie du das Wartungstemplate anpassen kannst, erfährst du in unserer [Anleitung](../../anleitungen/wartungstemplate-anpassen/).
+Wie du das Wartungstemplate anpassen kannst, erfährst du in unserer [Anleitung]({{% relref "/guides/maintenance-template" %}}).
 {{% /notice %}}
 
 {{% notice tip %}}

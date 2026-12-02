@@ -9,7 +9,7 @@ weight: 8
 ---
 
 To effectively use Contao, you need to understand the basic principles and the structure of the system. A condensed 
-summary of this can be found in the section [Quick start with Contao](/en/introduction/contao-quickstart/). In the following chapters, you will find a 
+summary of this can be found in the section [Quick start with Contao]({{% relref "/introduction/contao-quickstart" %}}). In the following chapters, you will find a 
 detailed explanation of the contents.
 
 {{% children %}}

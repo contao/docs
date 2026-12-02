@@ -6,7 +6,7 @@ aliases:
 weight: 7
 ---
 
-In the [navigation area](/en/administration-area/call-and-structure-of-the-backend/#the-navigation-area) "Layout" you will find all modules related to design with which you can define the look and feel of your website.
+In the [navigation area]({{% relref "/administration-area/accessing-and-structure-of-the-backend#the-navigation-area" %}}) "Layout" you will find all modules related to design with which you can define the look and feel of your website.
 
 {{% children %}}
 

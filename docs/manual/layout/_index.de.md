@@ -7,7 +7,7 @@ aliases:
 weight: 7
 ---
 
-Im [Navigationsbereich](../administrationsbereich/aufruf-und-aufbau-des-backends/#der-navigationsbereich) »Layout« 
+Im [Navigationsbereich]({{% relref "/administration-area/accessing-and-structure-of-the-backend#der-navigationsbereich" %}}) »Layout« 
 befinden sich alle designrelevanten Module, mit denen du das Aussehen und die Struktur deiner Webseite festlegen kannst.
 
 {{% children %}}

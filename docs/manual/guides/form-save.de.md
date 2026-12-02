@@ -18,7 +18,7 @@ Alternative die [Erweiterung Leads](https://extensions.contao.org/?q=Leads&pages
 
 Im ersten Beispiel verwenden wir zur Speicherung die in Contao zur Verfügung stehenden Möglichkeiten zusammen mit dem
 [Hook](https://docs.contao.org/dev/reference/hooks/) »[prepareFormData](https://docs.contao.org/dev/reference/hooks/prepareFormData/)«.
-Im Backend werden die Reservierungen in der [Terminverwaltung](/de/core-erweiterung/kalender/terminverwaltung/) aufgeführt. 
+Im Backend werden die Reservierungen in der [Terminverwaltung]({{% relref "/core-extensions/calendar/calendar-management" %}}) aufgeführt. 
 
 Im zweiten Beispiel nutzen wir zur Speicherung und Backend-Darstellung der Daten 
 die [Erweiterung Leads](https://extensions.contao.org/?q=Leads&pages=1&p=terminal42%2Fcontao-leads).
@@ -26,8 +26,8 @@ die [Erweiterung Leads](https://extensions.contao.org/?q=Leads&pages=1&p=termina
 
 ## Formularaufbau
 
-Für unser Beispiel halten wir den Formularaufbau übersichtlich. Über den [Formulargenerator](/de/formulargenerator/)
-erstellst du ein neues Formular mit dem Titel `Reservierung`. Als [Formularfelder](/de/formulargenerator/formularfelder/) 
+Für unser Beispiel halten wir den Formularaufbau übersichtlich. Über den [Formulargenerator]({{% relref "/form-generator" %}})
+erstellst du ein neues Formular mit dem Titel `Reservierung`. Als [Formularfelder]({{% relref "/form-generator/form-fields" %}}) 
 benötigen wir lediglich folgende Feldtypen zusammen mit einem 
 [Absendefeld](http://localhost:1313/de/formulargenerator/formularfelder/#absendefeld):
 
@@ -41,7 +41,7 @@ benötigen wir lediglich folgende Feldtypen zusammen mit einem
 
 ## Beispiel I
 
-Die Daten sollen im Backend über die [Terminverwaltung](/de/core-erweiterung/kalender/terminverwaltung/) zur Verfügung 
+Die Daten sollen im Backend über die [Terminverwaltung]({{% relref "/core-extensions/calendar/calendar-management" %}}) zur Verfügung 
 stehen. Erstelle dir dazu ein neues Kalender mit dem Namen `Reservierungen`.
 
 In den Einstellungen deines Formulars aktivierst du nun die Option 
@@ -176,10 +176,10 @@ vorgenommen hast.
 ### Fazit
 
 Zum aktuellen Zeitpunkt werden deine Formulardaten gespeichert und können im Backend im entsprechenden 
-[Kalender](/de/core-erweiterung/kalender/terminverwaltung/) eingesehen und auch geändert werden. Zusätzlich könntest du hier 
+[Kalender]({{% relref "/core-extensions/calendar/calendar-management" %}}) eingesehen und auch geändert werden. Zusätzlich könntest du hier 
 weitere Einträge manuell pflegen.
 
-Weiterhin stehen dir alle [Frontend Module](/de/core-erweiterung/kalender/frontend-module/#template-einstellungen) 
+Weiterhin stehen dir alle [Frontend Module]({{% relref "/core-extensions/calendar/frontend-modules#template-einstellungen" %}}) 
 (z. B. der Mini-Kalendar) zwecks Darstellung dieses Kalenders zur Verfügung.
 
 
@@ -212,8 +212,8 @@ Weiterhin musst du in jedem Formularfeld, das gespeichert werden soll, dies expl
 jeweiligen Formularfeldern die Auswahl »In Anfrage speichern« auf »ja« setzen.
 
 Die Erweiterung bietet keine eigenen Frontend Module zur Darstellung. Hierzu kannst du dann die 
-Core-Erweiterung [Auflistungen](/de/layout/modulverwaltung/anwendungen/#auflistung) nutzen. 
-Erstelle dir ein neues [Modul](/de/layout/modulverwaltung/) vom 
+Core-Erweiterung [Auflistungen]({{% relref "/layout/module-management/applications#auflistung" %}}) nutzen. 
+Erstelle dir ein neues [Modul]({{% relref "/layout/module-management" %}}) vom 
 Typ `Auflistung` mit folgenden Angaben:
 
 

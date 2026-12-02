@@ -199,11 +199,11 @@ if ( substr_count($strCSS, $strDelimiter) > 0 ) {
 
 {{% notice tip %}}
 The script expects the contents within a HTML block `<div class="filter-container">...</div>`. For a clearer backend 
-display, you could use the Contao [Accordeon elements](/en/article-management/content-elements/#accordion) 
+display, you could use the Contao [Accordeon elements]({{% relref "/article-management/content-elements#accordion" %}}) 
 »Envelope start« and »Envelope end« for other purposes. In the element »Envelope start« you then use the CSS class 
 »filter-container«.<br><br>
 Furthermore, for simplicity's sake, we have entered the JavaScript references directly in the content element. 
-Alternatively, you could also store them as [JavaScript Asset](/en/layout/templates/php/template-assets/) in the template.
+Alternatively, you could also store them as [JavaScript Asset]({{% relref "/layout/templates/php/template-assets" %}}) in the template.
 {{% /notice %}}
 
 {{% notice note %}}
@@ -252,8 +252,8 @@ PaletteManipulator::create()
 ```
 
 In order for Contao to take over this information, you have to update the »application cache« in the 
-»System maintenance« section of the [Contao Manager](/en/installation/contao-manager/). Then call the 
-[Contao installation tool](/en/installation/contao-installtool/). The tool recognizes the new field and offers you to create it in the database table 
+»System maintenance« section of the [Contao Manager]({{% relref "/installation/contao-manager" %}}). Then call the 
+[Contao installation tool]({{% relref "/installation/contao-installtool" %}}). The tool recognizes the new field and offers you to create it in the database table 
 »tl_content«. Every time you change the file »contao/dca/tl_content.php« this will be necessary again.
 
 The content element of type »`Text`« now contains a new input field (As key/value pair) for our data-attributes below 
@@ -351,7 +351,7 @@ The »RSCE« extension is based on the existing Contao conventions. You only nee
 specified template directory of your theme. You can then edit and maintain them within Contao.
 
 These files are a ».php« configuration file with [Contao DCA](https://docs.contao.org/dev/reference/dca/) information 
-and a «.html5« [template file](/en/layout/templates/) for output. You have to consider the following convention for the file names:
+and a «.html5« [template file]({{% relref "/layout/templates" %}}) for output. You have to consider the following convention for the file names:
 
 The name of the template file must start with »rsce_«, the configuration file must have the same name as the template 
 and additionally the suffix »_config«: For example »rsce_my_filter.html5« and »rsce_my_filter_config.php«.
@@ -429,7 +429,7 @@ instead of the previous content elements of type »HTML«.
 {{% /notice %}}
 
 {{% notice info %}}
-The extension »[MetaModels](/en/extensions/metamodels/)« follows a similar approach and does not confront you with a direct Contao 
+The extension »[MetaModels]({{% relref "/extensions/metamodels" %}})« follows a similar approach and does not confront you with a direct Contao 
 »DCA configuration«. However, this extension goes far beyond the requirements that are necessary here. The learning 
 curve (see [documentation](https://metamodels.readthedocs.io/de/latest/)) is accordingly higher.
 {{% /notice %}}

@@ -518,10 +518,10 @@ class MyWrapperElementController extends AbstractContentElementController
 * [Customize Caching][caching]
 
 
-[palettes]: /reference/dca/palettes/
-[templates]: /framework/templates/
-[caching]: /framework/caching/
-[modules]: /framework/front-end-modules/
-[fragments]: /framework/caching/#caching-fragments
-[LegacyTemplates]: /framework/templates/legacy/
-[TwigTemplates]: /framework/templates/
+[palettes]: {{% relref "/reference/dca/palettes" %}}
+[templates]: {{% relref "/framework/templates" %}}
+[caching]: {{% relref "/framework/caching" %}}
+[modules]: {{% relref "/framework/front-end-modules" %}}
+[fragments]: {{% relref "/framework/caching#caching-fragments" %}}
+[LegacyTemplates]: {{% relref "/framework/templates/legacy" %}}
+[TwigTemplates]: {{% relref "/framework/templates" %}}

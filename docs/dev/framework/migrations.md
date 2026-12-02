@@ -116,4 +116,4 @@ class CustomerNameMigration extends AbstractMigration
 * [Contao's console commands][commands]
 
 
-[commands]: /reference/commands/
+[commands]: {{% relref "/reference/commands" %}}
