@@ -51,10 +51,9 @@ Für die neuste Version benötigst du:
 - PHP Einstellung *allow_url_fopen* muss aktiv sein
 
 {{% notice note %}}
-Der Contao Manager kann auch bei PHP 5 oder PHP 7 installiert werden. Beim ersten Aufruf
-wird automatisch die PHP-Version erkannt und eine entsprechend kompatible Version heruntergeladen.
-Funktionen der neueren Version sind dann natürlich nicht verfügbar, aber Contao und Erweiterungen können weiterhin
-installiert bzw. aktualisiert werden.
+Hat dein Server eine ältere PHP-Version, lädt der Contao Manager beim ersten Aufruf eine ältere Version von sich
+selbst herunter, die mit dieser PHP-Version noch funktioniert. Funktionen der neuesten Version sind dann nicht
+verfügbar, aber Contao und Erweiterungen können weiterhin installiert bzw. aktualisiert werden.
 {{% /notice %}}
 
 ### Hosting-Konfiguration
@@ -74,21 +73,22 @@ Pro Contao-Installation wird deshalb eine eigene (Sub)Domain benötigt.
 
 Der Contao Manager besteht aus einer einzelnen Datei, welche über [contao.org](https://contao.org/de/download.html) 
 heruntergeladen werden kann. Nach erfolgreichem Download erhältst du eine Datei `contao-manager.phar.php`. 
-Übertrage diese Datei in das Verzeichnis `public` auf deinem Webserver.
+Übertrage diese Datei in das Verzeichnis `public` auf deinem Webserver. Benenne sie nicht um.
 
 
 ### Contao Manager aufrufen
 
-Rufe anschließend mit deinem Browser die URL `www.example.com/contao-manager.phar.php` auf. Du solltest nun 
+Rufe anschließend mit deinem Browser die URL `www.example.com/contao-manager.phar.php` auf. Beim ersten Aufruf lädt
+die Datei den aktuellen Contao Manager herunter, ersetzt sich selbst damit und lädt die Seite neu. Du solltest nun
 die Willkommensseite des Contao Managers sehen.
 
-![Willkommensseite des Contao Managers]({{% asset "images/manual/installation/de/willkommensseite-des-contao-managers.png" %}}?classes=shadow)
+![Willkommensseite des Contao Managers]({{% asset "images/manual/installation/de/welcomepage-contao-manager.png" %}}?classes=shadow)
 
 
 ### Grundkonfiguration
 
 Bevor du nun Contao installierst, muss der Manager selbst konfiguriert werden. Lege dazu einen neuen Benutzer an, indem 
-du einen Benutzernamen und ein Passwort vergibst. Das Passwort ist unabhängig von der späteren Contao Installation.
+du einen Benutzernamen vergibst und einen Passkey oder ein Passwort anlegst. Dieses Konto ist unabhängig von der späteren Contao-Installation.
 
 Der Contao Manager benötigt keine eigene Datenbank. Die Konfiguration des Contao Managers wird in der 
 `manager.json` und die Benutzerdaten in der `users.json` im Verzeichnis 
@@ -100,7 +100,7 @@ Der Contao Manager benötigt keine eigene Datenbank. Die Konfiguration des Conta
 Der Contao Manager benötigt den Pfad zum PHP-Binary und weitere Server-Informationen, um Hintergrund-Prozesse korrekt 
 auszuführen. In der Regel wird der Pfad automatisch erkannt.
 
-![Serverkonfiguration]({{% asset "images/manual/installation/de/serverkonfiguration.png" %}}?classes=shadow)
+![Serverkonfiguration]({{% asset "images/manual/installation/de/server-configuration.png" %}}?classes=shadow)
 
 
 #### Composer Resolver Cloud
@@ -112,7 +112,8 @@ Auflösung der Abhängigkeiten an einen Cloud-Dienst der [Contao Association](ht
 
 
 Nach der erfolgreichen Grundkonfiguration kann nun 
-[Contao installiert](../contao-installieren/#contao-mit-dem-contao-manager-installieren) werden.
+[Contao installiert](../contao-installieren/#contao-mit-dem-contao-manager-installieren) werden. Der
+[Quickstart](../../installation/quickstart/) zeigt alle Schritte mit Screenshots.
 
 
 ## Häufige Fragen zum Contao Manager {#haeufige-fragen-zum-contao-manager}
@@ -123,8 +124,8 @@ Nach der erfolgreichen Grundkonfiguration kann nun
 Grundsätzlich ist ein manuelles Update nicht nötig. Der Manager führt automatisch im Hintergrund eine Prüfung durch. 
 Sollte eine neue Version verfügbar sein, aktualisiert sich der Manager selbst.
 
-Bei Problemen kannst du jederzeit die aktuellste `contao-manager.phar` herunterladen und diese manuell 
-[per FTP hochladen und ersetzen](#download-und-installation).
+Bei Problemen kannst du jederzeit die aktuellste Datei `contao-manager.phar.php` herunterladen und diese manuell 
+per FTP hochladen und [ersetzen](#download-und-installation).
 
 
 ### Hast du die Zugangsdaten vom Contao Manager vergessen?
@@ -167,8 +168,7 @@ und dem neuen Konto eine der folgenden Berechtigungen vergeben:
 ### Kann der Contao Manager zu einer bestehenden Installation hinzugefügt werden? {#kann-der-contao-manager-zu-einer-bestehenden-installation-hinzugefuegt-werden}
     
 Ja, wenn du eine Contao Installation in der Managed Edition verwendest, dann kann der Contao Manager nachinstalliert 
-werden. Dazu einfach die `contao-manager.phar` in das Verzeichnis `public` laden und mit der 
-Dateiendung `.php` versehen.
+werden. Dazu einfach die Datei `contao-manager.phar.php` in das Verzeichnis `public` laden und im Browser aufrufen.
 
 Der Manager erkennt bei der Grundinstallation, dass bereits Contao installiert ist.
 
