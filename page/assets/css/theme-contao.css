@@ -26,9 +26,10 @@
     --MENU-SECTIONS-BG-color: #172b3b;
     --MENU-SECTIONS-LINK-color: #d3d5d7;
     --MENU-SECTIONS-LINK-HOVER-color: #fff;
-
     --MENU-SECTION-ACTIVE-CATEGORY-BG-color: #172b3b;
     --MENU-SECTION-ACTIVE-CATEGORY-color: #fff;
+
+    --MENU-VISITED-color: var(--PRIMARY-color);
 
     --EXPAND-BG-color: rgba(253, 253, 253, 0.8);
     --EXPAND-BORDER-color: rgba(218, 218, 218, 1);
