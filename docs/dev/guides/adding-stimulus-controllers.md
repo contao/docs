@@ -62,7 +62,7 @@ Read more about developing Stimulus controllers [here][StimulusControllers].
 If your controller modifies the DOM or needs cleanup, see [Turbo-compatible Stimulus controllers][StimulusBackend] for
 notes on idempotency, disconnecting and Turbo's cache.
 
-[AddingBackendAssets]: /guides/adding-back-end-assets
+[AddingBackendAssets]: {{% relref "/guides/adding-back-end-assets" %}}
 [SymfonyWebpackEncore]: https://symfony.com/doc/current/frontend/encore
 [StimulusControllers]: https://stimulus.hotwired.dev/handbook/introduction
-[StimulusBackend]: /internals/_stimulus-backend
+[StimulusBackend]: {{% relref "/internals/_stimulus-backend" %}}
