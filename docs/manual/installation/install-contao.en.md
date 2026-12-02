@@ -15,6 +15,9 @@ There are two ways to install Contao on your server, using the graphical user in
 
 ## Installation with the Contao Manager
 
+A step-by-step guide for the whole installation with screenshots is in the
+[quick start](../../installation/quickstart/).
+
 
 ### Install Contao Manager
 
@@ -30,7 +33,7 @@ configuration and click the "Install" button.
 ![Installing Contao with Contao Manager]({{% asset "images/manual/installation/en/contao-manager-setup.png" %}}?classes=shadow)
 
 The installation can now take several minutes. Details about the installation process can be displayed by clicking the 
-following icon![Show/Hide Console Output]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon).
+following icon![Show/Hide Console Output]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon&lightbox=false).
 
 ![Contao is installed]({{% asset "images/manual/installation/en/contao-manager-background-task.png" %}}?classes=shadow)
 
