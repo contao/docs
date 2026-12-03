@@ -69,7 +69,7 @@ take you directly to the Parent View of the child records.
 your entries are saved and you are taken directly to the editing view for the child elements.
 
 **Save and back:** Clicking this button will save your entries and close the form. You will be forwarded to the parent 
-page, e.g. from a content element directly to the article overview.
+page, e.g. from a content element directly to the article overview. {{< version "5.7" >}} This operation does not exist anymore.
 
 Go to the [keyboard shortcuts in edit mode]({{% relref "/administration-area/back-end-keyboard-shortcuts#keyboard-shortcuts-in-edit-mode" %}}).
 

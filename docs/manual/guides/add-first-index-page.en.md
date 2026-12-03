@@ -137,7 +137,7 @@ _Neu_ icon to create a new [content element]({{% relref "/article-management/con
 you want to insert the content element. Choose the selection that Contao suggests.
 
 In **Element type** you can select the available content elements. The default setting is _Text_. 
-For our example, just fill in the information **Headline**, **Text** and confirm with _Save and go back_.
+For our example, just fill in the information **Headline**, **Text** and confirm with _Save and close_.
 
 ![The content element Text]({{% asset "images/manual/guides/en/first-page/content-type-text.png" %}}?classes=shadow)
 

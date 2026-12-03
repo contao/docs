@@ -42,7 +42,7 @@ The following abbreviations are also available in edit mode:
 | {{< accesskey "n" >}} | Save and **n**ew                   | Saves the current form and creates a new record.                                                          |
 | {{< accesskey "d" >}} | Save&nbsp;and&nbsp;**d**uplicate   | Saves the current input form and duplicates the record.                                                   |
 | {{< accesskey "e" >}} | Save and **e**dit                  | Saves the current form and redirects to the child records view, e.g. when creating style sheets.          |
-| {{< accesskey "g" >}} | Save and **g**o back               | Saves the current form and redirects to the parent page, e.g. from a content element to the article tree. |
+| {{< accesskey "g" >}} | Save and **g**o back               | Saves the current form and redirects to the parent page, e.g. from a content element to the article tree. {{< version "5.7" >}} This operation does not exist anymore. |
 
 
 ## Keyboard shortcuts in "edit multiple" mode
