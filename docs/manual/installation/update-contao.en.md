@@ -21,20 +21,20 @@ technical so we will quickly get familiar with the terminology used:
 ### Major release
 
 A major release is a completely new version of the software where many basic things have been changed and existing pages 
-may not work anymore. The current major release of Contao is **version 5** when writing these lines.
+may not work anymore. The current major release of Contao is **{{% major-version %}}** when writing these lines.
 
 
 ### Minor release
 
 A minor release is a kind of milestone on the development path where new features have been added. Minor changes to 
 existing pages might therefore be necessary. When writing these lines, the current minor version of Contao 
-is **version {{% siteparam "currentContaoVersion" %}}**.
+is **version {{% minor-version %}}**.
 
 
 ### Bugfix release
 
 A bugfix release is a maintenance release whose primary purpose is to fix bugs.
-For example **version {{% siteparam "currentContaoVersion" %}}.1**.
+For example **version {{% minor-version %}}.1**.
 
 
 ### Long-Term Support Versions
@@ -115,7 +115,7 @@ If you are updating for a [minor release](#minor-release), you need to specify t
 {
     …
     "require": {
-        "contao/manager-bundle": "{{% siteparam "currentContaoVersion" %}}.*",
+        "contao/manager-bundle": "{{% minor-version %}}.*",
         …
     },
     …
