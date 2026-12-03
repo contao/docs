@@ -979,7 +979,7 @@ class ExampleSerpPreviewUrlCallbackListener
 
 ### `fields.<FIELD>.eval.title_tag`
 
-Allows you to modify the title tag of the serp preview field.
+Allows you to modify the title tag of the [SERP preview widget]({{% relref "/reference/widgets/serp-preview" %}}).
 
 {{% expand "Parameters" %}}
 * `\Contao\Model` Model object (class from the table)
