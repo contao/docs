@@ -32,8 +32,8 @@ full Unicode support.
 ## Example
 
 ```php
-// …
-'myMargins' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['myMargins'] = [
     'label' => ['Margins', 'The margins for this element.'],
     'inputType' => 'trbl',
     'options' => 'px', '%', 'em', 'rem',
@@ -45,6 +45,5 @@ full Unicode support.
             'collation' => 'ascii_bin',
         ],
     ],
-],
-// …
+];
 ```

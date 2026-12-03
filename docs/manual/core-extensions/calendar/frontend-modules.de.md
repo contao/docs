@@ -133,7 +133,7 @@ konfigurierten Leseseite für kanonische Links verwendet wird.
 **Kommentartemplate:** Hier kannst du das Kommentartemplate auswählen.
 
 Details zum Markup der Kommentare findest du im Abschnitt
-[Kommentare](/de/artikelverwaltung/inhaltselemente/include-elemente/#kommentare).
+[Kommentare]({{% relref "/article-management/content-elements/include-elements#kommentare" %}}).
 
 
 ## Eventliste

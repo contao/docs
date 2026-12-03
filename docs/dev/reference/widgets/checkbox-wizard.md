@@ -22,4 +22,4 @@ JavaScript template files. It is also used for the image format of responsive im
 influence the order of their output in the front end.
 
 
-[CheckboxWidget]: /reference/widgets/checkbox/
+[CheckboxWidget]: {{% relref "/reference/widgets/checkbox" %}}

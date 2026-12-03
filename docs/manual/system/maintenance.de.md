@@ -23,12 +23,12 @@ Frontend-Vorschau umgehen.
 Dieser Modus ist dann sinnvoll, wenn größere Umbauarbeiten im Backend vorgenommen werden müssen und die Auswirkungen
 im Frontend nicht sofort sichtbar sein sollen.
 
-Der Wartungsmodus wurde für die Contao-Version 4.13 neugeschrieben. Über die [Kommandozeile](/de/cli/maintenance-mode/) 
+Der Wartungsmodus wurde für die Contao-Version 4.13 neugeschrieben. Über die [Kommandozeile]({{% relref "/cli/maintenance-mode" %}}) 
 kann die komplette Contao-Installation (Back- und Frontend) in den Wartungsmodus versetzt werden. Diese Funktion ist 
 sehr nützlich, wenn du eine Aktualisierung an deinem System vornehmen möchtest.
 
 Ausserdem hast du die Möglichkeit das Frontend für jeden 
-[Startpunkt einer Website](/de/seitenstruktur/website-startseite/#website-einstellungen) in den Wartungsmodus zu 
+[Startpunkt einer Website]({{% relref "/site-structure/pages-as-central-elements/website-root#website-einstellungen" %}}) in den Wartungsmodus zu 
 versetzen.
 
 
@@ -181,7 +181,7 @@ zu aktualisieren.
 ![Daten manuell bereinigen]({{% asset "images/manual/system/de/daten-manuell-bereinigen.png" %}}?classes=shadow)
 
 
-[BackendSettings]: /de/system/einstellungen/
+[BackendSettings]: {{% relref "/system/settings" %}}
 [SymfonyUrlCommands]: https://symfony.com/doc/4.4/routing.html#generating-urls-in-commands
 [HttpClientOptions]: https://symfony.com/doc/current/reference/configuration/framework.html#reference-http-client
 [Google_Robots_Txt]: https://developers.google.com/search/docs/crawling-indexing/robots/intro

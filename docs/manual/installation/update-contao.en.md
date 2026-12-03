@@ -21,20 +21,20 @@ technical so we will quickly get familiar with the terminology used:
 ### Major release
 
 A major release is a completely new version of the software where many basic things have been changed and existing pages 
-may not work anymore. The current major release of Contao is **version 5** when writing these lines.
+may not work anymore. The current major release of Contao is **{{% major-version %}}** when writing these lines.
 
 
 ### Minor release
 
 A minor release is a kind of milestone on the development path where new features have been added. Minor changes to 
 existing pages might therefore be necessary. When writing these lines, the current minor version of Contao 
-is **version {{% siteparam "currentContaoVersion" %}}**.
+is **version {{% minor-version %}}**.
 
 
 ### Bugfix release
 
 A bugfix release is a maintenance release whose primary purpose is to fix bugs.
-For example **version {{% siteparam "currentContaoVersion" %}}.1**.
+For example **version {{% minor-version %}}.1**.
 
 
 ### Long-Term Support Versions
@@ -70,7 +70,7 @@ icon ![Show/Hide Console Output]({{% asset "icons/konsolenausgabe.png" %}}?class
 
 ### Update database tables
 
-Open the [Contao install tool](../contao-installtool/) and check if any changes to your database are necessary after 
+Open the [Contao install tool]({{% relref "/installation/contao-installtool" %}}) and check if any changes to your database are necessary after 
 the update. If necessary, make the suggested changes and then close the install tool.
 
 Your Contao installation is now up to date.
@@ -78,7 +78,7 @@ Your Contao installation is now up to date.
 ## Updating via the command line {#update-via-the-command-line}
 
 {{% notice info %}}
- To update Contao via the command line you need to have Composer [installed](../install-contao/#install-composer). 
+ To update Contao via the command line you need to have Composer [installed]({{% relref "/installation/install-contao#install-composer" %}}). 
  {{% /notice %}}
 
 {{% notice info %}}
@@ -115,7 +115,7 @@ If you are updating for a [minor release](#minor-release), you need to specify t
 {
     …
     "require": {
-        "contao/manager-bundle": "{{% siteparam "currentContaoVersion" %}}.*",
+        "contao/manager-bundle": "{{% minor-version %}}.*",
         …
     },
     …
@@ -130,7 +130,7 @@ $ composer update
 
 ### Update database tables
 
-Open the [Contao install tool](../contao-installtool/) and check if any changes to your database are necessary after 
+Open the [Contao install tool]({{% relref "/installation/contao-installtool" %}}) and check if any changes to your database are necessary after 
 the update. If necessary, make the suggested changes and then close the install tool.
 
 Instead of using the Contao install tool, (with Contao 4.9 or later) you can use the command
@@ -157,7 +157,7 @@ What do you need on your computer?
 
 - any directory you work in (your working directory)
 - PHP, ideally in the same version as used on your hosting
-- Composer (we assume here that you [install](../install-contao/#install-composer) Composer globally)
+- Composer (we assume here that you [install]({{% relref "/installation/install-contao#install-composer" %}}) Composer globally)
 - copies of the `composer.json` and `composer.lock` of the Contao installation at your hoster
 
 What do you _not_ need?
@@ -204,7 +204,7 @@ Finally you have to update the database tables.
 
 ### Update database tables
 
-Open the [Contao-Installtool](../contao-installtool/) and check if changes to your database are necessary. If necessary, 
+Open the [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) and check if changes to your database are necessary. If necessary, 
 make the suggested changes and then close the install tool.
 
 Instead of the Contao install tool, (with Contao 4.9 or later) you can use the command line and run the command 

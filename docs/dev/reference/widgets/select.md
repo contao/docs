@@ -53,8 +53,8 @@ Depending on the widget configuration, the widget persists different values to t
 If you simply want to select an option from a fixed set.
 
 ```php
-// …
-'isVisible' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['isVisible'] = [
     'label' => ['Visibility', 'Whether this element is visible on the page'],
 
     'inputType' => 'select',
@@ -65,8 +65,7 @@ If you simply want to select an option from a fixed set.
         'length' => 8, // Must be large enough to store all possible values
         'default' => 'auto',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -76,8 +75,8 @@ If you simply want to select an option from a fixed set.
 If you simply want to select one option from a fixed set of grouped options.
 
 ```php
-// …
-'mySelect' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['mySelect'] = [
     'label' => ['Select', 'Help text'],
     'inputType' => 'select',
     'options' => [
@@ -95,8 +94,7 @@ If you simply want to select one option from a fixed set of grouped options.
         'length' => 16, // Must be large enough to store all possible options
         'default' => '',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -106,8 +104,8 @@ If you simply want to select one option from a fixed set of grouped options.
 You can also dynamically generate the options array to filter them as you wish. See the [options callback]({{% relref "reference/dca/callbacks#fields-field-options" %}}) for further examples. 
 
 ```php
-// …
-'mySelect' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['mySelect'] = [
     'label' => ['Select', 'Help text'], // Or a reference to the global language array
     'inputType' => 'select',
     'options_callback' => [
@@ -121,8 +119,7 @@ You can also dynamically generate the options array to filter them as you wish. 
         'length' => 16, // Must be large enough to store all possible options
         'default' => '',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -132,8 +129,8 @@ You can also dynamically generate the options array to filter them as you wish. 
 You can generate an options array from another table with the `foreignKey` property. 
 
 ```php
-// …
-'myUsers' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['myUsers'] = [
     'label' => ['My Users', 'Help text'], // Or a reference to the global language array
     'inputType' => 'select',
     'foreignKey' => 'tl_user.name', // Will use `name` as label, and the user `id` as value
@@ -145,8 +142,7 @@ You can generate an options array from another table with the `foreignKey` prope
         'unsigned' => true,
         'default' => 0,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}

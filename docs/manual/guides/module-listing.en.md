@@ -12,11 +12,11 @@ tags:
 
 We would like to realise a list of members together with a map display via the service provider 
 [OpenStreetMap](https://www.openstreetmap.org/) for a fictitious club site. For this we need corresponding 
-Contao [members](/en/user-management/members/) who can be assigned to one or more Contao 
-[member groups](/en/user-management/members/) (e.g. »tournament riders« or »board«).
+Contao [members]({{% relref "/user-management/members" %}}) who can be assigned to one or more Contao 
+[member groups]({{% relref "/user-management/members" %}}) (e.g. »tournament riders« or »board«).
 
 These details are stored in the database table `tl_member` and can then be queried via the module of the »Type« 
-[listing](/en/layout/module-management/applications/).
+[listing]({{% relref "/layout/module-management/applications" %}}).
 
 {{% notice note %}}
 For list display of existing members you could also install the extension 
@@ -27,9 +27,9 @@ using the module »Listing« we can implement this without any extension.
 
 ## Module type »Listing«
 
-The Contao frontend module of the »type« [listing](/en/layout/module-management/applications/) is mostly underestimated. 
+The Contao frontend module of the »type« [listing]({{% relref "/layout/module-management/applications" %}}) is mostly underestimated. 
 From any database table you can retrieve records that can then be output to the frontend using 
-[template](/en/layout/templates/) files.
+[template]({{% relref "/layout/templates" %}}) files.
 
 The module realizes a comfortable input of simple SQL queries. The results are then displayed by default, among other 
 things to display a list (template: `list_default.html5`) with optional links to detail pages (template: `info_default.html5`).
@@ -64,7 +64,7 @@ condition: `disable != 1 AND groups LIKE '%"2"%'`.
 The template »list_default.html5« is extensive, because it considers all eventualities of the representation in interaction 
 with the module. For our example, together with the following information regarding the map display, we simplify the template.
 
-Create a new template »list_default_member.html5« in the [template directory](/en/layout/templates/php/manage-template/) you 
+Create a new template »list_default_member.html5« in the [template directory]({{% relref "/layout/templates/php/manage-template" %}}) you 
 have specified under »Themes« and then use this in your module »Listing«:
 
 ```html
@@ -109,7 +109,7 @@ have specified under »Themes« and then use this in your module »Listing«:
 
 {{% notice info %}}
 For simplicity's sake, we have entered rudimentary CSS information here directly in the template. Alternatively, 
-you could also store them as [CSS assets](/en/layout/templates/php/template-assets/).
+you could also store them as [CSS assets]({{% relref "/layout/templates/php/template-assets" %}}).
 {{% /notice %}}
 
 
@@ -165,7 +165,7 @@ Another alternative is the extension [netzmacht/contao-leaflet-geocode-widget](h
 
 The extension provides two backend [widgets](https://docs.contao.org/dev/framework/widgets/) for geocoding of addresses 
 including the perimeter. Please see the [GitHub](https://github.com/netzmacht/contao-leaflet-geocode-widget) page for 
-integration instructions. After [installing](/en/installation/install-extensions/) the extension you can customize 
+integration instructions. After [installing]({{% relref "/installation/install-extensions" %}}) the extension you can customize 
 »contao/dca/tl_member.php« as follows:
 
 ```php
@@ -266,7 +266,7 @@ information. This information is assigned to a group `memberGroup`, together wit
 the purpose of displaying the map. Copy these files into a public directory of your Contao installation below »files«.
 
 {{% notice info %}}
-You still need to enable jQuery in the [page layout](/en/layout/theme-manager/manage-page-layouts/) of your theme. The 
+You still need to enable jQuery in the [page layout]({{% relref "/layout/theme-manager/manage-page-layouts" %}}) of your theme. The 
 example refers to the standard leaflet marker icon »images/marker-icon.png«. If you want to use a different, individual symbol 
 here, the specifications »iconSize«, »iconAnchor« and »popupAnchor« must also be adapted.
 {{% /notice %}}
@@ -336,7 +336,7 @@ We supplement the existing template »list_default_member.html5« as follows:
 </div>
 ```
 
-First we reference the required CSS and JS files (see also: [CSS and JavaScript asstes](/en/layout/templates/php/template-assets/)). 
+First we reference the required CSS and JS files (see also: [CSS and JavaScript asstes]({{% relref "/layout/templates/php/template-assets" %}})). 
 Furthermore we define a HTML container with the CSS ID `MYMEMBERMAP` for map display. In the PHP loop we collect the 
 required coordinates via `tmpMemberMapData` and generate a JavaScript array in order to call our function `createMemberMap(arrMemberMapData)`.
 

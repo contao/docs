@@ -221,5 +221,5 @@ after('deploy:failed', 'contao:maintenance:disable');
 [2]: https://deployer.org/docs/7.x/hosts
 [3]: https://github.com/terminal42/deployer-recipes
 [4]: https://github.com/nutshell-framework/deployer-recipes/blob/main/recipe/contao-rsync.php
-[5]: /de/installation/systemvoraussetzungen/#hosting-konfiguration
+[5]: {{% relref "/installation/system-requirements#hosting-konfiguration" %}}
 [6]: https://ma.ttias.be/php-opcache-and-symlink-based-deploys

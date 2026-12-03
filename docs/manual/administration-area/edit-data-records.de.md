@@ -71,14 +71,14 @@ Anklicken werden deine Eingaben gespeichert, und du gelangst direkt zur Bearbeit
 (Parent View).
 
 {{< version-tag "5.3" >}} **Speichern und Kindelement bearbeiten:** Diese Schaltfläche steht dir nur beim Erstellen
-[verschachteltes Inhaltselement](/de/artikelverwaltung/inhaltselemente/#verschachtelte-inhaltselemente) zur Verfügung. 
+[verschachteltes Inhaltselement]({{% relref "/article-management/content-elements#verschachtelte-inhaltselemente" %}}) zur Verfügung. 
 Beim Anklicken werden deine Eingaben gespeichert, und du gelangst direkt zur Bearbeitungsansicht für die Kindelemente.
 
 **Speichern und zurück:** Beim Klick auf diese Schaltfläche werden deine Eingaben gespeichert, und das Formular 
 geschlossen. Du wirst auf die übergeordnete Seite weitergeleitet, also z. B. von einem Inhaltselement direkt zur 
 Artikelübersicht.
 
-Zu den [Tastaturkürzel im Bearbeitungsmodus](../backend-tastaturkuerzel/#tastaturkuerzel-im-bearbeitungsmodus).
+Zu den [Tastaturkürzel im Bearbeitungsmodus]({{% relref "/administration-area/back-end-keyboard-shortcuts#tastaturkuerzel-im-bearbeitungsmodus" %}}).
 
 
 ## Mehrere Datensätze auf einmal bearbeiten {#mehrere-datensaetze-auf-einmal-bearbeiten}
@@ -101,7 +101,7 @@ automatisch durch Checkboxen ersetzt, mit denen du die zu bearbeitenden Datensä
 
 **Aliase generieren:** Die Aliase der ausgewählten Datensätze werden neu generiert.
 
-Zu den [Tastaturkürzel im Modus »Mehrere bearbeiten«](../backend-tastaturkuerzel/#tastaturkuerzel-im-modus-mehrere-bearbeiten).
+Zu den [Tastaturkürzel im Modus »Mehrere bearbeiten«]({{% relref "/administration-area/back-end-keyboard-shortcuts#tastaturkuerzel-im-modus-mehrere-bearbeiten" %}}).
 
 Nutze die Überschreiben-Funktion mit Bedacht, denn hier werden tatsächlich alle bereits vorhandenen Werte der 
 ausgewählten Datensätze durch den neuen Wert ersetzt!

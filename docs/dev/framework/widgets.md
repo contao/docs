@@ -168,8 +168,8 @@ $GLOBALS['TL_DCA']['tl_form_field']['palettes']['custom_field'] =
 
 
 [FormGenerator]: https://docs.contao.org/manual/en/form-generator/
-[DcaFields]: /reference/dca/fields/
+[DcaFields]: {{% relref "/reference/dca/fields" %}}
 [ContaoCoreWidgets]: https://github.com/contao/contao/blob/5.x/core-bundle/contao/widgets
-[TemplateInheritance]: /framework/templates/#template-inheritance
+[TemplateInheritance]: {{% relref "/framework/templates#template-inheritance" %}}
 [ContaoCoreFormFields]: https://github.com/contao/contao/blob/5.x/core-bundle/contao/forms
 [ContaoCoreFormFieldTemplates]: https://github.com/contao/contao/blob/5.x/core-bundle/contao/templates/forms

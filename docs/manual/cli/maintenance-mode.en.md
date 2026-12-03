@@ -10,7 +10,7 @@ Via the command line, the complete Contao installation
 (back- and front end) can be put into maintenance mode. This feature is very useful if you want to update your system.
 
 Furthermore you have the possibility to set the front end for each 
-[website root](/en/site-structure/website-root/#website-settings) into maintenance mode.
+[website root]({{% relref "/site-structure/pages-as-central-elements/website-root#website-settings" %}}) into maintenance mode.
 
 
 ```bash
@@ -30,7 +30,7 @@ php vendor/bin/contao-console contao:maintenance-mode [options] [<state>]
 | `disable` or `off` | Disables the maintenance mode for the Contao installation. |
 
 {{% notice note %}}
-You can learn how to customize the maintenance template in our [tutorial](../../guides/maintenance-template/).
+You can learn how to customize the maintenance template in our [tutorial]({{% relref "/guides/maintenance-template" %}}).
 {{% /notice %}}
 
 {{% notice tip %}}

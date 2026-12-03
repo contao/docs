@@ -389,7 +389,7 @@ The template for `mail_responsive`:
 the sender address must match the SMTP server access data used. However, especially in multi-domain installations of
 Contao, it can be important that the sender address of the emails that Contao sends matches the respective domain.
 Therefore, you can create so-called
-"[transports](/en/system/settings/#different-e-mail-configurations-and-sender-addresses)" and select them here.
+"[transports]({{% relref "/system/settings#different-e-mail-configurations-and-sender-addresses" %}})" and select them here.
 
 
 ## Newsletters
@@ -437,7 +437,7 @@ element "Text" using the Rich Text Editor.
 
 ### Personalizing the newsletter
 
-If you send newsletters to registered members, you can personalize them using "[simple tokens](https://docs.contao.org/manual/en/article-management/simple-tokens/)". Simple tokens work similar to insert tags and can be used in both HTML and text content of a newsletter. Below is a small example:
+If you send newsletters to registered members, you can personalize them using "[simple tokens]({{% relref "/article-management/simple-tokens" %}})". Simple tokens work similar to insert tags and can be used in both HTML and text content of a newsletter. Below is a small example:
 
 ```text
 Dear ##firstname## ##lastname##,
@@ -516,7 +516,7 @@ If you do not provide an individual sender address, the mailing list email addre
 the sender address must match the SMTP server access data used. However, especially in multi-domain installations of
 Contao, it can be important that the sender address of the emails that Contao sends matches the respective domain.
 Therefore, you can create so-called
-"[transports](/en/system/settings/#different-e-mail-configurations-and-sender-addresses)" and select them here.
+"[transports]({{% relref "/system/settings#different-e-mail-configurations-and-sender-addresses" %}})" and select them here.
 
 
 ### Expert settings

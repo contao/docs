@@ -16,10 +16,10 @@ This widget has no special options. See the DCA reference for a
 ## Example
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'example' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['example'] = [
     'inputType' => 'rootPageDependentSelect',
     'eval' => ['submitOnChange' => true, 'tl_class' => 'w50'],
     'sql' => [
@@ -27,6 +27,5 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// …
+];
 ```

@@ -20,7 +20,8 @@ The widget stores the data as a serialized array. As the data is predetermined, 
 ## Example
 
 ```php
-'myChmod' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['myChmod'] = [
     'label' => ['My CHMOD', 'My own CHMOD solution.'],
     'inputType' => 'chmod',
     'default' => Contao\Config::get('chmod'),

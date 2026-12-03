@@ -141,7 +141,7 @@ werden die Zugriffsrechte von einer übergeordneten Seite geerbt.
 **Zugriffsrechte:** Hier weist du die Rechte den einzelnen Zugriffsebenen zu.
 
 Weitere Informationen zum Rechtesystem und zur Konfiguration von Benutzern und Benutzergruppen erhältst du auf der
-Seite [Systemverwaltung](/de/system/einstellungen/).
+Seite [Systemverwaltung]({{% relref "/system/settings" %}}).
 
 
 ## Experten-Einstellungen

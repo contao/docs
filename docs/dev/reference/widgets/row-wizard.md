@@ -58,7 +58,7 @@ This table only shows the options relevant to the core functionality of this wid
 
 ## Field Callbacks
 
-You can register [callbacks]({{ relref "callbacks" }}) for Row Wizard fields using the following schema: `fields.<FIELD>.fields.<FIELD>.<CALLBACK>`, 
+You can register [callbacks]({{% relref "callbacks" %}}) for Row Wizard fields using the following schema: `fields.<FIELD>.fields.<FIELD>.<CALLBACK>`, 
 for example `fields.rowWizard.fields.type.options`
 
 ## Column Definition
@@ -73,10 +73,10 @@ The Row Wizard stores its data as a serialized array containing all defined rows
 - [tl_content.fields.data (contao/contao-core)](https://github.com/contao/contao/blob/436c51377f434a63af82f6a4c9dd7c2176b0071b/core-bundle/contao/dca/tl_content.php#L701-#L719)
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'data' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['data'] = [
     'inputType' => 'rowWizard',
     'fields' => [
         'key' => [
@@ -94,17 +94,16 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false
     ],
-],
-// …
+];
 ```
 
 ### All options
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\AbstractMySQLPlatform;
 
-// …
-$GLOBALS['TL_DCA']['tl_content']['fields']['rowWizard'] = [
+$GLOBALS['TL_DCA']['tl_example']['fields']['rowWizard'] = [
     'label' => ['rowWizardExample', 'And some random description'],
     'inputType' => 'rowWizard',
     'fields' => [
@@ -147,7 +146,6 @@ $GLOBALS['TL_DCA']['tl_content']['fields']['rowWizard'] = [
         'notnull' => false,
     ],
 ];
-// …
 ```
 
 ## Usage in Contao
@@ -155,5 +153,5 @@ $GLOBALS['TL_DCA']['tl_content']['fields']['rowWizard'] = [
 The row wizard widget is used in the _Description list_ content element for example in order to be able to enter
 the list of description terms (the "key") and description details (the "value").
 
-[FieldsReference]: /reference/dca/fields
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}
 [PullRequest]: https://github.com/contao/contao/pull/8781#issuecomment-3274283562

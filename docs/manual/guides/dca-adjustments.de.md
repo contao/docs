@@ -16,12 +16,12 @@ praktische Konfigurationsmöglichkeiten. Hier findest du eine Auswahl hilfreiche
 Ab Contao 4.9 werden die jeweiligen Anpassungen im Verzeichnis »contao/dca« erwartet. Falls die Verzeichnisse noch 
 nicht existieren, musst du diese zunächst erstellen. Für jede Contao-Tabelle benötigst du eine eigene Datei, 
 beispielsweise »contao/dca/tl_content.php«. Anschließend mußt du den Anwendungs-Cache über den 
-[Contao Manager](/de/installation/contao-manager/) oder über die Konsole neu aufbauen. Dieser Schritt ist nach 
+[Contao Manager]({{% relref "/installation/contao-manager" %}}) oder über die Konsole neu aufbauen. Dieser Schritt ist nach 
 jeder Änderung erforderlich.
 
 {{% notice info %}}
 Du kennst weitere, praktische Beispiele? Dann ergänze diese Sammlung mit deinen Informationen. Ausführliche Angaben wie
-du zur Dokumentation beitragen kannst [findest du hier](/de/beitragen/).
+du zur Dokumentation beitragen kannst [findest du hier]({{% relref "/contributing" %}}).
 {{% /notice %}}
 
 
@@ -63,7 +63,7 @@ $GLOBALS['TL_DCA']['tl_content']['fields']['caption']['eval']['allowHtml'] = tru
 
 {{% expand "Ein Feld im Backend ausblenden" %}}
 Um das Feld auszublenden, wird die Palette geändert und das Feld aus den Einstellungen der Konfiguration des 
-[Moduls Personendaten](/de/layout/modulverwaltung/benutzermodule/#personendaten) entfernt:
+[Moduls Personendaten]({{% relref "/layout/module-management/user-modules#personendaten" %}}) entfernt:
 
 ```php
 // contao/dca/tl_member.php
@@ -92,7 +92,7 @@ unset($GLOBALS['TL_DCA']['tl_member']['fields']['company']);
 ```
 
 Beachte: dadurch wird beim nächsten 
-[Aktualisieren der Datenbank](/de/installation/contao-installtool/#tabellen-aktualisieren) die Spalte `company` 
+[Aktualisieren der Datenbank]({{% relref "/installation/contao-installtool#tabellen-aktualisieren" %}}) die Spalte `company` 
 zum Löschen vorgeschlagen!
 {{% /expand %}}
 

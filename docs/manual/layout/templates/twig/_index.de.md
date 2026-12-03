@@ -25,10 +25,10 @@ Komponente verwendet.
 {{% notice info %}}
 In Twig-Templates wird konsequent auf die leistungsstarken Methoden zur Strukturierung und Wiederverwendung von
 Vorlagen gesetzt, wie
-z. B. [Erweitern](wiederverwendung/#erweitern),
+z. B. [Erweitern]({{% relref "/layout/templates/twig/twig-template-reuse#erweitern" %}}),
 [Einfügen](https://docs.contao.org/dev/framework/templates/creating-templates/#includes),
 [Einbetten](https://docs.contao.org/dev/framework/templates/creating-templates/#embeds),
-[horizontale Wiederverwendung](wiederverwendung/#horizontale-wiederverwendung) oder
+[horizontale Wiederverwendung]({{% relref "/layout/templates/twig/twig-template-reuse#horizontale-wiederverwendung" %}}) oder
 [Makros](https://docs.contao.org/dev/framework/templates/creating-templates/#macros).
 Deshalb sollten keine Templates mehr komplett überschrieben werden, wie das bei den PHP-Templates häufig üblich bzw.
 notwendig war.  

@@ -30,9 +30,9 @@ access to individual elements as needed.
 
 {{< version "5.3" >}}
 
-If you select one of these element types [Accordion](/en/article-management/content-elements/miscellaneous/#accordion),
-[Element group](/en/article-management/content-elements/miscellaneous/#element-group) and
-[Content slider](/en/article-management/content-elements/miscellaneous/#content-slider), you create a nested content element. 
+If you select one of these element types [Accordion]({{% relref "/article-management/content-elements/miscellaneous#accordion" %}}),
+[Element group]({{% relref "/article-management/content-elements/miscellaneous#element-group" %}}) and
+[Content slider]({{% relref "/article-management/content-elements/miscellaneous#content-slider" %}}), you create a nested content element. 
 In the past, you had to create wrapper start and a wrapper stop and the content was then placed inside.
 
 ![The time before the nested elements]({{% asset "images/manual/article-management/en/the-time-before-the-nested-elements.png" %}}?classes=shadow)

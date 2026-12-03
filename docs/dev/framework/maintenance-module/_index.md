@@ -8,7 +8,7 @@ The _Maintenance_ section in the Contao back end allows you to perform certain m
 to two different maintenance modules: the crawler module and the purge module. This article shows how to implement your
 own custom maintenance module which will then be displayed in the back end maintenance view. There is also a dedicated
 article on how to extend the purge module with additional tasks for your purposes 
-[here](/framework/maintenance-module/purge-task/).
+[here]({{% relref "/framework/maintenance-module/purge-task" %}}).
 
 First you need to create a class that implements the `MaintenanceModuleInterface`:
 

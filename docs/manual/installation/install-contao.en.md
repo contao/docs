@@ -15,11 +15,14 @@ There are two ways to install Contao on your server, using the graphical user in
 
 ## Installation with the Contao Manager
 
+A step-by-step guide for the whole installation with screenshots is in the
+[quick start]({{% relref "/installation/quickstart" %}}).
+
 
 ### Install Contao Manager
 
 Before you can install Contao on your server, you need to 
-[install and configure the Contao Manager](../../installation/contao-manager/#install-contao-manager).
+[install and configure the Contao Manager]({{% relref "/installation/contao-manager#install-contao-manager" %}}).
 
 
 ### Installing Contao with the Contao Manager
@@ -30,7 +33,7 @@ configuration and click the "Install" button.
 ![Installing Contao with Contao Manager]({{% asset "images/manual/installation/en/contao-manager-setup.png" %}}?classes=shadow)
 
 The installation can now take several minutes. Details about the installation process can be displayed by clicking the 
-following icon![Show/Hide Console Output]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon).
+following icon![Show/Hide Console Output]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon&lightbox=false).
 
 ![Contao is installed]({{% asset "images/manual/installation/en/contao-manager-background-task.png" %}}?classes=shadow)
 
@@ -114,7 +117,7 @@ You can also create a database beforehand on the command line:<br>
 
 {{% notice note %}}
 Contao needs to know the corresponding connection data for your database. This information can either be retrieved via 
-an existing "config/parameters.yaml" (currently installed using the [Contao-Install tool](/en/installation/contao-installtool/)) 
+an existing "config/parameters.yaml" (currently installed using the [Contao-Install tool]({{% relref "/installation/contao-installtool" %}})) 
 or via a "[.env](https://docs.contao.org/dev/getting-started/starting-development/#application-configuration)" file 
 in the root directory of your installation.<br><br> 
 For details on the necessary environment variables ([DATABASE_URL](https://docs.contao.org/dev/reference/config/#database-url) 

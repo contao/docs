@@ -10,7 +10,7 @@ weight: 90
 ---
 
 Diese Seite wird aufgerufen, wenn sich eine Root-Seite im Wartungsmodus befindet. Der Wartungsmodus kann im 
-[Startpunkt einer Website](/de/seitenstruktur/website-startseite/#website-einstellungen) aktiviert werden.
+[Startpunkt einer Website]({{% relref "/site-structure/pages-as-central-elements/website-root#website-einstellungen" %}}) aktiviert werden.
 
 
 ## Name und Typ
@@ -139,7 +139,7 @@ werden die Zugriffsrechte von einer übergeordneten Seite geerbt.
 **Zugriffsrechte:** Hier weist du die Rechte den einzelnen Zugriffsebenen zu.
 
 Weitere Informationen zum Rechtesystem und zur Konfiguration von Benutzern und Benutzergruppen erhältst du auf der
-Seite [Systemverwaltung](/de/system/einstellungen/).
+Seite [Systemverwaltung]({{% relref "/system/settings" %}}).
 
 
 ## Experten-Einstellungen

@@ -931,7 +931,7 @@ Das Frontend-Modul generiert folgenden HTML-Code:
 Das Frontend-Modul »Zwei-Faktor-Authentifizierung« fügt der Webseite ein Formular hinzu, mit dem ein Mitglied die 
 Zwei-Faktor-Authentifizierung aktivieren kann. Wenn im Startpunkt einer Website die Zwei-Faktor-Authentifizierung für
 Mitglieder erzwungen wird, muss dieses Modul auf der in der Seitenstruktur beim 
-[Startpunkt der Website](/de/seitenstruktur/website-startseite/#zwei-faktor-authentifizierung) 
+[Startpunkt der Website]({{% relref "/site-structure/pages-as-central-elements/website-root#zwei-faktor-authentifizierung" %}}) 
 ausgewählten Zwei-Faktor-Weiterleitungsseite hinzugefügt werden.
 
 **Frontend-Ausgabe**

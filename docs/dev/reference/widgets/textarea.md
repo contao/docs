@@ -56,10 +56,10 @@ it can contain content of arbitrary length.
 If you simply want to allow multi-line text input:
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'myTextarea' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['myTextarea'] = [
     'label' => ['Textarea', 'Description'],
     'inputType' => 'textarea',
     'sql' => [
@@ -67,8 +67,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_TEXT,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -78,10 +77,10 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
 If you want to provide a TinyMCE text editor for your textarea input:
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'myTextarea' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['myTextarea'] = [
     'label' => ['Textarea', 'Description'],
     'inputType' => 'textarea',
     'eval' => [
@@ -93,8 +92,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_TEXT,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -104,10 +102,10 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
 If you want to provide the Ace editor with syntax highlighting for JavaScript for your textarea input:
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'myTextarea' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['myTextarea'] = [
     'label' => ['Textarea', 'Description'],
     'inputType' => 'textarea',
     'eval' => [
@@ -118,8 +116,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_TEXT,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}

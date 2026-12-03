@@ -21,6 +21,7 @@ This table only shows the options relevant to the core functionality of this wid
 | Key                    | Value                       | Description                                                                        |
 |------------------------|-----------------------------|------------------------------------------------------------------------------------|
 | `inputType`            | `fileTree` (string)         |                                                                                    |
+| `eval.binary`          | `bool` (default `true`)     | {{< version-tag "5.7" >}} If set to false, UUIDs are stored as strings rather than in binary format.         |
 | `eval.extensions`      | `string`                    | Limits the file tree to certain file types (comma separated list).                 |
 | `eval.fieldType`       | `checkbox`/`radio` (string) | **checkbox** allow multiple selections<br/>**radio** allow a single selection only |
 | `eval.files`           | `bool`                      | If true files and folders will be shown. If false, only folders will be shown.     |
@@ -40,8 +41,8 @@ This table only shows the options relevant to the core functionality of this wid
 A single image file picker.
 
 ```php
-// …
-'singleSRC' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['singleSRC'] = [
     'exclude' => true,
     'inputType' => 'fileTree',
     'eval' => [
@@ -55,8 +56,7 @@ A single image file picker.
         'fixed' => true,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 {{% /tab %}}
 
@@ -66,10 +66,10 @@ An image gallery picker, allows picking multiple images, display them in the bac
 
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'multiSRC' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['multiSRC'] = [
     'exclude' => true,
     'inputType' => 'fileTree',
     'eval' => [
@@ -84,8 +84,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -95,10 +94,10 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
 A folder picker.
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'folders' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['folders'] = [
     'inputType' => 'fileTree',
     'eval' => [
         'files' => false,
@@ -110,8 +109,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}

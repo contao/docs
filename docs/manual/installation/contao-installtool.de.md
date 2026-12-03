@@ -67,7 +67,7 @@ Auch wenn es technisch möglich ist, mehrere Anwendungen in einer Datenbank zu b
 
 An dieser Stelle kannst du eine `.sql`-Datei aus dem `/templates`-Verzeichnis importieren. Dabei werden alle 
 bestehenden Daten gelöscht! Wenn du stattdessen lediglich ein Theme importieren willst, nutze bitte den 
-[Theme-Manager](../../theme-manager/) im Contao-Backend.
+[Theme-Manager]({{% relref "/layout/theme-manager" %}}) im Contao-Backend.
 
 {{% notice warning %}}
 Beim Import eines Templates werden bestehende Daten überschrieben!

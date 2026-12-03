@@ -193,4 +193,4 @@ class MyMessageHandler
 }
 ```
 
-[Async_Messaging]: /framework/async-messaging
+[Async_Messaging]: {{% relref "/framework/async-messaging" %}}

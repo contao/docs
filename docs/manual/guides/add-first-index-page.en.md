@@ -9,17 +9,17 @@ tags:
     - "SiteStructure"
 ---
 
-You have completed the [Contao installation](/en/installation/) and can now create your first page in three steps: 
-Create a [theme](/en/layout/theme-manager/) with a page layout, link the 
-[starting point of a website](/en/layout/site-structure/pages-as-central-elements/#page-types) to your page 
+You have completed the [Contao installation]({{% relref "/installation" %}}) and can now create your first page in three steps: 
+Create a [theme]({{% relref "/layout/theme-manager" %}}) with a page layout, link the 
+[starting point of a website]({{% relref "/site-structure/pages-as-central-elements#page-types" %}}) to your page 
 layout and finally create the start page with content.
 
 
 ## Creating a new theme
 
-First you need a Contao theme. The first time you start the [theme manager](/en/layout/theme-manager/) 
+First you need a Contao theme. The first time you start the [theme manager]({{% relref "/layout/theme-manager" %}}) 
 after installation, no themes should exist. You create the theme by clicking the ![New]({{% asset "icons/new.svg" %}}?classes=icon) 
-*New* icon. For more information see [configuring themes](/en/layout/theme-manager/manage-themes/).
+*New* icon. For more information see [configuring themes]({{% relref "/layout/theme-manager/manage-themes" %}}).
 
 For our first theme we only need a **Theme title** and **Author**. 
 As an example we will create a theme named *Demo*. Afterwards, you can manage your existing theme 
@@ -30,7 +30,7 @@ and make changes here at any time.
 
 ## Create a new page layout in the theme
 
-Now you have to create a [page layout](/en/layout/theme-manager/manage-page-layouts/) within your theme. 
+Now you have to create a [page layout]({{% relref "/layout/theme-manager/manage-page-layouts" %}}) within your theme. 
 You can access the settings via the icon ![Edit the page layouts of the theme]({{% asset "icons/layout.svg" %}}?classes=icon) 
 for *page layouts*.
 
@@ -59,7 +59,7 @@ Contao will ask you for the position. Accept the suggestion that Contao offers.
 
 ![Configure the page structure]({{% asset "images/manual/guides/en/first-page/new-website-root.png" %}}?classes=shadow)
 
-You are now in the settings of the [site structure](/en/layout/site-structure/). Just set the following information here:
+You are now in the settings of the [site structure]({{% relref "/site-structure" %}}). Just set the following information here:
 
 | Setting | Value |
 | ------- | ----- |
@@ -119,7 +119,7 @@ You can name the alias of your other pages according to your liking: e.g. "conta
 ## Edit the article on the home page
 
 Select the link _Articles_ in the left navigation under the _Content_ area. With the selection _Toggle all_ you get 
-the representation as seen below. Contao has created an [article](/en/article-management/articles/) with the same name below 
+the representation as seen below. Contao has created an [article]({{% relref "/article-management/articles" %}}) with the same name below 
 within your new start page. In the article, select the ![Edit]({{% asset "icons/edit.svg" %}}?classes=icon) icon for _Edit article_.
 
 ![Edit the article]({{% asset "images/manual/guides/en/first-page/edit-article.png" %}}?classes=shadow)
@@ -133,7 +133,7 @@ or continue with the following steps first.
 ## Create new content in the article
 
 You are now in the area _Content elements_ of the _Article_. Select the ![New]({{% asset "icons/new.svg" %}}?classes=icon) 
-_Neu_ icon to create a new [content element](/en/article-management/content-elements/). Contao asks you for the position where 
+_Neu_ icon to create a new [content element]({{% relref "/article-management/content-elements" %}}). Contao asks you for the position where 
 you want to insert the content element. Choose the selection that Contao suggests.
 
 In **Element type** you can select the available content elements. The default setting is _Text_. 

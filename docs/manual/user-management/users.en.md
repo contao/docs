@@ -54,7 +54,7 @@ the page from which a user gains access to the page structure.
 **Pagemounts:** Here you select the pagemounts of the group.
 
 **Allowed page types:** Here you can define which page types the members of the user group are allowed to create, see 
-[Page Types](/en/site-structure/pages-as-central-elements/#page-types).
+[Page Types]({{% relref "/site-structure/pages-as-central-elements#page-types" %}}).
 
 
 ### Filemounts
@@ -92,7 +92,7 @@ Here you can restrict access to the different image sizes.
 
 ### Form permissions
 
-[Form Generator](/en/form-generator/)
+[Form Generator]({{% relref "/form-generator" %}})
 
 **Allowed forms:** Here you define which forms the members of the user group can access.
 
@@ -102,7 +102,7 @@ Here you can restrict access to the different image sizes.
 
 ### FAQ permissions
 
-[FAQ extension](/en/core-extensions/faq/)
+[FAQ extension]({{% relref "/core-extensions/faq" %}})
 
 **Allowed FAQ categories:** Here you define which FAQ categories the members of the usergroup are allowed to access.
 
@@ -112,7 +112,7 @@ existing ones.
 
 ### News permissions
 
-[News/Blog extension](/en/core-extensions/news/)
+[News/Blog extension]({{% relref "/core-extensions/news" %}})
 
 **Allowed archives:** Here you define which news/blog archives the members of the user group are allowed to access.
 
@@ -125,13 +125,13 @@ delete existing ones.
 existing ones.
 
 {{< version-tag "5.3" >}} The news feeds are no longer created in the archive, but via the 
-[news feed](/en/site-structure/news-feed/) page type. If members of the user group are to access the feeds, they must 
+[news feed]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}}) page type. If members of the user group are to access the feeds, they must 
 be granted access in the [pagemounts](#pagemounts).
 
 
 ### Events permissions
 
-[Calendar extension](/en/core-extensions/calendar/)
+[Calendar extension]({{% relref "/core-extensions/calendar" %}})
 
 **Allowed calendars:** Here you define which calendars the members of the user group are allowed to access.
 
@@ -146,7 +146,7 @@ feeds or delete existing ones.
 
 ### Newsletter permissions
 
-[Newsletter extension](/en/core-extensions/newsletter/)
+[Newsletter extension]({{% relref "/core-extensions/newsletter" %}})
 
 **Allowed channels:** Here you define which newsletter channels the members of the user group are allowed to access.
 
@@ -316,7 +316,7 @@ Finally you have to create a user and assign him to the group.
 
 ### Requirements in the page structure
 
-In section [Access Rights](/en/site-structure/regular-page/#access-rights), you have already learned that each page 
+In section [Access Rights]({{% relref "/site-structure/pages-as-central-elements/regular-page#access-rights" %}}), you have already learned that each page 
 belongs to a specific user and group, and that there are different levels of access based on that.
 
 

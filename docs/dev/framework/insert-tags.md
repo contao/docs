@@ -290,6 +290,6 @@ add the `uncached` flag whenever used.
 
 [InsertTagFlags]: https://docs.contao.org/manual/en/article-management/insert-tags/#insert-tag-flags
 [IfLanguageInsertTag]: https://github.com/contao/contao/blob/5.x/core-bundle/src/InsertTag/Resolver/IfLanguageInsertTag.php
-[ReplaceInsertTagsHook]: /reference/hooks/replaceInsertTags/
-[FrameworkHooks]: /framework/hooks/
+[ReplaceInsertTagsHook]: {{% relref "/reference/hooks/replaceInsertTags" %}}
+[FrameworkHooks]: {{% relref "/framework/hooks" %}}
 [UserManualInsertTags]: https://docs.contao.org/manual/en/article-management/insert-tags/

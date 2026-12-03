@@ -34,9 +34,9 @@ Beispiel:
 
 - Benutzer: Modultyp 'Registrierung'
 - Benutzer: Modultyp 'Passwort vergessen'
-- Newsletter: ['Newsletterleser', 'Abonnieren' und 'Kündigen'](https://docs.contao.org/manual/de/core-erweiterung/newsletter/newsletter-verwaltung/#newsletter-personalisieren)
+- Newsletter: ['Newsletterleser', 'Abonnieren' und 'Kündigen']({{% relref "/core-extensions/newsletter/newsletter-management#newsletter-personalisieren" %}})
 - Extensions z. B. Notification Center, Isotope eCommerce, Catalog Manager, MetaModels, Leads, Mehrseitige Formulare
-- Als Platzhalter in [Insert-Tags](https://docs.contao.org/manual/de/artikelverwaltung/insert-tags/#verschiedenes)
+- Als Platzhalter in [Insert-Tags]({{% relref "/article-management/insert-tags#verschiedenes" %}})
 
 
 ## Weitere Einsatzzwecke:
@@ -47,25 +47,24 @@ Beispiel:
 
 Es ist ebenso möglich, Simple Tokens als Fallabfrage zu verwenden. Hierzu werden Simple Tokens nicht mehr mit `##` geschrieben, sondern mit öffnender und schließender Klammer `{}`
 
-Beispiel für das Notification Center:
+Beispiel für den Opt-In-Text des Frontend-Moduls
+[Registrierung]({{% relref "user-modules.de.md#registrierung" %}}). Das Beispiel setzt voraus, dass das Feld _Vorname_
+(`firstname`) für die Registrierung aktiviert wurde:
 
-```
-Anfrage für: ##form_herkunft##
-{if form_termine != ""}
-   Termin: ##form_termine##
-{endif}
-
-{if form_formtyp != "erweitert"}
-  Name: ##form_name##
-  E-Mail: ##form_email##
-  Telefon: ##form_telefon##
+```text
+{if firstname != ""}
+Hallo ##firstname##,
 {else}
-  Vorname: ##form_vorname##
-  Name: ##form_name##
-  Straße: ##form_strasse##
-  PLZ: ##form_plz##
-  Ort: ##form_ort##
+Hallo,
 {endif}
+
+Vielen Dank für Ihre Registrierung auf ##domain##.
+
+Bitte klicken Sie auf den folgenden Link, um Ihr Konto zu aktivieren:
+
+##link##
+
+Wenn Sie sich nicht registriert haben, ignorieren Sie diese Nachricht bitte.
 ```
 
 Beispiel für das Newsletter-Modul:

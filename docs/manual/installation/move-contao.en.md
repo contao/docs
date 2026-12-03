@@ -7,7 +7,7 @@ weight: 50
 ---
 
 Moving a Contao installation from one location to another (e.g. from a local installation to a live server) is almost
-the same as [installing](../install-contao) but also includes transferring the existing database and
+the same as [installing]({{% relref "/installation/install-contao" %}}) but also includes transferring the existing database and
 application related files.
 
 1. [Transferring the database](#transferring-the-database)
@@ -16,7 +16,7 @@ application related files.
 4. [Installing Contao](#installing-contao)
 
 {{% notice warning %}}
-To reduce the risk of conflicts, make sure your source and target server both run the **[same PHP version](../system-requirements/#minimum-php-requirements)**.
+To reduce the risk of conflicts, make sure your source and target server both run the **[same PHP version]({{% relref "/installation/system-requirements#minimum-php-requirements" %}})**.
 {{% /notice %}}
 
 
@@ -106,17 +106,17 @@ scp -r files/ templates/ composer.json composer.lock your_server:/www/project/
 
 ## Installing Contao
 
-1. Make sure you have correctly set up your [hosting configuration](../install-contao/#hosting-configuration) (the public root points to `public`).
+1. Make sure you have correctly set up your [hosting configuration]({{% relref "/installation/install-contao#hosting-configuration" %}}) (the public root points to `public`).
 2. Then we let *Composer* do its work – as we also transferred the `composer.lock` file containing all package version
    details from the original server, Composer will replicate the identical state as before.
    
-   To do so, either use the [Contao Manager](../install-contao#installation-via-the-contao-manager) or the 
-   [command line](../install-contao#installation-via-the-command-line) like you would with a regular
+   To do so, either use the [Contao Manager]({{% relref "/installation/install-contao#installation-via-the-contao-manager" %}}) or the 
+   [command line]({{% relref "/installation/install-contao#installation-via-the-command-line" %}}) like you would with a regular
    installation.
 3.  If you don’t want to use the command line, open this URL in your browser: `https://example.com/contao-manager.phar.php`
 	The Contao Manager will launch and ask for a username and password for the Contao Manager. The Contao installation will then begin.
     Finally, a connection to the database will be established. In Contao 5, there is no longer an installation tool; step 4 is not possible or required.
-4. Run the [install tool](../contao-installtool) to configure the new database connection. 
+4. Run the [install tool]({{% relref "/installation/contao-installtool" %}}) to configure the new database connection. 
 
 {{% notice info %}}
 If you have not moved to another server and have simply created a 1:1 copy on the same server, make sure to delete and recreate the application cache via the Contao Manager after adjusting the database connection to ensure that the changes are applied correctly and that you are on the correct database.

@@ -20,18 +20,17 @@ This widget does not have any special options. See the DCA reference for a [full
 ## Examples
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'foobar' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['foobar'] = [
     'inputType' => 'optionWizard',
     'sql' => [
         'type' => 'blob',
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 
@@ -41,5 +40,5 @@ The option wizard widget is used in the form generator for its select form field
 available options for the respective select field.
 
 
-[FieldsReference]: /reference/dca/fields
-[KeyValueWizard]: /reference/widgets/key-value-wizard
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}
+[KeyValueWizard]: {{% relref "/reference/widgets/key-value-wizard" %}}

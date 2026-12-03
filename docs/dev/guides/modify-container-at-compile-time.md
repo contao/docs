@@ -23,7 +23,7 @@ container and thus also add compiler passes and other things there.
 ### Contao Manager Plugin to the rescue
 
 Make sure your plugin implements the `ConfigPluginInterface` and implement the
-`registerContainerConfiguration` method (see [Plugin documentation](/framework/manager-plugin#the-configplugininterface)).
+`registerContainerConfiguration` method (see [Plugin documentation]({{% relref "/framework/manager-plugin#the-configplugininterface" %}})).
 Now the provided loader allows accessing the container. 
 
 See this example on how to add a custom compiler pass:

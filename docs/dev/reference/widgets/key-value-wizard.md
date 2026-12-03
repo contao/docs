@@ -29,10 +29,10 @@ This table only shows the options relevant to the core functionality of this wid
 ## Examples
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// …
-'foobar' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['foobar'] = [
     'inputType' => 'keyValueWizard',
     'eval' => [
         'maxlength' => 255,
@@ -44,8 +44,7 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// …
+];
 ```
 
 
@@ -55,4 +54,4 @@ The key value wizard widget is used in the _Description list_ content element fo
 the list of description terms (the "key") and description details (the "value").
 
 
-[FieldsReference]: /reference/dca/fields
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}

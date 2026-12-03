@@ -33,8 +33,8 @@ This table only shows the options relevant to the core functionality of this wid
 ## Example
 
 ```php
-// …
-'headline' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['headline'] = [
     'exclude' => true,
     'inputType' => 'inputUnit',
     'options' => ['h1', 'h2', 'h3', 'h4', 'h5', 'h6'],
@@ -48,7 +48,7 @@ This table only shows the options relevant to the core functionality of this wid
         'length' => 255,
         'default' => 'a:2:{s:5:"value";s:0:"";s:4:"unit";s:2:"h2";}',
     ],
-],
+];
 ```
 
 
@@ -59,6 +59,6 @@ used in the deprecated style manager and for the deprecated margin options of co
 were things like `px`, `em`, `rem`, etc.
 
 
-[FieldsReference]: /reference/dca/fields
-[OptionsCallback]: /reference/dca/callbacks#fields-field-options
-[TextWidget]: /reference/widgets/text
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}
+[OptionsCallback]: {{% relref "/reference/dca/callbacks#fields-field-options" %}}
+[TextWidget]: {{% relref "/reference/widgets/text" %}}

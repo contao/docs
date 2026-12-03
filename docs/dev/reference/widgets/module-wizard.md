@@ -22,10 +22,10 @@ default. The module with ID `0` is a special front end module (`\Contao\ModuleAr
 a page article of a specific section (e.g. `main` or `left`).
 
 ```php
+// contao/dca/tl_example.php
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 
-// ...
-'modules' => [
+$GLOBALS['TL_DCA']['tl_example']['fields']['modules'] = [
     'default' => [['mod' => 0, 'col' => 'main', 'enable' => 1]],
     'inputType' => 'moduleWizard',
     'sql' => [
@@ -33,10 +33,9 @@ use Doctrine\DBAL\Platforms\MySQLPlatform;
         'length' => MySQLPlatform::LENGTH_LIMIT_BLOB,
         'notnull' => false,
     ],
-],
-// ...
+];
 ```
 
 
 [PageLayouts]: https://docs.contao.org/manual/en/layout/theme-manager/manage-page-layouts/
-[FieldsReference]: /reference/dca/fields
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}

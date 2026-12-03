@@ -279,9 +279,9 @@ There are several use cases of using the asset helper within Contao:
       that path. This is useful when using e.g. [Webpack Encore][WebpackEncore] 
       to generate the assets, as hashed file names are resolved to `web/bundles/fooexample/foobar-1ussdg71.js`.
 
-[ContaoContentElement]: /framework/content-elements/
-[ContaoFrontEndModule]: /framework/front-end-modules/
-[ContaoTemplates]: /framework/templates/
+[ContaoContentElement]: {{% relref "/framework/content-elements" %}}
+[ContaoFrontEndModule]: {{% relref "/framework/front-end-modules" %}}
+[ContaoTemplates]: {{% relref "/framework/templates" %}}
 [SymfonyAssetComponent]: https://symfony.com/doc/current/components/asset.html
 [WebpackEncore]: https://symfony.com/doc/current/frontend.html#webpack-encore
 [AssetTwig]: https://symfony.com/doc/current/templates.html#linking-to-css-javascript-and-image-assets

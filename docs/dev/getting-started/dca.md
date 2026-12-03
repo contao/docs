@@ -88,9 +88,9 @@ Next: [changing translations][6].
 
 
 
-[1]: /framework/dca/
-[2]: /reference/dca/palettes/
-[3]: /framework/dca/palettemanipulator/
-[4]: /reference/dca/
-[5]: /guides/dca/
-[6]: /getting-started/translations/
+[1]: {{% relref "/framework/dca" %}}
+[2]: {{% relref "/reference/dca/palettes" %}}
+[3]: {{% relref "/framework/dca/palettemanipulator" %}}
+[4]: {{% relref "/reference/dca" %}}
+[5]: {{% relref "/guides/dca" %}}
+[6]: {{% relref "/getting-started/translations" %}}

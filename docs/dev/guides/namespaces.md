@@ -36,10 +36,10 @@ should also be named with a namespace specific suffix:
 | …                   | …            | …                                  |
 
 
-[1]: /framework/managed-edition/manager-plugin/
-[2]: /framework/content-elements/
-[3]: /framework/front-end-modules/
-[4]: /framework/cron/
-[5]: /framework/hooks/
-[6]: /framework/dca/#registering-callbacks
-[7]: /framework/models/
+[1]: {{% relref "/framework/manager-plugin" %}}
+[2]: {{% relref "/framework/content-elements" %}}
+[3]: {{% relref "/framework/front-end-modules" %}}
+[4]: {{% relref "/framework/cron" %}}
+[5]: {{% relref "/framework/hooks" %}}
+[6]: {{% relref "/framework/dca#registering-callbacks" %}}
+[7]: {{% relref "/framework/models" %}}

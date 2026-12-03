@@ -44,7 +44,7 @@ den Kalender haben sollen.
 ### Kommentare
 
 Die Contao-Kommentarfunktion kennst du bereits von der »News/Blog«-Erweiterung bzw. dem gleichnamigen 
-[Include-Element (Kommentare)](/de/artikelverwaltung/inhaltselemente/include-elemente/#kommentare). Sie steht auch für 
+[Include-Element (Kommentare)]({{% relref "/article-management/content-elements/include-elements#kommentare" %}}). Sie steht auch für 
 Kalender und Events zur Verfügung.
 
 **Kommentare aktivieren:** Hier aktivierst du die Kommentarfunktion für den Kalender.
@@ -93,7 +93,7 @@ Seit Contao 4.4 wird diese Frage nur noch den Spambots »angezeigt«.
 Jeder Kalender kann auf Wunsch als RSS-Feed exportiert werden. RSS-Feeds sind XML-Dateien mit deinen Beiträgen, die mit 
 einem RSS-Reader abonniert und z. B. in eine andere Webseite eingebunden werden können.
 
-Die Feeds können über das [Seitenlayout](/de/layout/theme-manager/seitenlayouts-verwalten/#rss-atom-feeds) im 
+Die Feeds können über das [Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) im 
 Kopfbereich der Seite eingebaut werden. Mit »Kopfbereich« ist dabei nicht die Kopfzeile deines Seitenlayouts gemeint, 
 sondern das `<head>`-Tag des HTML-Quelltextes.
 
@@ -335,7 +335,7 @@ Diese Dateien werden sowohl im RSS-Feed exportiert als auch auf der Webseite zum
 
 **Kommentare deaktivieren:** Hier deaktivierst du die Kommentarfunktion für ein Event.
 
-{{< version-tag "5.6" >}} **Suchindexierer:** Hier kannst du festlegen, ob das Event bei der internen [Website-Suche](/de/layout/modulverwaltung/website-suche/) einbezogen oder ausgeschlossen werden soll. Standardmäßig erben Events die Suchindexierer-Einstellung von der Seite, die das »Eventleser«-Modul enthält. Bei Bedarf lässt sich dieses Verhalten pro Event anpassen:
+{{< version-tag "5.6" >}} **Suchindexierer:** Hier kannst du festlegen, ob das Event bei der internen [Website-Suche]({{% relref "/layout/module-management/website-search" %}}) einbezogen oder ausgeschlossen werden soll. Standardmäßig erben Events die Suchindexierer-Einstellung von der Seite, die das »Eventleser«-Modul enthält. Bei Bedarf lässt sich dieses Verhalten pro Event anpassen:
 
 - **Standard (-):** Indizierung gemäß der Suchindexierer-Einstellung von der Seite mit dem »Eventleser«-Modul. Falls dort keine Auswahl getroffen wurde (-), erfolgt die Indizierung gemäß der Einstellung des Metadaten-Robots-Tags.
 - **Immer indizieren:** Das Event einbeziehen, auch wenn es den Robots-Tag *noindex* hat oder die Seite mit dem »Eventleser«-Modul andere Einstellungen hat.
@@ -363,5 +363,5 @@ Ausgabe im »Eventleser« mitgeben, klicke dazu beim gewünschten Event auf
 ![Beitrag bearbeiten]({{% asset "icons/children.svg" %}}?classes=icon "Beitrag bearbeiten") und danach auf 
 ![Ein neues Inhaltselement erstellen]({{% asset "icons/new.svg" %}}?classes=icon "Ein neues Inhaltselement erstellen") **Neu**.
 
-In den Events stehen dir alle [Inhaltselemente](../../../artikelverwaltung/inhaltselemente/) von Contao zur 
+In den Events stehen dir alle [Inhaltselemente]({{% relref "/article-management/content-elements" %}}) von Contao zur 
 Verfügung.

@@ -18,7 +18,7 @@ Click on "Apply changes" to start the uninstallation. The uninstallation can tak
 
 ![Uninstalling extensions in Contao Manager]({{% asset "images/manual/installation/en/uninstalling-extensions-in-contao-manager.png" %}}?classes=shadow)
 
-Once the Contao Manager has uninstalled the extension(s), you have to run the [Contao-Installtool](../contao-installtool/) to update the database if necessary.
+Once the Contao Manager has uninstalled the extension(s), you have to run the [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) to update the database if necessary.
 
 ## Uninstalling using the command line
 
@@ -50,4 +50,4 @@ php composer.phar remove terminal42/contao-easy_themes
 php composer.phar remove terminal42/notification_center terminal42/contao-leads
 ```
 
-Once the uninstallation of the extension(s) is complete, you have to run the [Contao-Installtool](../contao-installtool/) to update the database if necessary.
+Once the uninstallation of the extension(s) is complete, you have to run the [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) to update the database if necessary.

@@ -107,6 +107,6 @@ these files for your for a new content element or front end module.
 Next: [creating an extension][3].
 
 
-[1]: /framework/content-elements/
-[2]: /framework/front-end-modules/
-[3]: /getting-started/extension/
+[1]: {{% relref "/framework/content-elements" %}}
+[2]: {{% relref "/framework/front-end-modules" %}}
+[3]: {{% relref "/getting-started/extension" %}}

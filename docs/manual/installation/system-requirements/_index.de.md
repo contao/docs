@@ -13,7 +13,7 @@ jedem Webserver, der eine aktuelle Version von PHP und MySQL bereitstellt.
 
 {{% notice note %}}
 Falls du den Contao Manager für die Installation und die Aktualisierung deiner Contao-Instanzen verwendest, solltest du auch 
-seine [Systemvoraussetzungen](https://docs.contao.org/manual/de/installation/contao-manager/#systemvoraussetzungen) beachten. 
+seine [Systemvoraussetzungen]({{% relref "/installation/contao-manager#systemvoraussetzungen" %}}) beachten. 
 {{% /notice %}}
 
 
@@ -72,7 +72,7 @@ $ vendor/bin/contao-console debug:container contao.image.imagine
 
 Alle erforderlichen Erweiterungen sind in aktuellen PHP-Versionen standardmäßig aktiviert. Einige Hosting-Anbieter 
 deaktivieren sie jedoch explizit. Die Anforderungen werden bei der Installation durch 
-[Contao Manager](../../installation/contao-manager) oder [Composer](https://getcomposer.org) automatisch überprüft.
+[Contao Manager]({{% relref "/installation/contao-manager" %}}) oder [Composer](https://getcomposer.org) automatisch überprüft.
 
 {{% notice tip %}}
 <sup>2</sup> Falls die PHP Sodium Erweiterung auf deinem System nicht zur Verfügung steht, kannst du in der 
@@ -210,6 +210,8 @@ getestet. Die Verwendung von `utf8` anstelle des `utf8mb4`-Zeichensatzes führt 
 keine Emojis).
 
 {{< version-tag "5.6" >}} Mindestens MySQL 5.7.6 und MariaDB 10.4.3 sind für den Betrieb von Contao erforderlich.
+
+{{< version-tag "6.0" >}} Der alte `utf8` (bzw. `utf8mb3`)-Zeichensatz wird nicht mehr unterstützt.
 
 Es wird außerdem empfohlen, MySQL im "Strict Mode" zu betreiben, um korrupte oder abgeschnittene
 Daten zu verhindern und die Datenintegrität zu gewährleisten.

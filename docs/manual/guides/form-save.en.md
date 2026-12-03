@@ -18,7 +18,7 @@ If you do not want to use an existing or your own database table, the
 
 In the first example, we use the possibilities available in Contao for storage together with the 
 [hook](https://docs.contao.org/dev/reference/hooks/) »[prepareFormData](https://docs.contao.org/dev/reference/hooks/prepareFormData/)«. 
-In the backend, the reservations are listed as a [event archiv](/en/core-extensions/calendar/calendar-management/). 
+In the backend, the reservations are listed as a [event archiv]({{% relref "/core-extensions/calendar/calendar-management" %}}). 
 
 In the second example, we use the [extension Leads](https://extensions.contao.org/?q=Leads&pages=1&p=terminal42%2Fcontao-leads) 
 for storage and backend presentation.
@@ -39,7 +39,7 @@ For our example, we will keep the form structure clear. Use the form generator t
 
 ## Example I
 
-The data should be available in the backend via the [event management](/en/core-extensions/calendar/calendar-management/). 
+The data should be available in the backend via the [event management]({{% relref "/core-extensions/calendar/calendar-management" %}}). 
 To do this, create a new calendar, e.g. with the name `Reservations`.
 
 In the settings of your form, activate the option `Store data` and use the entry `tl_calendar_events` as the target table.
@@ -200,7 +200,7 @@ Furthermore, you must explicitly activate this in each form field that is to be 
 the selection »Save in leads« to »yes« in the respective form fields.
 
 The extension does not provide its own frontend modules for display. To display the data in the frontend, you can use the 
-core extension [Listings](/en/layout/module-management/applications/#listing).
+core extension [Listings]({{% relref "/layout/module-management/applications#listing" %}}).
 You can then create a new module of the type `Listing` with the following specifications:
 
 

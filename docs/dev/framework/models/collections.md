@@ -4,7 +4,7 @@ description: "Read or edit multiple models"
 ---
 
 
-A `Collection` is a wrapper class for [models](..). 
+A `Collection` is a wrapper class for [models]({{% relref "/framework/models" %}}). 
 It always contains at least one `Model`. 
 
 If no rows were found, the return value is `null` instead of an empty `Collection`.

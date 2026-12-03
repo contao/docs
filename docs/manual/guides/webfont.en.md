@@ -53,8 +53,8 @@ This could look as follows:
 ```
 
 Write this instruction in the »Expert Settings -> Additional `<head>`-Tags« within the 
-[Page Layouts](/en/layout/theme-manager/manage-page-layouts/) of your 
-[Theme](/en/layout/theme-manager/). Google provides the information required by the respective browser 
+[Page Layouts]({{% relref "/layout/theme-manager/manage-page-layouts" %}}) of your 
+[Theme]({{% relref "/layout/theme-manager" %}}). Google provides the information required by the respective browser 
 and there is no need for further action on your part. You can then use the selected »fonts« in your CSS information:
 
 ```CSS
@@ -66,7 +66,7 @@ h1, h2 {
 ```
 
 {{% notice info %}}
-In the [Page layouts](/en/layout/theme-manager/manage-page-layouts/) you may find direct 
+In the [Page layouts]({{% relref "/layout/theme-manager/manage-page-layouts" %}}) you may find direct 
 Input options for the Google web fonts. This option will no longer be available in future versions of Contao. 
 Therefore the described procedure is recommended.
 {{% /notice %}}
@@ -88,14 +88,14 @@ In the case of »Google Fonts« you will be offered a download option, but this 
 
 Web applications like »[Google Webfonts Helper](https://gwfh.mranftl.com/fonts)« or »[Web Font Loader](https://webfontloader.altmann.de/)« 
 provides the Google web fonts in various file formats. Furthermore, depending on your selection, the appropriate CSS information via `@font-face` is supplied. This CSS information must be added to your own CSS file. It doesn't matter if you work directly with CSS files or if you use these 
-via [Preprocessors](/en/guides/sass-less-integration/) such as »Sass/Less«. 
+via [Preprocessors]({{% relref "/guides/sass-less-integration" %}}) such as »Sass/Less«. 
 
 {{% notice note %}}
 If you are not sure which of the mentioned web applications you should use, [here is a post](https://webfontloader.altmann.de/about/#more) that clarifies the differences.
 {{% /notice %}}
 
 You then include the CSS file as an external stylesheet in the »Expert settings -> Stylesheets« within the 
-[page layout](/en/layout/theme-manager/manage-page-layouts/) section of your [theme](/en/layout/theme-manager/).
+[page layout]({{% relref "/layout/theme-manager/manage-page-layouts" %}}) section of your [theme]({{% relref "/layout/theme-manager" %}}).
 
 {{% notice info %}}
 The paths provided in `url()` regarding the web font files within the CSS `@font-face` directive are relative to the
@@ -122,7 +122,7 @@ directory »files/theme/css«. The correct, relative paths to the web font files
 ```
 
 {{% notice note %}}
-In [Page Layout](/en/layout/theme-manager/manage-page-layouts/), you can activate the »Combine Scripts« option. All 
+In [Page Layout]({{% relref "/layout/theme-manager/manage-page-layouts" %}}), you can activate the »Combine Scripts« option. All 
 CSS information of the selected internal and external CSS files will be combined into a single, new file and stored 
 by Contao in the directory »assets/css«.<br><br>
 Since the new CSS file is now located in the directory »assets/css«, the paths to the web fonts must be adapted. Contao 

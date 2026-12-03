@@ -115,7 +115,7 @@ Zugriffsschutz von einer übergeordneten Seite geerbt.
 
 **Erlaubte Mitgliedergruppen:** Hier kannst du festlegen, welche Mitgliedergruppen auf die Seite zugreifen dürfen. Wie
 man Mitglieder und Mitgliedergruppen konfiguriert, erfährst du auf der Seite
-[Systemverwaltung](/de/system/einstellungen/).
+[Systemverwaltung]({{% relref "/system/settings" %}}).
 
 
 ## Layout-Einstellungen
@@ -186,7 +186,7 @@ werden die Zugriffsrechte von einer übergeordneten Seite geerbt.
 **Zugriffsrechte:** Hier weist du die Rechte den einzelnen Zugriffsebenen zu.
 
 Weitere Informationen zum Rechtesystem und zur Konfiguration von Benutzern und Benutzergruppen erhältst du auf der
-Seite [Systemverwaltung](/de/system/einstellungen/).
+Seite [Systemverwaltung]({{% relref "/system/settings" %}}).
 
 
 ## Experten-Einstellungen
@@ -222,7 +222,7 @@ ausnehmen. In den Backend-Einstellungen lässt sich die Suchfunktion darüber hi
 Die **Nicht durchsuchen**-Checkbox wurde in Contao **5.6** durch die **Suchindexierer**-Auswahlliste ersetzt.
 {{% /notice %}}
 
-{{< version-tag "5.6" >}} **Suchindexierer:** Hier kannst du festlegen, ob die Seite bei der internen [Website-Suche](/de/layout/modulverwaltung/website-suche/) einbezogen oder ausgeschlossen werden soll. Standardmäßig wird die Einstellung des Metadaten-Robots-Tags beachtet und verwendet. Bei Bedarf lässt sich dieses Verhalten pro Seite anpassen:
+{{< version-tag "5.6" >}} **Suchindexierer:** Hier kannst du festlegen, ob die Seite bei der internen [Website-Suche]({{% relref "/layout/module-management/website-search" %}}) einbezogen oder ausgeschlossen werden soll. Standardmäßig wird die Einstellung des Metadaten-Robots-Tags beachtet und verwendet. Bei Bedarf lässt sich dieses Verhalten pro Seite anpassen:
 
 - **Standard (-):** Indizierung gemäß der Einstellung des Metadaten-Robots-Tags.
 - **Immer indizieren:** Die Seite einbeziehen, auch wenn sie den Robots-Tag *noindex* hat.
@@ -231,7 +231,7 @@ Die **Nicht durchsuchen**-Checkbox wurde in Contao **5.6** durch die **Suchindex
 
 ## Tastatur-Navigation
 
-Aus Abschnitt [Backend-Tastaturkürzel](/de/administrationsbereich/backend-tastaturkuerzel/) weißt
+Aus Abschnitt [Backend-Tastaturkürzel]({{% relref "/administration-area/back-end-keyboard-shortcuts" %}}) weißt
 du bereits, dass Contao die Navigation mittels Tastaturkürzel unterstützt. Das wirkt sich nicht nur positiv auf die
 Barrierefreiheit aus, sondern beschleunigt auch den Arbeitsablauf. Aus diesem Grund ist das Feature auch im Frontend
 verfügbar, und jede Seite kann optional mit einem Tastaturkürzel und einem Tab-Index versehen werden.

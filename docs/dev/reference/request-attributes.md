@@ -21,9 +21,9 @@ framework itself.
 | `pageModel` | `\Contao\PageModel`/`int` | Contains an instance or an ID of a `PageModel` in Contao requests. _Note:_ do not use this directly. Use argument value resolving in [Page Controllers][PageControllers] or `$this->getPageModel()` in [Content Elements][ContentElements] or [Front End Modules][FrontEndModules]. |
 
 
-[RequestScope]: /framework/routing/#request-scope
-[RoutingCsrf]: /framework/routing/#csrf-protection
-[FrameworkCsrf]: /framework/request-tokens/
-[PageControllers]: /framework/page-controllers/
-[ContentElements]: /framework/content-elements/
-[FrontEndModules]: /framework/front-end-modules/
+[RequestScope]: {{% relref "/framework/routing#request-scope" %}}
+[RoutingCsrf]: {{% relref "/framework/routing#csrf-protection" %}}
+[FrameworkCsrf]: {{% relref "/framework/request-tokens" %}}
+[PageControllers]: {{% relref "/framework/page-controllers" %}}
+[ContentElements]: {{% relref "/framework/content-elements" %}}
+[FrontEndModules]: {{% relref "/framework/front-end-modules" %}}

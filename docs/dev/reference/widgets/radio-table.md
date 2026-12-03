@@ -34,8 +34,8 @@ This table only shows the options relevant to the core functionality of this wid
 The standard image alignment use case in Contao.
 
 ```php
-// …
-'floating' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['floating'] = [
     'label' => ['Image alignment', 'Please specify how to align the image.'],
     'inputType' => 'radioTable',
     'options' => ['above', 'left', 'right', 'below'],
@@ -46,8 +46,7 @@ The standard image alignment use case in Contao.
         'length' => 8, // Must be large enough to store all possible values
         'default' => 'above',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}
@@ -57,8 +56,8 @@ The standard image alignment use case in Contao.
 A custom radio table widget with custom icons.
 
 ```php
-// …
-'alignment' => [
+// contao/dca/tl_example.php
+$GLOBALS['TL_DCA']['tl_example']['fields']['alignment'] = [
     'label' => ['Text alignment', 'Please specify how to align the text.'],
     'inputType' => 'radioTable',
     'options' => [
@@ -73,8 +72,7 @@ A custom radio table widget with custom icons.
         'length' => 64, // Must be large enough to store all possible values
         'default' => 'bundles/mybundle/align-left',
     ],
-],
-// …
+];
 ```
 
 {{% /tab %}}

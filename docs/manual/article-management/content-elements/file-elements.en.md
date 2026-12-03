@@ -14,7 +14,7 @@ dialog and you can save the linked file to your local computer.
 
 The special feature of Contao is that this download link also works with protected files that you cannot access directly 
 from your browser. This way you can easily create a protected download area. For more information, see the section 
-[File management](/en/file-manager/).
+[File management]({{% relref "/file-manager" %}}).
 
 
 ### Source
@@ -90,7 +90,7 @@ The content element "Downloads" adds several download links to the article. Clic
 
 The special feature of Contao is that these download links also work with protected files that you cannot access 
 directly from your browser. This way, you can easily create a protected download area. For more information, see the 
-section [File management](/en/file-manager/).
+section [File management]({{% relref "/file-manager" %}}).
 
 
 ### Source

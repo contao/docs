@@ -48,7 +48,7 @@ or `Cache-Control`).
 
 {{% notice info %}}
 Subrequests can generate [a response that modifies the cache time of
-the main response](/framework/caching/#caching-fragments).
+the main response]({{% relref "/framework/caching#caching-fragments" %}}).
 {{% /notice %}}
 
 
@@ -137,7 +137,7 @@ class AppExampleController extends ContentGallery
 {{% notice "info" %}}
 Since we are extending classes from the legacy Contao framework here, these controllers will not be automatically registered as a service
 by Contao. Therefore you will need to specifically register these controllers as services in your own `config/services.yaml`. See 
-[this article](/getting-started/starting-development#autoloading-services-and-actions) for more information.
+[this article]({{% relref "/getting-started/starting-development#autoloading-services-and-actions" %}}) for more information.
 {{% /notice %}}
 
 
@@ -157,6 +157,6 @@ the Contao core. Make sure to have a look at the `FragmentRegistry` and `Registe
 * [Content Elements][elements]
 
 
-[modules]: /framework/front-end-modules/
-[elements]: /framework/content-elements/
+[modules]: {{% relref "/framework/front-end-modules" %}}
+[elements]: {{% relref "/framework/content-elements" %}}
 [subrequests]: https://symfony.com/doc/current/components/http_kernel.html#sub-requests

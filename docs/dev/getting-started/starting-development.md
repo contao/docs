@@ -179,15 +179,15 @@ to register your routes.
 Next: [create your first DCA adjustment][12].
 
 
-[1]: /getting-started/extension/
-[2]: /framework/dca/
-[3]: /framework/translations/
-[4]: /framework/
-[5]: /framework/models/
-[6]: /framework/content-elements/
-[7]: /framework/hooks/
+[1]: {{% relref "/getting-started/extension" %}}
+[2]: {{% relref "/framework/dca" %}}
+[3]: {{% relref "/framework/translations" %}}
+[4]: {{% relref "/framework" %}}
+[5]: {{% relref "/framework/models" %}}
+[6]: {{% relref "/framework/content-elements" %}}
+[7]: {{% relref "/framework/hooks" %}}
 [8]: https://symfony.com/doc/current/service_container/autowiring.html
 [9]: https://symfony.com/doc/current/service_container.html#the-autoconfigure-option
-[10]: /framework/hooks/#using-annotations
+[10]: {{% relref "/framework/hooks#using-annotations" %}}
 [11]: https://symfony.com/doc/current/configuration.html
-[12]: ../dca/
+[12]: {{% relref "/getting-started/dca" %}}

@@ -8,107 +8,177 @@ weight: 15
 ---
 
 Wir gehen hier davon aus, dass du entweder die aktuellste Version oder die
-[Long Term Support Version](https://docs.contao.org/manual/de/installation/contao-aktualisieren/#long-term-support-versionen)
+[Long Term Support Version]({{% relref "/installation/update-contao#long-term-support-versionen" %}})
 mit dem Contao Manager installieren willst. Das ist der einfachste und für Einsteiger empfohlene Weg.
 Einige Hosting-Anbieter bieten 1-Klick-Installationen an. Für das beste Nutzungserlebnis empfehlen wir jedoch, 
 bei der Installation von Contao den Contao Manager oder die Konsole zu verwenden.
 
+Diese Anleitung führt dich Schritt für Schritt durch die Installation.
 
-## Hosting Konfiguration
-
-Das Hosting konfigurierst du über das Admin-Panel deines Hosting-Providers.
-
-### Wurzelverzeichnis (Document Root)
-
-Von deinem Provider wird dir meistens ein Ordner vorgegeben, wo du deine Webseiten ablegen kannst - das ist häufig
-ein Ordner `/www`, `/public_html` oder `/httpdocs`. Dort kannst du Contao für deine neue Webseite installieren. Es hat 
-sich bewährt, in diesem Pfad erstmal einen Unterordner anzulegen z. B. `/example` für die Seite `example.com` - das ist 
-dann dein Installations- oder Projektordner.
-
-In Contao befinden sich alle öffentlich erreichbaren Dateien im Unterordner `/public`. Erstelle dazu den Ordner `public`
-in deinem Installationsordner und setze das Wurzelverzeichnis (Document Root) über das Admin-Panel des Hosting-Providers
-auf diesen Unterordner.
-
-**Beispiel:** `example.com` zeigt auf das Verzeichnis `/www/example/public`
-
-### Datenbank
-
-Contao benötigt für den Betrieb eine Datenbank 
-([MySQL](../../installation/systemvoraussetzungen/#mysql-mindestanforderungen)), die du idealerweise auch gleich 
-anlegst. Die Zugangsdaten werden später benötigt.
+Der [Contao Manager]({{% relref "/installation/contao-manager" %}}) ist ein kleines Programm, das in deinem Webbrowser läuft.
+Er lädt Contao herunter, installiert es und richtet es mit wenigen Klicks ein.
 
 
-## Den Contao Manager installieren
+## Was du brauchst
 
-Der [Contao Manager](../../installation/contao-manager/) besteht aus einer einzelnen Datei, welche über 
-[contao.org](https://contao.org/de/download.html) heruntergeladen werden kann. Nach erfolgreichem Download erhältst 
-du eine Datei `contao-manager.phar.php`. Übertrage diese Datei in das Verzeichnis `public` auf deinem Webserver.
+Stelle vor dem Start sicher, dass du diese drei Dinge hast. Dein Hosting-Anbieter stellt sie im Admin-Panel bereit.
 
+- **Eine Domain mit HTTPS.** Die Domain ist deine Webadresse, zum Beispiel `example.com`. HTTPS bedeutet, dass die
+  Verbindung zu deiner Website verschlüsselt ist. Du erkennst es am Schloss-Symbol im Browser. Ohne HTTPS zeigt der
+  Contao Manager eine orange Leiste mit dem Text »!! Unsichere Verbindung !!«.
+- **Ein Ordner `public` als Wurzelverzeichnis (Document Root) der Domain.** Das Wurzelverzeichnis ist der Ordner auf
+  deinem Server, den die Domain den Besuchern zeigt. Bei Contao ist das immer der Ordner `public` in deinem
+  Installationsordner. Beispiel: `example.com` zeigt auf `/www/example/public`. Das stellst du im Admin-Panel deines
+  Hosting-Anbieters ein. Jede Contao-Installation braucht eine eigene Domain oder Subdomain.
+- **Eine leere Datenbank.** Eine Datenbank ist der Ort, an dem Contao deine Seiten, Inhalte und Benutzer speichert.
+  Contao braucht eine MySQL- oder MariaDB-Datenbank. Lege sie im Admin-Panel deines Hosting-Anbieters an und notiere
+  die Zugangsdaten: Benutzername, Passwort, Server (oft `localhost`) und Name der Datenbank. Du brauchst sie in
+  Schritt 14.
 
-## Contao Manager aufrufen
+Außerdem brauchst du ein Programm, um Dateien auf deinen Server hochzuladen, ein FTP-Programm wie FileZilla oder
+Cyberduck. FTP ist ein Weg, Dateien zwischen deinem Computer und deinem Server zu kopieren. Die Zugangsdaten dafür
+bekommst du von deinem Hosting-Anbieter.
 
-Rufe anschließend mit deinem Browser die URL `www.example.com/contao-manager.phar.php` auf, wobei du `www.example.com`
-durch deine Domain ersetzt. Du solltest nun die Willkommensseite des Contao Managers sehen.
-
-![Willkommensseite des Contao Managers]({{% asset "images/manual/installation/de/willkommensseite-des-contao-managers.png" %}}?classes=shadow)
-
-### Grundkonfiguration
-
-Bevor du nun Contao installierst, muss der Manager selbst konfiguriert werden. Lege dazu einen neuen Benutzer an, indem
-du einen Benutzernamen und ein Passwort vergibst. Benutzername und Passwort sind unabhängig von der späteren Contao Installation!
-
-
-### Serverkonfiguration
-
-Der Contao Manager benötigt den Pfad zum PHP-Binary und weitere Server-Informationen, um Hintergrund-Prozesse korrekt
-auszuführen. In der Regel werden diese Informationen automatisch erkannt.
-
-![Serverkonfiguration]({{% asset "images/manual/installation/de/serverkonfiguration.png" %}}?classes=shadow)
-
-
-### Composer Resolver Cloud
-
-Die [Composer Resolver Cloud](https://composer-resolver.cloud/) erlaubt die Installation von Composer-Abhängigkeiten,
-selbst wenn der Server nicht über genug Arbeitsspeicher verfügt. Bitte beachte, dass deine Paketinformationen für die
-Auflösung der Abhängigkeiten an einen Cloud-Dienst der [Contao Association](https://association.contao.org/)
-übermittelt werden.
-
-### Contao mit dem Contao Manager installieren
-
-Nach der erfolgreichen Grundkonfiguration kann nun Contao installiert werden. Dazu wählst du die gewünschte Version
-sowie die initiale Konfiguration aus und klickst auf die Schaltfläche »Installieren«.
-
-Optional kannst du hierbei auch zusätzlich die Contao »[Beispiel-Webseite](https://demo.contao.org/)« installieren. 
-
-![Contao per Contao Manager installieren]({{% asset "images/manual/installation/de/contao-per-contao-manager-installieren.png" %}}?classes=shadow)
-
-Die Installation kann nun mehrere Minuten in Anspruch nehmen. Details zum Installationsprozess können durch Klick auf
-folgendes Symbol ![Konsolenausgabe anzeigen/verstecken]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon) angezeigt
-werden.
-
-![Contao wird installiert]({{% asset "images/manual/installation/de/contao-wird-installiert.png" %}}?classes=shadow)
+{{% notice note %}}
+Der Contao Manager braucht PHP 8.1 oder neuer auf deinem Server. Hat dein Server eine ältere PHP-Version, lädt der
+Contao Manager eine ältere Version von sich selbst herunter, die damit noch funktioniert. Dann fehlen die Funktionen
+der neuesten Version, du kannst Contao aber trotzdem installieren und aktualisieren. Details findest du unter
+[Systemvoraussetzungen]({{% relref "/installation/contao-manager#systemvoraussetzungen" %}}).
+{{% /notice %}}
 
 
-### Datenbanktabellen aktualisieren
+## Schritt für Schritt
 
-Sobald der Contao Manager alle Pakete installiert hat, muss die Datenbank aktualisiert werden. Dies kann direkt über den
-[Contao Manager]({{% relref "installation/contao-manager" %}}) oder über die Kommandozeile durchgeführt werden.
+### Contao Manager herunterladen und starten
 
+1. Öffne [contao.org/de/download.html](https://contao.org/de/download.html) in deinem Browser und lade die Datei
+   `contao-manager.phar.php` herunter. Benenne sie nicht um.
+2. Öffne dein FTP-Programm und melde dich an deinem Server an.
+3. Lade die Datei `contao-manager.phar.php` in den Ordner `public` deiner Installation hoch.
+4. Rufe die Adresse `https://example.com/contao-manager.phar.php` in deinem Browser auf. Ersetze `example.com` durch
+   deine Domain.
+5. Warte einen Moment. Es erscheint die Meldung »Installing Contao Manager ...«. Die Datei lädt den neuesten Contao
+   Manager herunter, ersetzt sich selbst damit und lädt die Seite neu. Du musst nichts tun.
 
-## Ein Administratorkonto anlegen
+   Danach siehst du die Seite **Willkommen** des Contao Managers.
 
-Zuletzt musst du einen Administrator-Benutzer anlegen, mit dem du dich später im Contao-Backend anmelden kannst.
+### Konto für den Contao Manager anlegen
 
-![Ein Administratorkonto anlegen]({{% asset "images/manual/installation/de/ein-administratorkonto-anlegen.png" %}}?classes=shadow)
+{{% notice info %}}
+Dieses Konto gilt nur für den Contao Manager. Es ist **nicht** das Konto, mit dem du dich später im Contao-Backend
+anmeldest.
+{{% /notice %}}
 
-**Benutzername:** Hier legst du den Benutzernamen des Administrators fest.
+6. Gib im Feld **Benutzername** einen Benutzernamen ein.
+7. Klicke auf **Benutzerkonto erstellen**. Dein Gerät fragt dich jetzt, ob es einen Passkey anlegen soll. Ein Passkey ist eine
+   Anmeldung ohne Passwort: Du bestätigst sie mit deinem Fingerabdruck, deinem Gesicht, der PIN deines Geräts oder
+   deinem Passwortmanager.
 
-**Name:** Hier gibst du den Vor- und Nachnamen des Administrators ein.
+   ![Die Seite Willkommen mit dem Feld Benutzername]({{% asset "images/manual/installation/de/welcomepage-contao-manager.png" %}}?classes=shadow)
 
-**E-Mail-Adresse:** Hier gibst du die E-Mail-Adresse des Administrators ein.
+   Möchtest du lieber ein Passwort, klicke stattdessen auf den Pfeil neben der Schaltfläche **Benutzerkonto erstellen**.
 
-**Passwort:** Hier legst du das Passwort des Administrators fest und bestätigst es.
+   ![Der Pfeil neben Benutzerkonto erstellen öffnet weitere Optionen]({{% asset "images/manual/installation/de/manager-account-options.png" %}}?classes=shadow)
 
-Nachdem du den Administrator-Benutzer erstellt hast, ist die Installation von Contao abgeschlossen.  
-Der Link am rechten unteren Rand bringt dich zum Backend. Dort legst du dann 
-[die erste Startseite an](../../anleitungen/die-erste-startseite/).
+   Klicke dann auf **Mit Passwort anmelden**, gib ein Passwort mit mindestens 8 Zeichen ein und klicke auf
+   **Benutzerkonto erstellen**.
+
+   ![Konto mit Passwort anlegen]({{% asset "images/manual/installation/de/manager-account-password.png" %}}?classes=shadow)
+
+8. Die Seite **Zwei-Faktor Anmeldung** erscheint. Zwei-Faktor-Authentifizierung bedeutet, dass du neben deiner
+   Anmeldung einen zweiten Nachweis brauchst, einen Code aus einer App auf deinem Handy. Sie schützt den Contao
+   Manager besser.
+
+   ![Zwei-Faktor-Authentifizierung]({{% asset "images/manual/installation/de/manager-two-factor.png" %}}?classes=shadow)
+
+   Klicke auf **Zwei-Faktor-Anmeldung konfigurieren**, scanne den QR-Code mit einer Authenticator-App, gib den Code aus
+   der App ein und klicke auf **Aktivieren**. Oder klicke auf **Zwei-Faktor-Anmeldung überspringen**. Der Contao Manager
+   erinnert dich später daran.
+
+### Server prüfen
+
+9. Die **Systemprüfung** startet. Warte, bis alle Zeilen einen grünen Haken haben. Der Contao Manager prüft die
+   PHP-Version, findet das PHP-Programm auf deinem Server und prüft, ob Composer funktioniert. Composer ist das
+   Werkzeug, das Contao und seine Bestandteile herunterlädt.
+
+   {{% notice note %}}
+Standardmäßig nutzt der Contao Manager die Composer Resolver Cloud. Das ist ein Dienst der Contao Association, der
+die aufwendigen Berechnungen für Composer übernimmt, damit auch Server mit wenig Arbeitsspeicher Contao installieren
+können. Dabei werden deine Paketinformationen an diesen Dienst übermittelt. Mit der Schaltfläche **Ändern** kannst du
+das ändern.
+   {{% /notice %}}
+
+   ![Die Systemprüfung]({{% asset "images/manual/installation/de/manager-system-check.png" %}}?classes=shadow)
+
+   In der Zeile **Contao-Installation** steht »Es wurde keine Contao-Installation gefunden.« Das ist richtig so.
+10. Klicke in dieser Zeile auf **Einrichtung**.
+11. Klicke auf der Seite **Willkommen** auf **Los geht's**.
+12. Die Seite **Webserver-Einrichtung** prüft deine Ordner. Du solltest »Die Verzeichnisstruktur auf deinem Server ist
+    korrekt eingerichtet!« sehen. Klicke auf **Weiter**.
+
+    ![Webserver-Einrichtung]({{% asset "images/manual/installation/de/manager-webserver-setup.png" %}}?classes=shadow)
+
+    {{% notice warning %}}
+Siehst du hier einen Fehler, zeigt dein Wurzelverzeichnis nicht auf den Ordner `public`. Korrigiere das im
+Admin-Panel deines Hosting-Anbieters.
+    {{% /notice %}}
+
+### Contao installieren
+
+13. Wähle auf der Seite **Contao-Installation** die Version. Bist du unsicher, lass **Contao 6.0 (Neuste)**
+    ausgewählt. Wähle **Contao 5.7 (Langzeit-Support)**, wenn du eine Version mit längerer Unterstützung brauchst.
+    Möchtest du eine fertige Beispiel-Website ansehen, setze den Haken bei **Beispiel-Webseite installieren**. Klicke
+    dann auf **Installieren**.
+
+    ![Die Contao-Version wählen]({{% asset "images/manual/installation/de/contao-manager-setup.png" %}}?classes=shadow)
+
+    Ein **Hintergrund-Prozess** startet. Der Contao Manager lädt Contao herunter. Das dauert einige Minuten. Den Fortschritt
+    siehst du im Fenster. Für alle Details klicke auf das Konsolen-Symbol
+    ![Konsolenausgabe anzeigen/verstecken]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon&lightbox=false).
+
+    ![Die Installation läuft]({{% asset "images/manual/installation/de/contao-manager-background-task.png" %}}?classes=shadow)
+
+    {{% notice warning %}}
+Schließe den Browser nicht, solange der Hintergrund-Prozess läuft.
+    {{% /notice %}}
+
+### Datenbank verbinden
+
+14. Die Seite **Datenbank-Verbindung** fragt nach den Zugangsdaten deiner Datenbank. Fülle diese Felder aus:
+    **Benutzername**, **Passwort**, **Server (:Port)** und **Datenbankname**. Nutze die Daten, die du am Anfang notiert
+    hast. Alternativ gibst du alles in einer Zeile im Feld **Datenbank-URL** ein. Klicke dann auf **Speichern**.
+
+    ![Die Datenbankverbindung]({{% asset "images/manual/installation/de/manager-database.png" %}}?classes=shadow)
+
+    Der Contao Manager speichert die Daten in der Datei `.env.local` in deinem Installationsordner. Du siehst
+    »Erfolgreich verbunden«.
+15. Der Contao Manager meldet jetzt »Es gibt N ausstehende Schema-Änderungen«. Das heißt: Die leere Datenbank braucht noch
+    ihre Tabellen. Klicke auf **Datenbank prüfen**.
+16. Du siehst die Liste der Änderungen. Klicke auf **Ausführen**. Wenn der Vorgang fertig ist, klicke auf
+    **Bestätigen & Schließen**.
+
+    ![Die Datenbankänderungen]({{% asset "images/manual/installation/de/manager-database-updates.png" %}}?classes=shadow)
+
+    ![Die Datenbank ist auf dem neuesten Stand]({{% asset "images/manual/installation/de/manager-database-done.png" %}}?classes=shadow)
+
+### Backend-Konto anlegen
+
+{{% notice info %}}
+Mit diesem Konto meldest du dich im Contao-Backend an, in dem du deine Website bearbeitest.
+{{% /notice %}}
+
+17. Fülle **Benutzername**, **Name**, **E-Mail-Adresse** und **Passwort** aus. Klicke dann auf **Konto hinzufügen**.
+
+    ![Das Backend-Konto]({{% asset "images/manual/installation/de/manager-backend-account.png" %}}?classes=shadow)
+
+### Fertig
+
+18. Du siehst »Geschafft! Contao x.y.z wurde erfolgreich installiert.« Klicke auf **Contao Login**. Das öffnet das
+    Contao-Backend unter `https://example.com/contao`. Melde dich mit dem Konto aus Schritt 17 an.
+
+    ![Contao ist installiert]({{% asset "images/manual/installation/de/manager-installed.png" %}}?classes=shadow)
+
+    Um später Erweiterungen und Updates zu verwalten, klicke stattdessen auf **Contao Manager starten** oder rufe
+    `https://example.com/contao-manager.phar.php` erneut auf.
+
+Als Nächstes kannst du [die erste Startseite anlegen]({{% relref "/guides/add-first-index-page" %}}).

@@ -22,20 +22,20 @@ Das klingt etwas gar technisch, weshalb wir uns schnell gemeinsam mit der verwen
 
 Bei einem Major-Release handelt es sich um eine komplett neue Version der Software, bei der viele grundlegende Dinge 
 geändert wurden und mit der bereits bestehende Seiten unter Umständen nicht mehr funktionieren. Die aktuelle 
-Major-Version von Contao ist beim Schreiben dieser Zeilen die **Version 5**.
+Major-Version von Contao ist beim Schreiben dieser Zeilen die **Version {{% major-version %}}**.
 
 
 ### Minor-Release
 
 Bei einem Minor-Release handelt es sich um eine Art Meilenstein auf dem Weg der Entwicklung, bei dem neue Funktionen 
 hinzugefügt wurden. Kleinere Anpassungen bestehender Seiten können daher notwendig sein. Die aktuelle Minor-Version von 
-Contao ist beim Schreiben dieser Zeilen die **Version {{% siteparam "currentContaoVersion" %}}**.
+Contao ist beim Schreiben dieser Zeilen die **Version {{% minor-version %}}**.
 
 
 ### Bugfix-Release
 
 Bei einem Bugfix-Release handelt es sich um ein Wartungsrelease, dessen primärer Zweck die Behebung von Fehlern ist. 
-Zum Beispiel **Version {{% siteparam "currentContaoVersion" %}}.1**.
+Zum Beispiel **Version {{% minor-version %}}.1**.
 
 
 ### Long-Term-Support-Versionen
@@ -70,7 +70,7 @@ werden.
 
 ### Datenbanktabellen aktualisieren
 
-Öffne das [Contao-Installtool](../contao-installtool/) und überprüfe, ob nach der Aktualisierung irgendwelche 
+Öffne das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) und überprüfe, ob nach der Aktualisierung irgendwelche 
 Änderungen an deiner Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch und schließe 
 dann das Installtool.
 
@@ -81,7 +81,7 @@ Deine Contao-Installation ist jetzt auf dem neuesten Stand.
 
 {{% notice info %}}
  Um Contao über die Kommandozeile aktualisieren zu können, muss Composer 
- [installiert](/de/installation/contao-installieren/#composer-installieren) sein. 
+ [installiert]({{% relref "/installation/install-contao#composer-installieren" %}}) sein. 
 {{% /notice %}}
 
 {{% notice info %}}
@@ -118,7 +118,7 @@ in der `composer.json` eingetragen werden.
 {
     …
     "require": {
-        "contao/manager-bundle": "{{% siteparam "currentContaoVersion" %}}.*",
+        "contao/manager-bundle": "{{% minor-version %}}.*",
         …
     },
     …
@@ -134,7 +134,7 @@ $ composer update
 
 ### Datenbanktabellen aktualisieren
 
-Öffne das [Contao-Installtool](../contao-installtool/) und überprüfe, ob nach der Aktualisierung irgendwelche 
+Öffne das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) und überprüfe, ob nach der Aktualisierung irgendwelche 
 Änderungen an deiner Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch und schließe 
 dann das Installtool.
 
@@ -164,7 +164,7 @@ Was benötigst du auf deinem Computer?
 
 - ein beliebiges Verzeichnis, in dem du arbeitest (dein Arbeitsverzeichnis)
 - PHP, idealerweise in der gleichen Version, wie sie auf deinem Hosting verwendet wird.  
-- Composer (wir gehen hier davon aus, dass du Composer global [installierst](../contao-installieren/#composer-installieren))
+- Composer (wir gehen hier davon aus, dass du Composer global [installierst]({{% relref "/installation/install-contao#composer-installieren" %}}))
 - Kopien der `composer.json` und `composer.lock` der Contao-Installation bei deinem Hoster
 
 Was benötigst du _nicht_?
@@ -211,7 +211,7 @@ Zum Abschluss musst du noch die Datenbanktabellen aktualisieren.
 
 ### Datenbanktabellen aktualisieren
 
-Öffne das [Contao-Installtool](../contao-installtool/) und überprüfe, ob nach der Aktualisierung Änderungen an deiner 
+Öffne das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) und überprüfe, ob nach der Aktualisierung Änderungen an deiner 
 Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch und schließe dann das Installtool.
 
 Anstelle des Contao-Installtools kannst du (ab Contao 4.9) zur Aktualisierung der Datenbanktabellen auf der 

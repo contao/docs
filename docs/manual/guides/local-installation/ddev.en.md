@@ -45,7 +45,7 @@ mkdir contao && cd contao
 Create the DDEV configuration with:
 
 ```shell
-ddev config --project-type=php --docroot=public --webserver-type=apache-fpm --php-version=8.2
+ddev config --project-type=php --docroot=public --webserver-type=apache-fpm --php-version=8.4
 ```
 
 Install Contao {{% siteparam "currentContaoVersion" %}}:
@@ -92,7 +92,7 @@ mkdir contao && cd contao
 Create the DDEV configuration with:
 
 ```shell
-ddev config --project-type=php --docroot=public --webserver-type=apache-fpm --php-version=8.2
+ddev config --project-type=php --docroot=public --webserver-type=apache-fpm --php-version=8.4
 ```
 
 After installation, the database access data must be entered in the .env.local. At the same time, we also set up 
@@ -173,7 +173,7 @@ With `ddev describe` you can find out how to access the respective database tool
 
 ## Setting up a cron job in DDEV
 
-{{< version-tag "5.5" >}} The [back end search](https://docs.contao.org/manual/en/installation/system-requirements/backend-search/) can be activated by setting up the [Contao cronjob framework](https://docs.contao.org/manual/en/performance/cronjobs/).
+{{< version-tag "5.5" >}} The [back end search]({{% relref "/installation/system-requirements/backend-search" %}}) can be activated by setting up the [Contao cronjob framework]({{% relref "/performance/cronjobs" %}}).
 
 To do this, first install the [cron add-on](https://github.com/ddev/ddev-cron) in DDEV:
 

@@ -85,8 +85,8 @@ class ContentOnLoadCallbackListener
 ```
 
 
-[AssetManagement]: /framework/asset-management/
+[AssetManagement]: {{% relref "/framework/asset-management" %}}
 [SymfonyEvents]: https://symfony.com/doc/current/reference/events.html
-[DataContainer]: /framework/dca/
-[ContentElement]: /framework/content-elements/
-[DcaCallbacks]: /reference/dca/callbacks/
+[DataContainer]: {{% relref "/framework/dca" %}}
+[ContentElement]: {{% relref "/framework/content-elements" %}}
+[DcaCallbacks]: {{% relref "/reference/dca/callbacks" %}}

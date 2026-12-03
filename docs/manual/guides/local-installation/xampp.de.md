@@ -1,5 +1,5 @@
 ---
-title: "XAMPP"
+title: "XAMPP (veraltet)"
 menuTitle : "Mit XAMPP"
 description: "Lokale Contao Installation mit XAMPP"
 weight: 30
@@ -9,6 +9,10 @@ tags:
    - "Installation"
 ---
 
+{{% notice warning %}}
+XAMPP wird seit längerer Zeit nicht mehr aktiv gepflegt und erlaubt keine Installation von neuen Contao-Versionen.
+Es sollte auf Alternativen ausgewichen werden.
+{{% /notice %}}
 
 In diesem Tutorial wird die lokale Contao Nutzung mit [XAMPP](https://www.apachefriends.org/) für Windows beschrieben. 
 Wir verwenden hierbei eine »XAMPP Portable Version«, die lediglich kopiert werden muß. Du wählst hierzu das 
@@ -40,7 +44,7 @@ Administrator Rechten starten.
 
 ## Die PHP-Konfiguration
 
-Entsprechend den [Contao Systemvoraussetzungen](/de/installation/systemvoraussetzungen/) müssen wir die 
+Entsprechend den [Contao Systemvoraussetzungen]({{% relref "/installation/system-requirements" %}}) müssen wir die 
 PHP-Konfiguration einmalig anpassen. Hierzu stoppst du zunächst im »XAMPP Control-Panel« die Module »Apache« und »MySQL«.
 
 In der Datei `D:\xampp\apache\php.ini` suchst du die Zeilen »memory_limit« und »extension=intl« und änderst diese wie folgt:
@@ -52,7 +56,7 @@ In der Datei `D:\xampp\apache\php.ini` suchst du die Zeilen »memory_limit« und
 
 {{% notice tip %}}
 Die genannten Änderungen sind für die Installation über den [PHP-Composer](https://getcomposer.org/) oder über den 
-[Contao Manager](/de/installation/contao-manager/) zwingend notwendig. 
+[Contao Manager]({{% relref "/installation/contao-manager" %}}) zwingend notwendig. 
 Darüber hinaus könntest du optional auch die Einträge »allow_url_fopen«, »max_execution_time« 
 oder »file_uploads« überprüfen und anpassen.
 {{% /notice %}}

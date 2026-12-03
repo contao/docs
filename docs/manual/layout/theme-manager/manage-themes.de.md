@@ -47,11 +47,11 @@ Navigationssymbolen.
 - ![Theme bearbeiten]({{% asset "icons/edit.svg" %}}?classes=icon) Theme bearbeiten
 - ![Theme löschen]({{% asset "icons/delete.svg" %}}?classes=icon) Theme löschen
 - ![Details des Theme anzeigen]({{% asset "icons/show.svg" %}}?classes=icon) Details des Theme anzeigen
-- ![Die Stylesheets des Theme bearbeiten]({{% asset "icons/css.svg" %}}?classes=icon) [Die Stylesheets des Theme bearbeiten](../../theme-manager/stylesheets-verwalten/)
-- ![Die Frontend-Module des Theme bearbeiten]({{% asset "icons/modules.svg" %}}?classes=icon) [Die Frontend-Module des Theme](../../modulverwaltung/) 
+- ![Die Stylesheets des Theme bearbeiten]({{% asset "icons/css.svg" %}}?classes=icon) [Die Stylesheets des Theme bearbeiten]({{% relref "/layout/theme-manager/manage-stylesheets" %}})
+- ![Die Frontend-Module des Theme bearbeiten]({{% asset "icons/modules.svg" %}}?classes=icon) [Die Frontend-Module des Theme]({{% relref "/layout/module-management" %}}) 
 bearbeiten
 - ![Die Seitenlayouts des Theme bearbeiten]({{% asset "icons/layout.svg" %}}?classes=icon) [Die Seitenlayouts des Theme 
-bearbeiten](../../theme-manager/seitenlayouts-verwalten/)
+bearbeiten]({{% relref "/layout/theme-manager/manage-page-layouts" %}})
 - ![Die Bildgrößen des Theme bearbeiten]({{% asset "icons/sizes.svg" %}}?classes=icon) Die Bildgrößen des Theme bearbeiten
 - ![Theme exportieren]({{% asset "icons/theme_export.svg" %}}?classes=icon) Theme exportieren
 
@@ -118,7 +118,7 @@ separat verwaltet werden. Bereits bestehende Templates werden beim Theme-Import 
 Nachdem ein Theme erfolgreich importiert wurde, musst du es nur noch aktivieren, damit es im Frontend angezeigt wird. 
 Mit »aktivieren« ist die Zuweisung eines der Seitenlayouts des neuen Themes zu einer Seite in der Seitenstruktur 
 gemeint. Aus den bisherigen Anleitungen weißt du ja bereits, dass die Zusammenführung von Design und Inhalten in der 
-[Seitenstruktur](/de/seitenstruktur/regulaere-seite/#layout-einstellungen) erfolgt und dass das Seitenlayout den 
+[Seitenstruktur]({{% relref "/site-structure/pages-as-central-elements/regular-page#layout-einstellungen" %}}) erfolgt und dass das Seitenlayout den 
 Aufbau einer Seite festlegt.
 
 Zur Veranschaulichung hier das Theme der »[Contao Demo](https://github.com/contao/contao-demo)«.

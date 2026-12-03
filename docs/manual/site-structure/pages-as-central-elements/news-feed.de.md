@@ -16,7 +16,7 @@ Jedes News- bzw. Blog-Archiv kann auf Wunsch als RSS-, Atom- oder JSON-Feed expo
 JSON-Dateien mit deinen Beiträgen, die mit einem RSS-Reader abonniert und z. B. in eine andere Webseite eingebunden 
 werden können.
 
-Die Feeds können über das [Seitenlayout](/de/layout/theme-manager/seitenlayouts-verwalten/#rss-atom-feeds) im Kopfbereich
+Die Feeds können über das [Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) im Kopfbereich
 der Seite eingebaut werden. Mit »Kopfbereich« ist dabei nicht die Kopfzeile deines Seitenlayouts gemeint, sondern das
 `head`-Tag des HTML-Quelltextes.
 

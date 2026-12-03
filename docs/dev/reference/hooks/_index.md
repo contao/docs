@@ -8,7 +8,7 @@ This is the reference for [Hooks][HooksFramework] which describes all the availa
 parameters. The examples in this reference implement Hooks using _PHP Attributes_ and _Invokable Services_. See 
 [here][HooksRegistering] for more information on the topic of registering Hooks.
 
-[HooksFramework]: /framework/hooks/
-[HooksRegistering]: /framework/hooks/#registering-hooks
+[HooksFramework]: {{% relref "/framework/hooks" %}}
+[HooksRegistering]: {{% relref "/framework/hooks#registering-hooks" %}}
 
 {{% children depth="999" %}}

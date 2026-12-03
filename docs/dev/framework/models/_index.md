@@ -98,7 +98,7 @@ $pages = PageModel::findBy('pid', 1, $options);
 $pages = PageModel::findByPid(1, $options);
 ```
 
-If the model has relations of type `hasOne` or `belongsTo` defined in the [DCA](/framework/dca), setting `'eager' => true`
+If the model has relations of type `hasOne` or `belongsTo` defined in the [DCA]({{% relref "/framework/dca" %}}), setting `'eager' => true`
 will make Contao load all related records of those types within the same database call, using joined query under the hood.
 Columns from each joined table will be prefixed with the column identifier from the main table, followed by double underscore
 character. This allows you to further filter your query with `having` option, for example:
@@ -133,10 +133,10 @@ For more information, please have a look into the respective Model classes on [G
 
 
 ## Creating your own Model
-For documentation on creating your own model, [click here](customization).
+For documentation on creating your own model, [click here]({{% relref "/framework/models/customization" %}}).
 
 ## Collections
-If you want to fetch multiple records from the database, have a look into [Collections](collections).
+If you want to fetch multiple records from the database, have a look into [Collections]({{% relref "/framework/models/collections" %}}).
 
 ## Enumerations
-Models are able to resolve the values stored for a record into [Enumerations](enumerations).
+Models are able to resolve the values stored for a record into [Enumerations]({{% relref "/framework/models/enumerations" %}}).

@@ -12,7 +12,7 @@ weight: 10
 
 Der Seitentyp »Website-Startseite« kennzeichnet den Startpunkt einer neuen Webseite. Contao unterstützt die Verwaltung
 mehrerer Webseiten mit einer Installation. Diese Webseiten können sich z. B. durch verschiedene Sprachen unterscheiden
-oder auch völlig unabhängig voneinander unter verschiedenen Domains laufen ([Multidomain-Betrieb](../multidomain-betrieb)).
+oder auch völlig unabhängig voneinander unter verschiedenen Domains laufen ([Multidomain-Betrieb]({{% relref "/site-structure/multi-domain-operation" %}})).
 
 
 ## Name und Typ
@@ -149,7 +149,7 @@ Funktion nutzt.
 
 **Wartungsmodus:** Wenn dieser Punkt aktiviert ist, wird den Besuchern der Website angezeigt, dass diese gerade gewartet 
 wird. Für die Wartungsseite gibt es einen eigenen Seitentyp: 
-[503 Dienst nicht verfügbar](/de/seitenstruktur/dienst-nicht-verfuegbar/).
+[503 Dienst nicht verfügbar]({{% relref "/site-structure/pages-as-central-elements/service-unavailable" %}}).
 
 
 ## Content-Security-Policy
@@ -178,7 +178,7 @@ In der [Entwickler-Dokumentation](https://docs.contao.org/dev/framework/csp/) is
 programmatisch erlauben kann. Darüberhinaus würden die Inline-Styles, die von Contao's Text-Editor (TinyMCE) erzeugt
 werden, nicht mehr funktionieren. Contao erzeugt jedoch automatisch Hashes für diese Styles, aber nur für die
 dediziert erlaubten. Falls deine TinyMCE-Konfiguration andere Inline-Styles erzeugt, müssen diese über die
-[Einstellungen](/de/system/einstellungen/#config-yml) erlaubt werden.
+[Einstellungen]({{% relref "/system/settings#config-yml" %}}) erlaubt werden.
 {{% /notice %}}
 
 
@@ -187,7 +187,7 @@ dediziert erlaubten. Falls deine TinyMCE-Konfiguration andere Inline-Styles erze
 **Mailer-Transport:** In vielen Fällen erlauben SMTP-Server nicht den Versand von beliebigen Absenderadressen. Meist 
 muss die Absenderadresse zu den verwendeten SMTP-Server Zugangsdaten passen. Vor allem in Multidomain-Installationen von 
 Contao kann es jedoch wichtig sein, dass die Absenderadresse der E-Mails, die Contao verschickt, zur jeweiligen Domain 
-passt. Deshalb kannst du sogenannte »[Transports](/de/system/einstellungen/#verschiedene-e-mail-konfigurationen-und-absenderadressen)« 
+passt. Deshalb kannst du sogenannte »[Transports]({{% relref "/system/settings#verschiedene-e-mail-konfigurationen-und-absenderadressen" %}})« 
 anlegen und hier auswählen.
 
 **rel="canonical" aktivieren:** Im Seitentyp »Startpunkt einer Webseite« kannst du hier die Ausgabe der 
@@ -249,7 +249,7 @@ Zugriffsschutz von einer übergeordneten Seite geerbt.
 
 **Erlaubte Mitgliedergruppen:** Hier kannst du festlegen, welche Mitgliedergruppen auf die Seite zugreifen dürfen. Wie
 man Mitglieder und Mitgliedergruppen konfiguriert, erfährst du auf der Seite
-[Systemverwaltung](/de/system/einstellungen/).
+[Systemverwaltung]({{% relref "/system/settings" %}}).
 
 
 ## Layout-Einstellungen
@@ -326,7 +326,7 @@ werden die Zugriffsrechte von einer übergeordneten Seite geerbt.
 **Zugriffsrechte:** Hier weist du die Rechte den einzelnen Zugriffsebenen zu.
 
 Weitere Informationen zum Rechtesystem und zur Konfiguration von Benutzern und Benutzergruppen erhältst du auf der
-Seite [Systemverwaltung](/de/system/einstellungen/).
+Seite [Systemverwaltung]({{% relref "/system/settings" %}}).
 
 ## Veröffentlichung
 

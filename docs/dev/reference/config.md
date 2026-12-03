@@ -93,15 +93,15 @@ contao:
                     # - foobar_transport
                     # - foobar2_transport
 
-                # messenger:consume options. Make sure to always include "--time-limit=60".
+                # messenger:consume options. Make sure to always include "--time-limit=55".
                 options:
 
                     # Default:
-                    - --time-limit=60
+                    - --time-limit=55
 
                     # Examples:
                     # - '--sleep=5'
-                    # - '--time-limit=60'
+                    # - '--time-limit=55'
 
                 # Enables autoscaling.
                 autoscale:
@@ -430,6 +430,13 @@ contao:
         challenge_expiry:     86400
     template_studio:
         enabled:              true
+    pagination:
+
+        # Sets the default range of items for the pagination factory.
+        default_range:        7
+
+    # Automatically refreshes the template hierarchy on every request.
+    auto_refresh_template_hierarchy: null
 ```
 
 
@@ -661,7 +668,7 @@ parameters:
 ```
 
 
-[Contao_ME]: ../../getting-started/initial-setup/managed-edition
+[Contao_ME]: {{% relref "/getting-started/initial-setup/managed-edition" %}}
 [SymfonyFlex]: https://symfony.com/doc/current/setup.html#symfony-flex
 [SymfonyProxies]: https://symfony.com/doc/current/deployment/proxies.html
 [SymfonySwiftmailer]: https://symfony.com/doc/4.4/reference/configuration/swiftmailer.html

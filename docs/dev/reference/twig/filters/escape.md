@@ -6,7 +6,7 @@ tags: [Twig]
 ---
 
 Contao overrides [Twig's default `escape` filter](https://twig.symfony.com/doc/3.x/filters/escape.html) in order to
-support `ChunkedText` from [insert tags]({{% ref insert-tags %}}) and to employ its own escaper strategies. 
+support `ChunkedText` from [insert tags]({{% relref insert-tags %}}) and to employ its own escaper strategies. 
 
 ## Double Encoding Prevention
 

@@ -55,7 +55,7 @@ der Zeitzone nicht automatisch anpasst.
 dar, wobei einzelne Elemente über ein Navigationsicon bei Bedarf ausgeklappt werden können. Wähle diese Option, um das 
 Feature komplett zu deaktivieren.
 
-**Elemente pro Seite:** Im Abschnitt [Datensätze auflisten](../../administrationsbereich/datensaetze-auflisten/#datensaetze-sortieren-und-filtern) 
+**Elemente pro Seite:** Im Abschnitt [Datensätze auflisten]({{% relref "/administration-area/list-data-records#datensaetze-sortieren-und-filtern" %}}) 
 hast du gelernt, dass Contao die Anzahl der Datensätze pro Seite standardmäßig auf 30 begrenzt. Diesen Wert kannst du 
 hier beliebig anpassen. Höhere Werte bedeuten jedoch eine längere Ladezeit.
 
@@ -160,15 +160,15 @@ mit deiner hier festgelegten Vorgabe. Überschreitet ein Bild die maximale Höhe
 
 **Standardbesitzer:** Hier kannst du vorgeben, welchem Benutzer standardmäßig die Seiten gehören, für die keine 
 Zugriffsrechte definiert wurden. Weitere Informationen dazu findest du im Abschnitt 
-[Zugriffsrechte](/de/seitenstruktur/regulaere-seite/#zugriffsrechte).
+[Zugriffsrechte]({{% relref "/site-structure/pages-as-central-elements/regular-page#zugriffsrechte" %}}).
 
 **Standardgruppe:** Hier kannst du festlegen, welcher Gruppe standardmäßig die Seiten gehören, für die keine 
 Zugriffsrechte definiert wurden. Weitere Informationen dazu findest du im Abschnitt 
-[Zugriffsrechte](/de/seitenstruktur/regulaere-seite/#zugriffsrechte).
+[Zugriffsrechte]({{% relref "/site-structure/pages-as-central-elements/regular-page#zugriffsrechte" %}}).
 
 **Standardzugriffsrechte:** Hier kannst du festlegen, welche Zugriffsrechte standardmäßig für die Seiten gelten, für 
 die keine speziellen Zugriffsrechte definiert wurden. Weitere Informationen dazu findest du im Abschnitt 
-[Zugriffsrechte](/de/seitenstruktur/regulaere-seite/#zugriffsrechte).
+[Zugriffsrechte]({{% relref "/site-structure/pages-as-central-elements/regular-page#zugriffsrechte" %}}).
 
 
 ## parameters.yaml
@@ -292,15 +292,15 @@ contao:
                     # - foobar_transport
                     # - foobar2_transport
 
-                # messenger:consume options. Make sure to always include "--time-limit=60".
+                # messenger:consume options. Make sure to always include "--time-limit=55".
                 options:
 
                     # Default:
-                    - --time-limit=60
+                    - --time-limit=55
 
                     # Examples:
                     # - '--sleep=5'
-                    # - '--time-limit=60'
+                    # - '--time-limit=55'
 
                 # Enables autoscaling.
                 autoscale:
@@ -629,6 +629,13 @@ contao:
         challenge_expiry:     86400
     template_studio:
         enabled:              true
+    pagination:
+
+        # Sets the default range of items for the pagination factory.
+        default_range:        7
+
+    # Automatically refreshes the template hierarchy on every request.
+    auto_refresh_template_hierarchy: null
 ```
 
 
@@ -1121,7 +1128,7 @@ php vendor/bin/contao-console cache:warmup --env=prod
 
 
 [SymfonyMailer]: https://symfony.com/doc/4.4/mailer.html#transport-setup
-[InsertTags]: /de/artikelverwaltung/insert-tags/
+[InsertTags]: {{% relref "/article-management/insert-tags" %}}
 [RequestTokens]: https://docs.contao.org/dev/framework/request-tokens/
 [PhpSessionSettings]: https://www.php.net/manual/de/session.configuration.php
 [SwiftmailerSpooling]: https://symfony.com/doc/4.2/email/spool.html

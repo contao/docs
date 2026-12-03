@@ -86,13 +86,13 @@ Tags as well.
 
 
 [3]: https://docs.contao.org/manual
-[4]: /framework/dca/
-[5]: /framework/front-end-modules/
-[6]: /framework/models/
-[7]: /framework/content-elements/
-[8]: /framework/templates/
-[9]: /framework/hooks/
-[10]: /reference/hooks/
-[11]: /framework/insert-tags/
+[4]: {{% relref "/framework/dca" %}}
+[5]: {{% relref "/framework/front-end-modules" %}}
+[6]: {{% relref "/framework/models" %}}
+[7]: {{% relref "/framework/content-elements" %}}
+[8]: {{% relref "/framework/templates" %}}
+[9]: {{% relref "/framework/hooks" %}}
+[10]: {{% relref "/reference/hooks" %}}
+[11]: {{% relref "/framework/insert-tags" %}}
 [12]: https://extensions.contao.org
-[13]: /getting-started/extension/
+[13]: {{% relref "/getting-started/extension" %}}

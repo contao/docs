@@ -16,8 +16,10 @@ relevant.
 ## Example
 
 ```php
-// …
-'myPassword' => [
+// contao/dca/tl_example.php
+use Contao\Config;
+
+$GLOBALS['TL_DCA']['tl_example']['fields']['myPassword'] = [
     'inputType' => 'password',
     'eval' => [
         'mandatory' => true,
@@ -25,6 +27,5 @@ relevant.
         'tl_class' => 'w50'
     ],
     'sql' => ['type' => 'string', 'length' => 255, 'default' => ''],
-],
-// …
+];
 ```

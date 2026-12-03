@@ -16,7 +16,7 @@ as part of the design. So every module you create is automatically assigned to a
 with this theme and reused in another installation.
 
 You therefore access the module manager via the Theme Manager, as described in the 
-[Configuring](/en/layout/theme-manager/manage-themes/#configuring-themes) Themes section.
+[Configuring]({{% relref "/layout/theme-manager/manage-themes#configuring-themes" %}}) Themes section.
 
 {{% children %}}
 

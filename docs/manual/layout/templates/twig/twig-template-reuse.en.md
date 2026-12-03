@@ -34,13 +34,13 @@ it.
 * Global variant templates
 
 Templates from the core can be modified by extension and application. For your
-[global templates](../manage/#global-templates) from the `/templates` folder they are parent
+[global templates]({{% relref "/layout/templates/twig/twig-template-manage#global-templates" %}}) from the `/templates` folder they are parent
 templates that you can customize.   
 The parent templates (base templates) of the core, from extensions or the application can be replaced by a
-[global-template](../manage/#global-templates) within the `/templates` folder for all elements.
-Global [variant templates](../manage/#global-variants-templates) can also be provided. A variant template adjusts a template from the core, an extension or the application - or another global template from the `/templates` folder.
+[global-template]({{% relref "/layout/templates/twig/twig-template-manage#global-templates" %}}) within the `/templates` folder for all elements.
+Global [variant templates]({{% relref "/layout/templates/twig/twig-template-manage#global-variants-templates" %}}) can also be provided. A variant template adjusts a template from the core, an extension or the application - or another global template from the `/templates` folder.
 
-In addition, [theme specific templates](../manage/#theme-specific-templates) are available, but they do not
+In addition, [theme specific templates]({{% relref "/layout/templates/twig/twig-template-manage#theme-specific-templates" %}}) are available, but they do not
 belong to the template hierarchy because they are created at runtime.
 
 The template hierarchy can be displayed from the command line with the
@@ -137,6 +137,23 @@ merge this with the existing attributes via `.mergeWith(text_attributes|default)
 {% set text_attributes = attrs().addClass('description').mergeWith(text_attributes|default) %}
 ```
 {{% /example %}}
+
+{{< version "6.1" >}}
+
+With `add()` and `remove()` you can also modify individual values in list-valued attributes, for example to add
+or remove a JavaScript controller on the content element:
+
+```twig
+{# /templates/content_element/text.html.twig #}
+{% extends "@Contao/content_element/text.html.twig" %}
+{% set attributes = attrs()
+    .add('data-controller', 'custom-controller')
+    .remove('data-controller', 'unwanted-controller')
+    .mergeWith(attributes|default)
+%}
+```
+
+The changes are applied when the parent template merges the attributes.
 
 Further examples and more detailed explanations can be found in the corresponding section of the
 [developer documentation](https://docs.contao.org/dev/framework/templates/creating-templates/#html-attributes).

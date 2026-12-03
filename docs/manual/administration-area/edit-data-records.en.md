@@ -65,13 +65,13 @@ element you are currently editing. You will be taken directly to the editing mas
 take you directly to the Parent View of the child records.
 
 {{< version-tag "5.3" >}} **Save and edit child elements:** This button is only available when creating 
-[nested content elements](/en/article-management/content-elements/#nested-content-element). When you click on it, 
+[nested content elements]({{% relref "/article-management/content-elements#nested-content-element" %}}). When you click on it, 
 your entries are saved and you are taken directly to the editing view for the child elements.
 
 **Save and back:** Clicking this button will save your entries and close the form. You will be forwarded to the parent 
 page, e.g. from a content element directly to the article overview.
 
-Go to the [keyboard shortcuts in edit mode](/en/administration-area/back-end-keyboard-shortcuts/#keyboard-shortcuts-in-edit-mode).
+Go to the [keyboard shortcuts in edit mode]({{% relref "/administration-area/back-end-keyboard-shortcuts#keyboard-shortcuts-in-edit-mode" %}}).
 
 
 ## Edit multiple records at once
@@ -94,7 +94,7 @@ that let you select the records you want to edit.
 
 **Generate aliases:** The aliases of the selected records will be regenerated.
 
-Go to the [keyboard shortcuts in "Edit multiple" mode](/en/administration-area/back-end-keyboard-shortcuts/#keyboard-shortcuts-in-edit-multiple-mode).
+Go to the [keyboard shortcuts in "Edit multiple" mode]({{% relref "/administration-area/back-end-keyboard-shortcuts#keyboard-shortcuts-in-edit-multiple-mode" %}}).
 
 Use the override function carefully, because all existing values of the selected data sets are actually replaced by the 
 new value!

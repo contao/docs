@@ -90,7 +90,7 @@ Define your dependencies.
 
 Would you like to define your dependencies (require) interactively [yes]? yes
 Search for a package: contao/core-bundle
-Enter the version constraint to require (or leave blank to use the latest version): ^4.13 || ^5.0
+Enter the version constraint to require (or leave blank to use the latest version): ^{{% siteparam "currentContaoVersion" %}}
 Search for a package: 
 Would you like to define your dev dependencies (require-dev) interactively [yes]? no
 Add PSR-4 autoload mapping? Maps namespace "Somevendor\ContaoExampleBundle" to the entered relative path. [src/, n to skip]: 
@@ -99,7 +99,7 @@ Add PSR-4 autoload mapping? Maps namespace "Somevendor\ContaoExampleBundle" to t
     "name": "somevendor/contao-example-bundle",        
     "type": "contao-bundle",
     "require": {
-        "contao/core-bundle": "^4.13 || ^5.0"
+        "contao/core-bundle": "^{{% siteparam "currentContaoVersion" %}}"
     },
     "license": "LGPL-3.0-or-later",
     "autoload": {
@@ -135,7 +135,7 @@ confirmed this:
     "name": "somevendor/contao-example-bundle",
     "type": "contao-bundle",
     "require": {
-        "contao/core-bundle": "^4.13 || ^5.0"
+        "contao/core-bundle": "^{{% siteparam "currentContaoVersion" %}}"
     },
     "license": "LGPL-3.0-or-later",
     "autoload": {
@@ -460,13 +460,13 @@ push any changes you make back to the origin branch using your SSH key.
 
 
 [1]: https://symfony.com/doc/current/bundles.html
-[2]: /guides/first-bundle/
+[2]: {{% relref "/guides/first-bundle" %}}
 [3]: https://spdx.org/licenses/
-[4]: /framework/manager-plugin/
-[5]: /getting-started/starting-development/
+[4]: {{% relref "/framework/manager-plugin" %}}
+[5]: {{% relref "/getting-started/starting-development" %}}
 [6]: https://symfony.com/doc/current/bundles/extension.html
-[8]: /framework/manager-plugin/#the-routingplugininterface
-[9]: /guides/publishing-bundles/
+[8]: {{% relref "/framework/manager-plugin#the-routingplugininterface" %}}
+[9]: {{% relref "/guides/publishing-bundles" %}}
 [SymfonyBundleDirectoryStructure]: https://symfony.com/doc/5.x/bundles/best_practices.html#directory-structure 
 [SymfonyAutowiring]: https://symfony.com/doc/current/service_container.html#the-autowire-option
 [SymfonyAutoconfiguration]: https://symfony.com/doc/current/service_container.html#the-autoconfigure-option

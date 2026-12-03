@@ -18,11 +18,14 @@ Managers](#installation-mit-dem-contao-manager) und zum anderen über die
 
 ## Installation mit dem Contao Manager
 
+Eine Schritt-für-Schritt-Anleitung für die ganze Installation mit Screenshots findest du im
+[Quickstart]({{% relref "/installation/quickstart" %}}).
+
 
 ### Contao Manager installieren
 
 Bevor du Contao auf deinem Server installieren kannst, musst du den
-[Contao Manager installieren und konfigurieren](../../installation/contao-manager/#contao-manager-installieren).
+[Contao Manager installieren und konfigurieren]({{% relref "/installation/contao-manager#contao-manager-installieren" %}}).
 
 
 ### Contao mit dem Contao Manager installieren
@@ -30,13 +33,13 @@ Bevor du Contao auf deinem Server installieren kannst, musst du den
 Nach der erfolgreichen Grundkonfiguration kann nun Contao installiert werden. Dazu wählst du die gewünschte Version 
 sowie die initiale Konfiguration aus und klickst auf die Schaltfläche »Installieren«. 
 
-![Contao per Contao Manager installieren]({{% asset "images/manual/installation/de/contao-per-contao-manager-installieren.png" %}}?classes=shadow)
+![Contao per Contao Manager installieren]({{% asset "images/manual/installation/de/contao-manager-setup.png" %}}?classes=shadow)
 
 Die Installation kann nun mehrere Minuten in Anspruch nehmen. Details zum Installationsprozess können durch Klick auf 
-folgendes Symbol ![Konsolenausgabe anzeigen/verstecken]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon) angezeigt 
+folgendes Symbol ![Konsolenausgabe anzeigen/verstecken]({{% asset "icons/konsolenausgabe.png" %}}?classes=icon&lightbox=false) angezeigt 
 werden.
 
-![Contao wird installiert]({{% asset "images/manual/installation/de/contao-wird-installiert.png" %}}?classes=shadow)
+![Contao wird installiert]({{% asset "images/manual/installation/de/contao-manager-background-task.png" %}}?classes=shadow)
 
 
 ### Datenbanktabellen aktualisieren
@@ -121,7 +124,7 @@ Du kannst dir auf der Kommandozeile auch zuvor eine Datenbank erstellen:<br>
 
 {{% notice note %}}
 Contao muss hierzu die entsprechenden Verbindungsdaten deiner Datenbank kennen. Diese Information kann entweder über 
-eine vorhandene »config/parameters.yaml« (wird zur Zeit über das [Contao-Installtool](/de/installation/contao-installtool/) 
+eine vorhandene »config/parameters.yaml« (wird zur Zeit über das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) 
 erstellt) oder über eine »[.env](https://docs.contao.org/dev/getting-started/starting-development/#application-configuration)« 
 Datei im Hauptverzeichnis deiner Installation bereit gestellt werden.<br><br> 
 Weitere Details für die notwendigen Umgebungsvariablen ([DATABASE_URL](https://docs.contao.org/dev/reference/config/#database-url) 

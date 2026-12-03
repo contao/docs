@@ -13,7 +13,7 @@ can be extended by (third party) extensions.
 ## Form
 
 With the module type "Form" a form can be added to a page. For information on creating and managing forms, see the 
-[Form Generator](/en/form-generator/) page.
+[Form Generator]({{% relref "/form-generator" %}}) page.
 
 **Form:** Here you can select a form
 

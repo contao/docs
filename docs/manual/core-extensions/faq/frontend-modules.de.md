@@ -109,7 +109,7 @@ Das Frontend-Modul generiert folgenden HTML-Code:
 ```
 
 Details zum Markup der Kommentare findest du im Abschnitt 
-[Kommentare](../../../artikelverwaltung/inhaltselemente/#kommentare).
+[Kommentare]({{% relref "/article-management/content-elements#kommentare" %}}).
 
 
 ## FAQ-Seite

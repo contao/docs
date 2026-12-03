@@ -44,7 +44,7 @@ use Contao\Module;
 #[AsHook('findCalendarBoundaries')]
 class FindCalendarBoundariesListener
 {
-    public function __invoke(int &$dateFrom, int &$dateTo, int &$repeatUntil, Module $module): array
+    public function __invoke(int &$dateFrom, int &$dateTo, int &$repeatUntil, Module $module): void
     {
         // Modify $dateFrom, $dateTo or $repeatUntil here
     }
@@ -57,4 +57,4 @@ class FindCalendarBoundariesListener
 * [\Contao\ModuleCalendar#L131](https://github.com/contao/contao/blob/bebedc1f2597c6df2f5be1901346ed50ae4596d9/calendar-bundle/src/Resources/contao/modules/ModuleCalendar.php#L131)
 
 
-[getAllEventsHook]: /reference/hooks/getAllEvents
+[getAllEventsHook]: {{% relref "/reference/hooks/getAllEvents" %}}

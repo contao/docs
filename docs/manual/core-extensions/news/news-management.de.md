@@ -45,7 +45,7 @@ die Beiträge haben sollen.
 ### Kommentare
 
 Die Contao-Kommentarfunktion kennst du bereits von dem gleichnamigen
-[Include-Element (Kommentare)](/de/artikelverwaltung/inhaltselemente/include-elemente/#kommentare). Sie steht auch für 
+[Include-Element (Kommentare)]({{% relref "/article-management/content-elements/include-elements#kommentare" %}}). Sie steht auch für 
 News- bzw. Blog-Beiträge zur Verfügung und sollte auf jeden Fall aktiviert werden, wenn du die Erweiterungen als Blog 
 nutzt.
 
@@ -96,10 +96,10 @@ Jedes News- bzw. Blog-Archiv kann auf Wunsch als RSS-, Atom- oder JSON-Feed expo
 JSON-Dateien mit deinen Beiträgen, die mit einem RSS-Reader abonniert und z. B. in eine andere Webseite eingebunden 
 werden können.
 
-Um einen News-Feed zu erstellen, wähle im Bereich »Seiten« den Seitentyp »[News-Feed](/de/seitenstruktur/news-feed/)« 
+Um einen News-Feed zu erstellen, wähle im Bereich »Seiten« den Seitentyp »[News-Feed]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}})« 
 aus und nehme die gewünschten Einstellungen für deinen Feed vor.
 
-Die Feeds können über das [Seitenlayout](/de/layout/theme-manager/seitenlayouts-verwalten/#rss-atom-feeds) im Kopfbereich
+Die Feeds können über das [Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) im Kopfbereich
 der Seite eingebaut werden. Mit »Kopfbereich« ist dabei nicht die Kopfzeile deines Seitenlayouts gemeint, sondern das
 `head`-Tag des HTML-Quelltextes.
 
@@ -276,7 +276,7 @@ Diese Dateien werden sowohl im RSS-Feed exportiert als auch auf der Webseite zum
 
 **Kommentare deaktivieren:** Hier deaktivierst du die Kommentarfunktion für einen Beitrag.
 
-{{< version-tag "5.6" >}} **Suchindexierer:** Hier kannst du festlegen, ob der Nachrichtenbeitrag bei der internen [Website-Suche](/de/layout/modulverwaltung/website-suche/) einbezogen oder ausgeschlossen werden soll. Standardmäßig erben Nachrichtenbeiträge die Suchindexierer-Einstellung von der Seite, die das »Nachrichtenleser«-Modul enthält. Bei Bedarf lässt sich dieses Verhalten pro Nachrichtenbeitrag anpassen:
+{{< version-tag "5.6" >}} **Suchindexierer:** Hier kannst du festlegen, ob der Nachrichtenbeitrag bei der internen [Website-Suche]({{% relref "/layout/module-management/website-search" %}}) einbezogen oder ausgeschlossen werden soll. Standardmäßig erben Nachrichtenbeiträge die Suchindexierer-Einstellung von der Seite, die das »Nachrichtenleser«-Modul enthält. Bei Bedarf lässt sich dieses Verhalten pro Nachrichtenbeitrag anpassen:
 
 - **Standard (-):** Indizierung gemäß der Suchindexierer-Einstellung von der Seite mit dem »Nachrichtenleser«-Modul. Falls dort keine Auswahl getroffen wurde (-), erfolgt die Indizierung gemäß der Einstellung des Metadaten-Robots-Tags.
 - **Immer indizieren:** Den Nachrichtenbeitrag einbeziehen, auch wenn er den Robots-Tag *noindex* hat oder die Seite mit dem »Nachrichtenleser«-Modul andere Einstellungen hat.
@@ -305,5 +305,5 @@ Ausgabe im »Produktleser« mitgeben, klicke dazu beim gewünschten Beitrag auf
 ![Beitrag bearbeiten]({{% asset "icons/children.svg" %}}?classes=icon "Beitrag bearbeiten") und danach auf 
 ![Ein neues Inhaltselement erstellen]({{% asset "icons/new.svg" %}}?classes=icon "Ein neues Inhaltselement erstellen") **Neu**.
 
-In den Nachrichtenbeiträgen stehen dir alle [Inhaltselemente](../../../artikelverwaltung/inhaltselemente/) von Contao 
+In den Nachrichtenbeiträgen stehen dir alle [Inhaltselemente]({{% relref "/article-management/content-elements" %}}) von Contao 
 zur Verfügung.

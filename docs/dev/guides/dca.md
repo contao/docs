@@ -683,10 +683,10 @@ $GLOBALS['TL_LANG']['tl_parts']['singleSRC'] = ['Image', 'Image of the part.'];
 ```
 
 
-[1]: /framework/dca
-[2]: /reference/dca/config
-[3]: /reference/dca/list
-[4]: /reference/dca/fields
-[5]: /reference/dca/palettes
-[6]: /reference/dca/callbacks
-[7]: /reference/dca/callbacks/#config-onload
+[1]: {{% relref "/framework/dca" %}}
+[2]: {{% relref "/reference/dca/config" %}}
+[3]: {{% relref "/reference/dca/list" %}}
+[4]: {{% relref "/reference/dca/fields" %}}
+[5]: {{% relref "/reference/dca/palettes" %}}
+[6]: {{% relref "/reference/dca/callbacks" %}}
+[7]: {{% relref "/reference/dca/callbacks#config-onload" %}}

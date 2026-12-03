@@ -350,6 +350,6 @@ $ bin/console contao:cron "App\Cron\ExampleCron" --force
 ```
 
 
-[1]: /framework/hooks/
-[contaoConfig]: /getting-started/starting-development/#contao-configuration-translations
-[AsyncMessaging]: /framework/async-messaging/
+[1]: {{% relref "/framework/hooks" %}}
+[contaoConfig]: {{% relref "/getting-started/starting-development#contao-configuration-translations" %}}
+[AsyncMessaging]: {{% relref "/framework/async-messaging" %}}

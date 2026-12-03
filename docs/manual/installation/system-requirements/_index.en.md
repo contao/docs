@@ -11,7 +11,7 @@ any web server that provides a current version of PHP and MySQL.
 
 {{% notice note %}}
 If you use the Contao Manager to install and update your Contao instances, you should also note
-its [System requirements](https://docs.contao.org/manual/en/installation/contao-manager/#system-requirements). 
+its [System requirements]({{% relref "/installation/contao-manager#system-requirements" %}}). 
 {{% /notice %}}
 
 
@@ -70,7 +70,7 @@ $ vendor/bin/contao-console debug:container contao.image.imagine
 
 All required extensions are enabled by default in current PHP versions. However, some hosting providers
 explicitly disable them. The requirements are automatically checked during installation via the
-[Contao Manager](../../installation/contao-manager) or [Composer](https://getcomposer.org).
+[Contao Manager]({{% relref "/installation/contao-manager" %}}) or [Composer](https://getcomposer.org).
 
 {{% notice tip %}}
 <sup>2</sup> In case the PHP Sodium extension is not available in your environment you can additionally require the
@@ -205,6 +205,8 @@ Contao has been successfully tested on MySQL servers version 5.7 / 8.0 (and equi
 The use of `utf8` instead of the `utf8mb4` character set results in a worse UTF8 support (e.g. no emojis).
 
 {{< version-tag "5.6" >}} At least MySQL 5.7.6 and MariaDB 10.4.3 are required to run Contao.
+
+{{< version-tag "6.0" >}} The legacy `utf8`/`utf8mb3`) character set is not supported anymore.
 
 It is further recommended to run MySQL in "strict mode" to prevent corrupt or truncated
 data and to guarantee data integrity.

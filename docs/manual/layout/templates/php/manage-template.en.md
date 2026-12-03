@@ -12,7 +12,7 @@ You can put templates in the `/templates` directory to make them available in th
 content element).
 
 * Templates that reside in the **main directory** will be marked as `global`.
-* Using the [theme manager](/en/layout/theme-manager/manage-themes/), you can link an existing **subdirectory** to a
+* Using the [theme manager]({{% relref "/layout/theme-manager/manage-themes" %}}), you can link an existing **subdirectory** to a
   theme. The template files in this directory will then be marked with the appropriate `Theme-Name`.
 
 {{% notice info %}}

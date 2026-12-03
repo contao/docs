@@ -35,7 +35,7 @@ It is still possible to manage the installation of Contao 4 and extensions direc
 
 ### System requirements
 
-The system requirements are basically the same as for [Contao](/en/installation/system-requirements/). The Contao 
+The system requirements are basically the same as for [Contao]({{% relref "/installation/system-requirements" %}}). The Contao 
 Manager automatically checks if the requirements are met.
 
 For the latest version you'll need:
@@ -45,10 +45,9 @@ For the latest version you'll need:
 - PHP setting *allow\_url\_fopen* must be active
 
 {{% notice note %}}
-The Contao Manager can also be installed on PHP 5 or PHP 7. On the first access, the
-PHP version is detected and a compatible version is automatically downloaded from the Contao servers.
-Features of the latest version are obviously not available in that case, but you can still install or update
-a Contao installation.
+If your server runs an older PHP version, the Contao Manager downloads an older version of itself on the first access
+that still works with that PHP version. Features of the latest version are then not available, but you can still
+install or update a Contao installation.
 {{% /notice %}}
 
 ### Hosting Configuration
@@ -66,12 +65,13 @@ Every Contao installation requires a separate (sub)domain.
 
 The Contao Manager consists of a single file that can be [downloaded from contao.org](https://contao.org/en/download.html). 
 After the successful download you will receive a file `contao-manager.phar.php`. Transfer this file to the directory 
-`public` on your web server.
+`public` on your web server. Do not rename it.
 
 
 ### Starting Contao Manager
 
-Then use your browser to access the URL `www.example.com/contao-manager.phar.php`. You should see the Contao Manager 
+Then use your browser to access the URL `www.example.com/contao-manager.phar.php`. On the first call, the file downloads
+the latest Contao Manager, replaces itself with it and reloads the page. You should then see the Contao Manager
 welcome page.
 
 ![Welcome page of the Contao Manager]({{% asset "images/manual/installation/en/welcomepage-contao-manager.png" %}}?classes=shadow)
@@ -79,7 +79,7 @@ welcome page.
 ### Basic configuration
 
 Before you install Contao, you have to configure the manager itself. Create a new user by entering a username and 
-password. The password is independent from the following Contao installation.
+creating a passkey or a password. This account is independent from the following Contao installation.
 
 Contao Manager does not need its own database. The configuration of the Contao Manager is stored in the database 
 `manager.json` and the user data in the `users.json` in the directory `/contao-manager`.
@@ -100,7 +100,8 @@ server does not have enough memory. Please note that your dependency resolution 
 [sent](https://association.contao.org/) to a [Contao Association](https://association.contao.org/) cloud service.
 
 After the successful basic configuration, Contao can now be 
-[installed](/en/installation/install-contao/#installing-contao-with-the-contao-manager).
+[installed]({{% relref "/installation/install-contao#installing-contao-with-the-contao-manager" %}}). The
+[quick start]({{% relref "/installation/quickstart" %}}) shows all steps with screenshots.
 
 ## Frequently asked questions about the Contao Manager
 
@@ -109,8 +110,8 @@ After the successful basic configuration, Contao can now be
 Basically, a manual update is not necessary. The manager automatically checks in the background and updates itself if a 
 new version is available.
 
-In case of problems, you can always download the latest `contao-manager.phar` version and 
-[upload and replace](#download-and-installation) it manually via [FTP](#download-and-installation).
+In case of problems, you can always download the latest `contao-manager.phar.php` file and 
+[upload and replace](#download-and-installation) it manually via FTP.
 
 ### Did you forget your Contao Manager login information?
 
@@ -150,14 +151,14 @@ and assign one of the following permissions to the new account:
 ### Can Contao Manager be added to an existing installation?
 
 Yes, if you use a Contao installation in the Managed Edition, you can install Contao Manager later. Just upload the 
-`contao-manager.phar` files into the directory `public` and add the file extension `.php`.
+`contao-manager.phar.php` file into the directory `public` and open it in the browser.
 
 During the basic installation, the manager recognizes that Contao is already installed.
 
 
 ### Can I rename the ».phar« file?
 Yes. You can use any file name you want. However, the Contao Manager is no longer accessible from the Backend. 
-In this case, you can change the [config.yaml](/en/system/settings/#config-yml) accordingly. Afterwards, you have to 
+In this case, you can change the [config.yaml]({{% relref "/system/settings#config-yml" %}}) accordingly. Afterwards, you have to 
 empty the application cache 
 once using the Contao Manager ("Maintenance" &gt; "Application Cache" &gt; "Rebuild Production Cache") or the console.
 ```yaml

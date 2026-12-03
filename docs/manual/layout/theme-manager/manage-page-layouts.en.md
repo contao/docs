@@ -127,7 +127,7 @@ The components of the Contao **CSS framework**, **internal stylesheets** and **e
 | Forms | Basic formatting of form elements and buttons. |
 | Icons | Basic icons for downloads and file attachments. |
 
-**Internal stylesheets:** Here you can add [internal stylesheets](/en/layout/theme-manager/manage-stylesheets/) to the layout.
+**Internal stylesheets:** Here you can add [internal stylesheets]({{% relref "/layout/theme-manager/manage-stylesheets" %}}) to the layout.
 
 **External stylesheets:** Here you can add external CSS, SCSS or LESS files from the file system.
 

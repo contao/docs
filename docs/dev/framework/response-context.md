@@ -26,13 +26,13 @@ was placed on that page and the front end module on the other hand does not even
 element it can update.
 The news reader element is a fragment only so it can be used in a completely different context other than a
 regular HTML web page. E.g. it could be rendered as an ESI fragment, a partial loaded via Ajax or rendered into
-an e-mail. In all cases there is no `<title>` element to update.
+an email. In all cases there is no `<title>` element to update.
 
 The "Response Context" is here to solve this problem.
 
 ## Process overview
 
-1. Contao determines the responsible [Page Controller](/framework/page-controllers/) based on the URL that
+1. Contao determines the responsible [Page Controller]({{% relref "/framework/page-controllers" %}}) based on the URL that
 was requested by the visitor.
 2. The Controller knows in which context it is used. It has access to the `Request` and produces the `Response`.
 It now defines the `ResponseContext` and its capabilities. It then renders the different fragments into its content.
@@ -188,4 +188,4 @@ The Response Context will likely be the place where additional possibilities wil
 - ...
 
 
-[CspHandler]: /framework/csp/
+[CspHandler]: {{% relref "/framework/csp" %}}

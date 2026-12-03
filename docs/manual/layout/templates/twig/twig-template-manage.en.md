@@ -65,7 +65,7 @@ for template customization very flexible.
 
 ## Theme specific templates
 
-In the [Theme Manager](../../../theme-manager/manage-themes/) you can link an existing subfolder to a theme.
+In the [Theme Manager]({{% relref "/layout/theme-manager/manage-themes" %}}) you can link an existing subfolder to a theme.
 This is the **theme folder**.
 
 {{% notice warning %}}
@@ -74,11 +74,11 @@ For technical reasons the folder name must not contain an underscore
 {{% /notice %}}
 
 Templates in the theme folder are **theme specific templates**. They are special in terms of their handling, because
-although they are the most specific, they are not part of the [template hierarchy](../reuse/#template-hierarchy).
+although they are the most specific, they are not part of the [template hierarchy]({{% relref "/layout/templates/twig/twig-template-reuse#template-hierarchy" %}}).
 Only at runtime it is decided whether a theme-specific template is used.
 
 {{% notice info %}}
-You can only use theme specific templates to customize templates that are defined as global templates in the [template hierarchy](../reuse/#template-hierarchy).
+You can only use theme specific templates to customize templates that are defined as global templates in the [template hierarchy]({{% relref "/layout/templates/twig/twig-template-reuse#template-hierarchy" %}}).
 {{% /notice %}}
 
 For the new Twig templates, the same folder structure for the templates must be followed within the theme folder as is

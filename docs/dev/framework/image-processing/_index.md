@@ -94,10 +94,10 @@ Studio component you can also profit from its matching `figure.html.twig` Twig t
 See the [templating section][Templating] for more information.
 
 
-[ImageStudio]: /framework/image-processing/image-studio/
-[ImageFactory]: /framework/image-processing/image-picture-factory/#image-factory
-[PictureFactory]: /framework/image-processing/image-picture-factory/#picture-factory
+[ImageStudio]: {{% relref "/framework/image-processing/image-studio" %}}
+[ImageFactory]: {{% relref "/framework/image-processing/image-picture-factory#image-factory" %}}
+[PictureFactory]: {{% relref "/framework/image-processing/image-picture-factory#picture-factory" %}}
 [LibraryImage]: https://github.com/contao/image
 [LibraryImagine]: https://github.com/avalanche123/Imagine
 [LibraryImagineSvg]: https://github.com/contao/imagine-svg
-[Templating]: /framework/image-processing/image-studio/#templating
+[Templating]: {{% relref "/framework/image-processing/image-studio#templating" %}}

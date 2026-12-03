@@ -4,7 +4,7 @@ description: "Implementing a custom purge action for the respective maintenance 
 ---
 
 
-Contao has a special [maintenance module](/framework/maintenance-module/) with which you can execute various "purging"
+Contao has a special [maintenance module]({{% relref "/framework/maintenance-module" %}}) with which you can execute various "purging"
 tasks. By default it contains tasks like purging the search index tables, clearing the asset caches, purging the shared
 HTTP cache etc.
 

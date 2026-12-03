@@ -51,5 +51,5 @@ If you want to provide integration with the _Contao Managed Edition_ make sure y
 [1]: https://symfony.com/doc/current/bundles.html
 [2]: https://symfony.com/doc/current/bundles.html#bundle-directory-structure
 [3]: https://github.com/contao/skeleton-bundle
-[4]: /framework/manager-plugin/
-[5]: /getting-started/extension/
+[4]: {{% relref "/framework/manager-plugin" %}}
+[5]: {{% relref "/getting-started/extension" %}}

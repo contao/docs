@@ -120,9 +120,9 @@ of the framework documentation and have a look at the complete [reference of hoo
 Next: [implementing content elements and front end modules][createContentElementsModules].
 
 
-[1]: /getting-started/starting-development/#autoloading-services-and-actions
-[2]: /reference/hooks/parsearticles/
-[3]: /framework/hooks/
-[4]: /reference/hooks/
-[updatePersonaldataHook]: /reference/hooks/updatepersonaldata/
-[createContentElementsModules]: /getting-started/content-elements-modules/
+[1]: {{% relref "/getting-started/starting-development#autoloading-services-and-actions" %}}
+[2]: {{% relref "/reference/hooks/parseArticles" %}}
+[3]: {{% relref "/framework/hooks" %}}
+[4]: {{% relref "/reference/hooks" %}}
+[updatePersonaldataHook]: {{% relref "/reference/hooks/updatePersonalData" %}}
+[createContentElementsModules]: {{% relref "/getting-started/content-elements-modules" %}}
