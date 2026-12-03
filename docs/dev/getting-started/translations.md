@@ -41,5 +41,5 @@ Read more about translations in the [framework documentation][1].
 Next: [implementing your first Hook][2].
 
 
-[1]: /framework/translations/
-[2]: /getting-started/hook/
+[1]: {{% relref "/framework/translations" %}}
+[2]: {{% relref "/getting-started/hooks" %}}

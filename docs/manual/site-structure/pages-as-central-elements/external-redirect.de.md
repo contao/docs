@@ -85,7 +85,7 @@ Zugriffsschutz von einer übergeordneten Seite geerbt.
 
 **Erlaubte Mitgliedergruppen:** Hier kannst du festlegen, welche Mitgliedergruppen auf die Seite zugreifen dürfen. Wie
 man Mitglieder und Mitgliedergruppen konfiguriert, erfährst du auf der Seite
-[Systemverwaltung](/de/system/einstellungen/).
+[Systemverwaltung]({{% relref "/system/settings" %}}).
 
 
 ## Layout-Einstellungen
@@ -156,7 +156,7 @@ werden die Zugriffsrechte von einer übergeordneten Seite geerbt.
 **Zugriffsrechte:** Hier weist du die Rechte den einzelnen Zugriffsebenen zu.
 
 Weitere Informationen zum Rechtesystem und zur Konfiguration von Benutzern und Benutzergruppen erhältst du auf der
-Seite [Systemverwaltung](/de/system/einstellungen/).
+Seite [Systemverwaltung]({{% relref "/system/settings" %}}).
 
 
 ## Experten-Einstellungen
@@ -190,7 +190,7 @@ Frontend-Modul aufrufen.
 
 ## Tastatur-Navigation
 
-Aus Abschnitt [Backend-Tastaturkürzel](/de/administrationsbereich/backend-tastaturkuerzel/) weißt
+Aus Abschnitt [Backend-Tastaturkürzel]({{% relref "/administration-area/back-end-keyboard-shortcuts" %}}) weißt
 du bereits, dass Contao die Navigation mittels Tastaturkürzel unterstützt. Das wirkt sich nicht nur positiv auf die
 Barrierefreiheit aus, sondern beschleunigt auch den Arbeitsablauf. Aus diesem Grund ist das Feature auch im Frontend
 verfügbar, und jede Seite kann optional mit einem Tastaturkürzel und einem Tab-Index versehen werden.

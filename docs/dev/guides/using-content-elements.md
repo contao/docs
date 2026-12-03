@@ -248,5 +248,5 @@ penalty, since the work is only done as needed and not multiple times.
 {{% /notice %}}
 
 
-[ManagingDataRecords]: /guides/dca/
-[LoadDataContainerHook]: /reference/hooks/loadDataContainer/
+[ManagingDataRecords]: {{% relref "/guides/dca" %}}
+[LoadDataContainerHook]: {{% relref "/reference/hooks/loadDataContainer" %}}

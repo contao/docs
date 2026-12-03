@@ -125,7 +125,7 @@ overview page.
 
 **Comment template:** Here you can select the comment template.
 
-For details on how to mark up the comments, see the [comments](/en/article-management/content-elements/include-elements/#comments) section.
+For details on how to mark up the comments, see the [comments]({{% relref "/article-management/content-elements/include-elements#comments" %}}) section.
 
 
 ## Event list

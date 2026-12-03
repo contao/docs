@@ -30,5 +30,5 @@ command as follows (e.g. for `{{% siteparam "currentContaoVersion" %}}`):
 composer create-project contao/managed-edition . {{% siteparam "currentContaoVersion" %}}.*
 ```
 
-[1]: symfony-application
-[2]: managed-edition
+[1]: {{% relref "/getting-started/initial-setup/symfony-application" %}}
+[2]: {{% relref "/getting-started/initial-setup/managed-edition" %}}

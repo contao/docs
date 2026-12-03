@@ -70,7 +70,7 @@ werden.
 
 ### Datenbanktabellen aktualisieren
 
-Öffne das [Contao-Installtool](../contao-installtool/) und überprüfe, ob nach der Aktualisierung irgendwelche 
+Öffne das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) und überprüfe, ob nach der Aktualisierung irgendwelche 
 Änderungen an deiner Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch und schließe 
 dann das Installtool.
 
@@ -81,7 +81,7 @@ Deine Contao-Installation ist jetzt auf dem neuesten Stand.
 
 {{% notice info %}}
  Um Contao über die Kommandozeile aktualisieren zu können, muss Composer 
- [installiert](/de/installation/contao-installieren/#composer-installieren) sein. 
+ [installiert]({{% relref "/installation/install-contao#composer-installieren" %}}) sein. 
 {{% /notice %}}
 
 {{% notice info %}}
@@ -134,7 +134,7 @@ $ composer update
 
 ### Datenbanktabellen aktualisieren
 
-Öffne das [Contao-Installtool](../contao-installtool/) und überprüfe, ob nach der Aktualisierung irgendwelche 
+Öffne das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) und überprüfe, ob nach der Aktualisierung irgendwelche 
 Änderungen an deiner Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch und schließe 
 dann das Installtool.
 
@@ -164,7 +164,7 @@ Was benötigst du auf deinem Computer?
 
 - ein beliebiges Verzeichnis, in dem du arbeitest (dein Arbeitsverzeichnis)
 - PHP, idealerweise in der gleichen Version, wie sie auf deinem Hosting verwendet wird.  
-- Composer (wir gehen hier davon aus, dass du Composer global [installierst](../contao-installieren/#composer-installieren))
+- Composer (wir gehen hier davon aus, dass du Composer global [installierst]({{% relref "/installation/install-contao#composer-installieren" %}}))
 - Kopien der `composer.json` und `composer.lock` der Contao-Installation bei deinem Hoster
 
 Was benötigst du _nicht_?
@@ -211,7 +211,7 @@ Zum Abschluss musst du noch die Datenbanktabellen aktualisieren.
 
 ### Datenbanktabellen aktualisieren
 
-Öffne das [Contao-Installtool](../contao-installtool/) und überprüfe, ob nach der Aktualisierung Änderungen an deiner 
+Öffne das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) und überprüfe, ob nach der Aktualisierung Änderungen an deiner 
 Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch und schließe dann das Installtool.
 
 Anstelle des Contao-Installtools kannst du (ab Contao 4.9) zur Aktualisierung der Datenbanktabellen auf der 

@@ -173,7 +173,7 @@ as a "Contao request" and thus handled accordingly with the following effects:
   database.
 
 {{% notice tip %}}
-In your own services you can query the current scope using the [`ScopeMatcher`](/reference/services/#scopematcher)
+In your own services you can query the current scope using the [`ScopeMatcher`]({{% relref "/reference/services#scopematcher" %}})
 service.
 {{% /notice %}}
 
@@ -313,6 +313,6 @@ class ExampleService
 [SymfonyRouting]: https://symfony.com/doc/current/routing.html
 [InvokableController]: https://symfony.com/doc/current/controller/service.html#invokable-controllers
 [FQCN]: https://www.php-fig.org/psr/psr-4/
-[BackEndRoutes]: /guides/back-end-routes/
-[RequestTokens]: /framework/request-tokens/
+[BackEndRoutes]: {{% relref "/guides/back-end-routes" %}}
+[RequestTokens]: {{% relref "/framework/request-tokens" %}}
 [SymfonyRouteNameParams]: https://symfony.com/doc/current/routing.html#getting-the-route-name-and-parameters

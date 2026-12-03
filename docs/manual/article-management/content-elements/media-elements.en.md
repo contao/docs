@@ -20,7 +20,7 @@ a specific URL.
 **Source file:** Here you select the image to be used.
 
 **Image size**: Here you can specify the dimensions of the image. See the 
-[Text](/en/article-management/content-elements/text-elements/#image-settings) section for more information.
+[Text]({{% relref "/article-management/content-elements/text-elements#image-settings" %}}) section for more information.
 
 **Full-sizeview/new window:** If this option is selected, the image will be opened in its original size when clicked. 
 This option is not available for linked images.
@@ -90,7 +90,7 @@ are not displayed when activated.
 ### Image settings
 
 **Image size:** Here you can specify the dimensions of the image. See the 
-[Text](/en/article-management/content-elements/text-elements/#image-settings) section for more information.
+[Text]({{% relref "/article-management/content-elements/text-elements#image-settings" %}}) section for more information.
 
 **Thumbnails per row:** Here you can set the number of thumbnails per row.
 
@@ -234,7 +234,7 @@ The content element "Vimeo" adds a Vimeo video to the article.
 **Source file:** Here you select an image from the file overview.
 
 **Image size**: Here you can specify the dimensions of the image. See the 
-[Text](/en/article-management/content-elements/text-elements/#image-settings) section for more information.
+[Text]({{% relref "/article-management/content-elements/text-elements#image-settings" %}}) section for more information.
 
 
 ### Template settings
@@ -303,7 +303,7 @@ The YouTube content element adds a YouTube video to the article.
 **Source file:** Here you select an image from the file overview.
 
 **Image size:** Here you can specify the dimensions of the image. See the 
-[Text](/en/article-management/content-elements/text-elements/#image-settings) section for more information.
+[Text]({{% relref "/article-management/content-elements/text-elements#image-settings" %}}) section for more information.
 
 
 ### Template settings

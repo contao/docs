@@ -57,7 +57,7 @@ Das Einbinden eines Dateisystems, sodass ein Benutzer darauf zugreifen kann, bez
 **Pagemounts:** Hier wählst du die Pagemounts der Gruppe aus.
 
 **Erlaubte Seitentypen:** Hier kannst du festlegen, welche Seitentypen die Mitglieder der Benutzergruppe erstellen 
-dürfen vgl. [Seitentypen](/de/seitenstruktur/seiten-als-zentrale-elemente/#seitentypen).
+dürfen vgl. [Seitentypen]({{% relref "/site-structure/pages-as-central-elements#seitentypen" %}}).
 
 
 ### Filemounts
@@ -94,7 +94,7 @@ In diesem Punkt kannst du den Zugriff auf die verschiedenen Bildgrößen einschr
 
 
 ### Formular-Rechte 
-[Formulargenerator](../../formulargenerator/)
+[Formulargenerator]({{% relref "/form-generator" %}})
 
 **Erlaubte Formulare:** Hier legst du fest, auf welche Formulare die Mitglieder der Benutzergruppe zugreifen dürfen.
 
@@ -103,7 +103,7 @@ löschen dürfen.
 
 
 ### FAQ-Rechte 
-[FAQ-Erweiterung](../../core-erweiterung/faq/)
+[FAQ-Erweiterung]({{% relref "/core-extensions/faq" %}})
 
 **Erlaubte FAQ-Kategorien:** Hier legst du fest, auf welche FAQ-Kategorien die Mitglieder der Benutzergruppe zugreifen 
 dürfen.
@@ -113,7 +113,7 @@ bestehende löschen dürfen.
 
 
 ### Archiv-Rechte
-[News/Blog-Erweiterung](../../core-erweiterung/nachrichten/)
+[News/Blog-Erweiterung]({{% relref "/core-extensions/news" %}})
 
 **Erlaubte Archive:** Hier legst du fest, auf welche News/Blog-Archive die Mitglieder der Benutzergruppe zugreifen 
 dürfen.
@@ -127,12 +127,12 @@ bestehende löschen dürfen.
 löschen dürfen.
 
 {{< version-tag "5.3" >}} Die News-Feeds werden nicht mehr im Archiv angelegt, sondern über den Seitentyp 
-[News-Feed](/de/seitenstruktur/news-feed/). Wenn Mitglieder der Benutzergruppe auf die Feeds zugreifen sollen, müssen 
-ihnen diese bei den [Pagemounts](/de/benutzerverwaltung/benutzer/#pagemounts) gewährt werden.
+[News-Feed]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}}). Wenn Mitglieder der Benutzergruppe auf die Feeds zugreifen sollen, müssen 
+ihnen diese bei den [Pagemounts]({{% relref "/user-management/users#pagemounts" %}}) gewährt werden.
 
 
 ### Events-Rechte
-[Kalender-Erweiterung](../../core-erweiterung/kalender/)
+[Kalender-Erweiterung]({{% relref "/core-extensions/calendar" %}})
 
 **Erlaubte Kalender:** Hier legst du fest, auf welche Kalender die Mitglieder der Benutzergruppe zugreifen dürfen.
 
@@ -146,7 +146,7 @@ löschen dürfen.
 
 
 ### Newsletter-Rechte 
-[Newsletter-Erweiterung](../../core-erweiterung/newsletter/)
+[Newsletter-Erweiterung]({{% relref "/core-extensions/newsletter" %}})
 
 **Erlaubte Verteiler:** Hier legst du fest, auf welche Verteiler die Mitglieder der Benutzergruppe zugreifen dürfen.
 
@@ -319,7 +319,7 @@ Als Letztes musst du noch einen Benutzer anlegen und ihn der Gruppe zuweisen.
 
 ### Voraussetzungen in der Seitenstruktur
 
-In Abschnitt [Zugriffsrechte](/de/seitenstruktur/regulaere-seite/#zugriffsrechte), hast du bereits gelernt, 
+In Abschnitt [Zugriffsrechte]({{% relref "/site-structure/pages-as-central-elements/regular-page#zugriffsrechte" %}}), hast du bereits gelernt, 
 dass jede Seite einem bestimmten Benutzer und einer bestimmten Gruppe gehört und dass es darauf basierend verschiedene 
 Zugriffsebenen gibt.
 

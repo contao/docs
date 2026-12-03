@@ -152,7 +152,7 @@ rights will be inherited from a parent page.
 **Access rights**: Here you assign the rights to the individual access levels.
 
 For more information on the permissions system and the configuration of users and user groups, see the
-[system settings](/en/system/settings/) page.
+[system settings]({{% relref "/system/settings" %}}) page.
 
 
 ## Expert settings
@@ -179,7 +179,7 @@ still access the page - if it has been published - via a direct link or in a fro
 
 ## Keyboard navigation
 
-From section [Back end shortcuts](/de/administrationsbereich/backend-tastaturkuerzel/) you already know that Contao
+From section [Back end shortcuts]({{% relref path="/administration-area/back-end-keyboard-shortcuts" lang="de" %}}) you already know that Contao
 supports navigation using shortcuts. This not only has a positive effect on accessibility but also speeds up the
 workflow. For this reason, the feature is also available in the front end and each page can optionally be provided with
 a keyboard shortcut and a tab index.

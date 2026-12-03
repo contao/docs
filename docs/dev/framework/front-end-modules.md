@@ -354,11 +354,11 @@ class ExampleModuleController extends AbstractFrontendModuleController
 * [Customize Caching][5]
 
 
-[1]: /framework/content-elements/
-[2]: /reference/dca/
-[3]: /reference/dca/palettes/
-[4]: /framework/templates/
-[5]: /framework/caching/
-[fragments]: /framework/caching/#caching-fragments
-[LegacyTemplates]: /framework/templates/legacy/
-[TwigTemplates]: /framework/templates/
+[1]: {{% relref "/framework/content-elements" %}}
+[2]: {{% relref "/reference/dca" %}}
+[3]: {{% relref "/reference/dca/palettes" %}}
+[4]: {{% relref "/framework/templates" %}}
+[5]: {{% relref "/framework/caching" %}}
+[fragments]: {{% relref "/framework/caching#caching-fragments" %}}
+[LegacyTemplates]: {{% relref "/framework/templates/legacy" %}}
+[TwigTemplates]: {{% relref "/framework/templates" %}}

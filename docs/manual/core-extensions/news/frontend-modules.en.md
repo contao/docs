@@ -135,7 +135,7 @@ article.
 | Fit&nbsp;the&nbsp;box           | The shorter side of the image is adjusted to the given dimensions and the image is resized proportionally.          |
 
 For details on how to mark up the comments, see the 
-[comments](/en/article-management/content-elements/include-elements/#comments) section.
+[comments]({{% relref "/article-management/content-elements/include-elements#comments" %}}) section.
 
 
 ## News archive

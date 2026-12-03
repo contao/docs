@@ -260,7 +260,7 @@ hinzu:
 
 ![Bearbeiten drivers\etc\hosts im Laragon-Verwaltungspanel]({{% asset "images/manual/guides/local-installation/de/laragon/20_laragon_hosts.png" %}}?width=500px&classes=shadow)
 
-+ Wenn der neue virtuelle Host korrekt konfiguriert ist, sollte man jetzt das [Contao-Installtool](/de/installation/contao-installtool/) über `http://mycompany.local/contao/install` aufrufen können.
++ Wenn der neue virtuelle Host korrekt konfiguriert ist, sollte man jetzt das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) über `http://mycompany.local/contao/install` aufrufen können.
 + Nach Bestätigung der Lizenzbedingungen setzt man zunächst wie gewohnt das Passwort des Contao-Installtools und trägt im nächsten Schritt die Datenbankzugangsdaten in die entsprechenden Felder ein. Standardmäßig lautet der DB-Benutzername root, das DB-Passwortfeld bleibt leer (sofern kein Passwort gesetzt wurde) und für den Datenbanknamen wird der Projektname (also mycompany) eingetragen:
 
 ![Contao-Installtool]({{% asset "images/manual/guides/local-installation/de/laragon/21_contao_installtool.png" %}}?width=800px&classes=shadow)

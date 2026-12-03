@@ -15,8 +15,8 @@ Du kannst auf [contao.org](https://contao.org/) die Demo inkl. Backend-Zugang ei
 Demo und erweiterst diese nach deinen Bedürfnissen.
 
 Bei den folgenden Angaben handelt es sich nicht um ein vollständiges Tutorial bez. einer
-[lokalen Contao Installation](/de/anleitungen/lokale-installation/), CSS oder 
-[SASS/SCSS Nutzung](/de/anleitungen/sass-less-integration/). 
+[lokalen Contao Installation]({{% relref "/guides/local-installation" %}}), CSS oder 
+[SASS/SCSS Nutzung]({{% relref "/guides/sass-less-integration" %}}). 
 Es werden hierbei lediglich einige der Optionen aufgeführt, die du zur Anpassung nutzen könntest. Diese sollten als 
 Anregungen dienen und sind unabhängig von den zahlreichen, weiteren Möglichkeiten in Contao.
 
@@ -35,7 +35,7 @@ Die Contao Demo benutzt `.scss` Dateien für die Gestaltung. Die `app.scss` wird
 Theme-Einstellungen genutzt und dann über Contao als finale `.css` Datei kompiliert und bereit gestellt. 
 
 {{% notice info %}}
-Was du hierbei berücksichtigen solltest, wird im Beitrag »[Sass/Less Integration](/de/anleitungen/sass-less-integration/)« näher beschrieben.
+Was du hierbei berücksichtigen solltest, wird im Beitrag »[Sass/Less Integration]({{% relref "/guides/sass-less-integration" %}})« näher beschrieben.
 {{% /notice %}}
 
 
@@ -43,12 +43,12 @@ Was du hierbei berücksichtigen solltest, wird im Beitrag »[Sass/Less Integrati
 
 Mit dem Wissen obiger Contao Möglichkeiten (via »[scssphp/scssphp](https://github.com/scssphp/scssphp)«) kannst du direkt im Contao Backend 
 die `.scss` Dateien bearbeiten. Möchtest du z. B. die Farbwerte der Demo anpassen, kannst du über die 
-[Contao-Dateiverwaltung](/de/dateiverwaltung/) in der Datei »`contaodemo/theme/src/scss/variables/_colors.scss`« 
+[Contao-Dateiverwaltung]({{% relref "/file-manager" %}}) in der Datei »`contaodemo/theme/src/scss/variables/_colors.scss`« 
 Änderungen vornehmen und speichern. Weitere SASS-Variablen findest du in den Dateien »`_sizes.scss`«, »`_fonts.scss`« 
 und »`_animation.scss`« vor.  
 
 Damit die Änderungen an diesen ([SASS-Partial](https://sass-lang.com/guide/#partials)) Dateien übernommen werden, musst du allerdings im 
-Anschluss die »`app.scss`« einmalig anfassen und speichern (s. a.: »[Sass/Less Integration](/de/anleitungen/sass-less-integration/)«).
+Anschluss die »`app.scss`« einmalig anfassen und speichern (s. a.: »[Sass/Less Integration]({{% relref "/guides/sass-less-integration" %}})«).
 
 
 ## Dart Sass
@@ -61,7 +61,7 @@ aktuellen »[Dart Sass](https://sass-lang.com/dart-sass/)« Leistungsmerkmale wi
 Das gilt u. U. auch für existierende SASS Erweiterungen z. B. für den »[Visual Studio Code](https://code.visualstudio.com/)« Editor etc. 
 {{% /notice %}}
 
-In diesem Fall ist es, in Verbindung mit einer [lokalen Contao Installation](/de/anleitungen/lokale-installation/) und einer puren »Dart Sass« 
+In diesem Fall ist es, in Verbindung mit einer [lokalen Contao Installation]({{% relref "/guides/local-installation" %}}) und einer puren »Dart Sass« 
 Installation (s. u.), daher optimaler, die `.scss` Dateien, den Anforderungen entsprechend, lokal zu kompilieren und 
 dann nur die final vorliegende `.css` Datei (demnach `app.css`) in Contao zu referenzieren.
 

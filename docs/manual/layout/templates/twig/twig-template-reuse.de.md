@@ -36,16 +36,16 @@ machen.
 * Globale Varianten-Templates
 
 Templates aus dem Core können durch Erweiterung und Applikation verändert werden. Für
-deine [globale Templates](../verwaltung/#globale-templates) aus dem Ordner `/templates` sind es übergeordnete
+deine [globale Templates]({{% relref "/layout/templates/twig/twig-template-manage#globale-templates" %}}) aus dem Ordner `/templates` sind es übergeordnete
 Templates, die du anpassen kannst.  
 Die übergeordneten Templates (Basis-Templates) des Cores, aus Erweiterungen oder Applikation können durch ein
-[globales Template](../verwaltung/#globale-templates) aus dem Ordner `/templates` einmal grundsätzlich für alle Elemente
-eines Typs angepasst werden oder es können globale [Varianten-Templates](../verwaltung/#globale-varianten-templates) zur
+[globales Template]({{% relref "/layout/templates/twig/twig-template-manage#globale-templates" %}}) aus dem Ordner `/templates` einmal grundsätzlich für alle Elemente
+eines Typs angepasst werden oder es können globale [Varianten-Templates]({{% relref "/layout/templates/twig/twig-template-manage#globale-varianten-templates" %}}) zur
 Verfügung gestellt
 werden. Ein Varianten-Template kann dabei entweder direkt ein Template
 aus dem Core, aus Erweiterungen oder Anwendungen anpassen oder ein globales Template aus dem Ordner `/templates`.
 
-Zusätzlich stehen noch [themespezifische Templates](../verwaltung/#themespezifische-templates) zur Verfügung, die aber
+Zusätzlich stehen noch [themespezifische Templates]({{% relref "/layout/templates/twig/twig-template-manage#themespezifische-templates" %}}) zur Verfügung, die aber
 nicht zur Template-Hierarchie gehören, weil sie erst zur Laufzeit erzeugt werden.
 
 Die Template-Hierarchie kann über die Kommandozeile mit

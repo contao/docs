@@ -41,7 +41,7 @@ front end.
 ### Comments
 
 You already know the Contao comment function from the include element with the same name 
-[comments](/en/article-management/content-elements/include-elements/#comments). It is also available for news and blog 
+[comments]({{% relref "/article-management/content-elements/include-elements#comments" %}}). It is also available for news and blog 
 posts and should be activated if you use the extensions as a blog.
 
 **Enable comments:** Here you activate the comment function for the archive.
@@ -89,10 +89,10 @@ comment, you can disable the security question here. Since Contao 4.4, this ques
 Every news or blog archive can be exported as RSS/Atom or JSON feed if desired. RSS feeds are XML files containing your 
 news contributions, which can be subscribed to with an RSS reader and integrated into another website, for example.
 
-To create a news feed, select the page type [news feed](/en/site-structure/news-feed/) in the "Pages" area and make the 
+To create a news feed, select the page type [news feed]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}}) in the "Pages" area and make the 
 desired settings for your feed.
 
-The feeds can be integrated via the [page layout](/en/layout/theme-manager/manage-page-layouts/#rss-atom-feeds) in the
+The feeds can be integrated via the [page layout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) in the
 header of the page. The "header" is not the header of your page layout, but the tag `head` of the HTML source code.
 
 
@@ -261,7 +261,7 @@ files are both exported in the RSS feed and offered for download on your website
 
 **Disable comments:** Here you can deactivate the comment function for a post.
 
-{{< version-tag "5.6" >}} **Search indexer:** Here you can specify whether the news article should be included or excluded from the internal [website search](/en/layout/module-management/website-search/). By default, news articles inherit the search indexer setting from the page that contains the "news reader" module. If necessary, this behavior can be adjusted per news article:
+{{< version-tag "5.6" >}} **Search indexer:** Here you can specify whether the news article should be included or excluded from the internal [website search]({{% relref "/layout/module-management/website-search" %}}). By default, news articles inherit the search indexer setting from the page that contains the "news reader" module. If necessary, this behavior can be adjusted per news article:
 
 - **Default:** Indexing according to the search indexer setting from the page with the "news reader" module. If no selection has been made there (-), indexing takes place according to the setting of the metadata robots tag.
 - **Always index:** Include the news article, even if it has the robots tag *noindex* or the page with the "news reader" module has a different setting.
@@ -288,4 +288,4 @@ the desired article ![Edit contribution]({{% asset "icons/edit.svg" %}}?classes=
 ![Edit contribution]({{% asset "icons/children.svg" %}}?classes=icon "Edit contribution") and then on 
 ![Create a new content element]({{% asset "icons/new.svg" %}}?classes=icon "Create a new content element") **New**.
 
-All [content elements](/en/article-management/content-elements/) of Contao are available in the news items.
+All [content elements]({{% relref "/article-management/content-elements" %}}) of Contao are available in the news items.

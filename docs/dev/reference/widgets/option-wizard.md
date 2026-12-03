@@ -40,5 +40,5 @@ The option wizard widget is used in the form generator for its select form field
 available options for the respective select field.
 
 
-[FieldsReference]: /reference/dca/fields
-[KeyValueWizard]: /reference/widgets/key-value-wizard
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}
+[KeyValueWizard]: {{% relref "/reference/widgets/key-value-wizard" %}}

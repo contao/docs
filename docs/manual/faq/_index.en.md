@@ -17,16 +17,16 @@ You can then use GitHub to create a pull request.
 
 {{% faq "I have forgotten my administrator password, how can I reset it?" %}}
 If there are multiple records in the database table "tl_user" for which the admin flag is set, you can reset the first 
-value for all of them to create a new administrator in the Contao [install toolbar](/en/installation/contao-installtool/).
+value for all of them to create a new administrator in the Contao [install toolbar]({{% relref "/installation/contao-installtool" %}}).
 {{% /faq %}}
 
 {{% faq "Can I maintain multiple websites with Contao?" %}}
-Yes Contao supports [multi-domain operation](/en/layout/site-structure/multi-domain-operation/) and 
-multilingual [websites](/en/layout/site-structure/multilingual-websites/).
+Yes Contao supports [multi-domain operation]({{% relref "/site-structure/multi-domain-operation" %}}) and 
+multilingual [websites]({{% relref "/site-structure/multilingual-websites" %}}).
 {{% /faq %}}
 
 {{% faq "Can I maintain multilingual websites with Contao?" %}}
-Yes Contao supports [multilingual websites](/en/layout/site-structure/multilingual-websites/).
+Yes Contao supports [multilingual websites]({{% relref "/site-structure/multilingual-websites" %}}).
 {{% /faq %}}
 
 {{% faq "How do I enable the Contao debug mode?" %}}
@@ -63,11 +63,11 @@ extension that is known to create problems is [LanguageTool](https://languagetoo
 ## Template
 
 {{% faq "How can I display all variables of my template?" %}}
-The information about this can be found under [Show Template Data](/en/layout/templates/php/template-data/).
+The information about this can be found under [Show Template Data]({{% relref "/layout/templates/php/template-data" %}}).
 {{% /faq %}}
 
 {{% faq "How can I configure the TinyMCE editor?" %}}
-The information about this can be found under [TinyMCE Editor Configuration](/en/guides/tinymce-configuration/).
+The information about this can be found under [TinyMCE Editor Configuration]({{% relref "/guides/tinymce-configuration" %}}).
 {{% /faq %}}
 
 {{% faq "How can I add a CSS class to all headlines?" %}}
@@ -93,7 +93,7 @@ Note that this will not affect content elements and modules using legacy templat
 ## Installation
 
 {{% faq "Notification: The database server is not running in strict mode!" %}}
-This is a hint how to activate the strict mode. More information can be found [here](../installation/system-requirements/).
+This is a hint how to activate the strict mode. More information can be found [here]({{% relref "/installation/system-requirements" %}}).
 {{% /faq %}}
 
 
@@ -117,7 +117,7 @@ contao:
 {{% /faq %}}
 
 {{% faq "No e-mail is sent via my Form, what do I have to do?" %}}
-Check the [SMTP details](/en/system/settings/#e-mail-sending-configuration) of your hoster in your `parameters.yaml` or add them if missing.
+Check the [SMTP details]({{% relref "/system/settings#e-mail-sending-configuration" %}}) of your hoster in your `parameters.yaml` or add them if missing.
 Then you have to empty the application cache once via Contao Manager ("Maintenance" &gt; "Application Cache" &gt; "Rebuild Production Cache") 
 or via the console.
 {{% /faq %}}
@@ -126,7 +126,7 @@ or via the console.
 The e-mail address set in "Settings &gt; E-mail address of the system administrator" is also used as the sender for e-mails sent by the form generator. 
 You can enter an additional e-mail address in the "Site structure" section for the "Starting point of a website" page type. 
 This E-Mail address will then be used as the sender.
-Since Contao 4.10 you can [set different e-mail configurations](/en/system/settings/#different-e-mail-configurations-and-sender-addresses) per website starting point, form and newsletter channel.
+Since Contao 4.10 you can [set different e-mail configurations]({{% relref "/system/settings#different-e-mail-configurations-and-sender-addresses" %}}) per website starting point, form and newsletter channel.
 {{% /faq %}}
 
 {{% faq "How can I add the language parameter to the URL?" %}}
@@ -138,14 +138,14 @@ You can add an **URL suffix** in the settings of your "website root".
 {{% /faq %}}
 
 {{% faq "Why is my HTML code not applied in the TinyMCE editor?" %}}
-Answers can be found in the [TinyMCE Editor Configuration](/en/guides/tinymce-configuration/) section.
+Answers can be found in the [TinyMCE Editor Configuration]({{% relref "/guides/tinymce-configuration" %}}) section.
 {{% /faq %}}
 
 
 ## File management
 
 {{% faq "My pictures are not displayed in the frontend, what can I do?" %}}
-Check in the [file manager](/en/file-manager/) if the directory with your images is marked as "Public". Also make sure that there is no outdated `.htaccess` file in the `/public` folder or a parent folder of your installation.
+Check in the [file manager]({{% relref "/file-manager" %}}) if the directory with your images is marked as "Public". Also make sure that there is no outdated `.htaccess` file in the `/public` folder or a parent folder of your installation.
 {{% /faq %}}
 
 {{% faq "Is it possible to hide the search in the file manager?" %}}
@@ -161,7 +161,7 @@ Yes. Via a DCA entry:
 ## Theme
 
 {{% faq "Why are changes to my SCSS files not applied?" %}}
-If you make changes to a [SCSS partial file](/en/guides/sass-less-integration/), 
+If you make changes to a [SCSS partial file]({{% relref "/guides/sass-less-integration" %}}), 
 you must then empty the script cache in "System Maintenance". 
 {{% /faq %}}
 
@@ -170,27 +170,27 @@ you must then empty the script cache in "System Maintenance".
 
 {{% faq "Why do I need the Contao Manager?" %}}
 You need the Contao Manager to install/upgrade/uninstall Contao and extensions. You can find more information 
-under [About Contao Manager](/en/installation/contao-manager/).
+under [About Contao Manager]({{% relref "/installation/contao-manager" %}}).
 {{% /faq %}}
 
 {{% faq "Can I add the Contao Manager to an existing installation?" %}}
-Yes, the [Contao Manager recognizes](/en/installation/contao-manager/#can-contao-manager-be-added-to-an-existing-installation) 
+Yes, the [Contao Manager recognizes]({{% relref "/installation/contao-manager#can-contao-manager-be-added-to-an-existing-installation" %}}) 
 your existing Contao installation during the installation process. 
 {{% /faq %}}
 
 {{% faq "How to update the Contao Manager?" %}}
-The [Contao Manager](/en/installation/contao-manager/#how-to-update-the-contao-manager) automatically performs 
+The [Contao Manager]({{% relref "/installation/contao-manager#how-to-update-the-contao-manager" %}}) automatically performs 
 an update check when it is accessed. If a new version is available, Contao Manager will update itself.
 {{% /faq %}}
 
 {{% faq "What is the Composer Resolver Cloud?" %}}
 The [Composer Resolver Cloud](https://composer-resolver.cloud/) allows you to install Composer dependencies 
-via the [Contao Manager](/en/installation/contao-manager/) even if your server does not have enough memory.
+via the [Contao Manager]({{% relref "/installation/contao-manager" %}}) even if your server does not have enough memory.
 {{% /faq %}}
 
 {{% faq "How can I renew the »Application Cache« via Contao Manager?" %}}
 If you want to refresh the »Application Cache« you can do this in the 
-[Contao Manager](/en/installation/contao-manager/) »Maintenance/Application Cache« area.
+[Contao Manager]({{% relref "/installation/contao-manager" %}}) »Maintenance/Application Cache« area.
 {{% /faq %}}
 
 {{% faq "The Contao Manager has hung up" %}}
@@ -203,7 +203,7 @@ After that, the Contao Manager should run again.
 
 {{% faq "Can I rename the ».phar« file?" %}}
 Yes. You can use any file name you want. However, the Contao Manager is no longer accessible from the Backend. 
-In this case, you can change the [config.yaml](/en/system/settings/#config-yml) accordingly. Afterwards, you have to empty the application cache 
+In this case, you can change the [config.yaml]({{% relref "/system/settings#config-yml" %}}) accordingly. Afterwards, you have to empty the application cache 
 once using the Contao Manager ("Maintenance" &gt; "Application Cache" &gt; "Rebuild Production Cache") or the console.
 ```yaml
 # config/config.yaml

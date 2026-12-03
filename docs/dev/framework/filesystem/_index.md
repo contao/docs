@@ -57,5 +57,5 @@ to `/files` and `/backups`.
 {{% /notice %}}
 
 [Flysystem]: https://flysystem.thephpleague.com/docs/
-[VirtualFilesystem]: /framework/filesystem/virtual-filesystem/
-[Config]: /framework/filesystem/config/
+[VirtualFilesystem]: {{% relref "/framework/filesystem/virtual-filesystem" %}}
+[Config]: {{% relref "/framework/filesystem/config" %}}

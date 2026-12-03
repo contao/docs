@@ -8,7 +8,7 @@ weight: 40
 ---
 
 A template is used to output a module, content element, form, or other component.
-used. In the [navigation-area](../../administration-area/accessing-and-structure-of-the-backend/#the-navigation-area)
+used. In the [navigation-area]({{% relref "/administration-area/accessing-and-structure-of-the-backend#the-navigation-area" %}})
 "Layout" under "Templates" the files can be created, stored in folders and edited. These customizations are update-safe.
 
 {{% children %}}

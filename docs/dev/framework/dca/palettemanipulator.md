@@ -188,6 +188,6 @@ PaletteManipulator::create()
 ```
 
 
-[DCAdocs]: /framework/dca/
-[paletteReference]: /reference/dca/palettes/
-[paletteGroups]: /reference/dca/palettes/#defining-groups
+[DCAdocs]: {{% relref "/framework/dca" %}}
+[paletteReference]: {{% relref "/reference/dca/palettes" %}}
+[paletteGroups]: {{% relref "/reference/dca/palettes#defining-groups" %}}

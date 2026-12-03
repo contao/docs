@@ -153,5 +153,5 @@ $GLOBALS['TL_DCA']['tl_example']['fields']['rowWizard'] = [
 The row wizard widget is used in the _Description list_ content element for example in order to be able to enter
 the list of description terms (the "key") and description details (the "value").
 
-[FieldsReference]: /reference/dca/fields
+[FieldsReference]: {{% relref "/reference/dca/fields" %}}
 [PullRequest]: https://github.com/contao/contao/pull/8781#issuecomment-3274283562

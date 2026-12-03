@@ -7,7 +7,7 @@ aliases:
 ---
 
 
-If you are in the [front end preview](../../administration-area/accessing-and-structure-of-the-backend/#the-preview-area), 
+If you are in the [front end preview]({{% relref "/administration-area/accessing-and-structure-of-the-backend#the-preview-area" %}}), 
 you can create a preview link.
 
 **Target URL:** The front end URL to be shared.

@@ -9,16 +9,16 @@ tags:
 ---
 
 
-When installing via the [Contao Manager](/en/installation/contao-manager/), you can optionally specify an available theme.
+When installing via the [Contao Manager]({{% relref "/installation/contao-manager" %}}), you can optionally specify an available theme.
 We will show you here how to create this theme. This is not only interesting for theme providers. You can 
-basically create your own page structure, including extensions and layout, and use it during the Manager [Installation](/en/installation/install-contao/). 
+basically create your own page structure, including extensions and layout, and use it during the Manager [Installation]({{% relref "/installation/install-contao" %}}). 
 
 ![Contao per Contao Manager installieren]({{% asset "images/manual/guides/en/manager-theme-en.png" %}}?classes=shadow)
 
 
 ## Theme Manager
 
-You can use the "[Theme Manager](/en/layout/theme-manager/)" in the backend to [export and import](/en/layout/theme-manager/manage-themes/) 
+You can use the "[Theme Manager]({{% relref "/layout/theme-manager" %}})" in the backend to [export and import]({{% relref "/layout/theme-manager/manage-themes" %}}) 
 existing themes as a `.cto` file. However, this exported `.cto` is not suitable for use in the Contao Manager! It requires further information.
 
 
@@ -43,15 +43,15 @@ can find another example in the [Isotope eCommerce Demo](https://github.com/isot
 
 ### Assets and the "theme.xml"
 
-You can obtain this data from your existing installation via the "[Theme Manager](/en/layout/theme-manager/)" in the back end. The exported
+You can obtain this data from your existing installation via the "[Theme Manager]({{% relref "/layout/theme-manager" %}})" in the back end. The exported
 "`.cto`" file is actually a "`.zip`" archive. You can therefore rename the file accordingly and then unzip it. Afterwards
 you will find the directories "files", "templates" and the file "theme.xml".
 
 
 ### SQL-Dump
 
-You must create the current SQL-Dump of your theme installation via the [backup command](/en/cli/database-backups/) on the console or 
-via the [Contao Manager](/en/installation/contao-manager/) (`Maintenance - Database Migrations and Backups`). A normal PHPMyAdmin export, 
+You must create the current SQL-Dump of your theme installation via the [backup command]({{% relref "/cli/db-backups" %}}) on the console or 
+via the [Contao Manager]({{% relref "/installation/contao-manager" %}}) (`Maintenance - Database Migrations and Backups`). A normal PHPMyAdmin export, 
 for example, would not be sufficient. Then copy the "var/backups" directory with your current SQL-Dump into the unzipped directory above. 
 Only one SQL-Dump may exist in this directory. 
 
@@ -63,7 +63,7 @@ php vendor/bin/contao-console contao:backup:create
 ```
 
 {{% notice tip %}}
-You can also use the [configuration options](/en/cli/db-backups/#configuration) to exclude various database tables such as "tl_log". 
+You can also use the [configuration options]({{% relref "/cli/db-backups#configuration" %}}) to exclude various database tables such as "tl_log". 
 {{% /notice %}}
 
 

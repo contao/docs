@@ -8,14 +8,14 @@ weight: 15
 ---
 
 Wir gehen hier davon aus, dass du entweder die aktuellste Version oder die
-[Long Term Support Version](https://docs.contao.org/manual/de/installation/contao-aktualisieren/#long-term-support-versionen)
+[Long Term Support Version]({{% relref "/installation/update-contao#long-term-support-versionen" %}})
 mit dem Contao Manager installieren willst. Das ist der einfachste und für Einsteiger empfohlene Weg.
 Einige Hosting-Anbieter bieten 1-Klick-Installationen an. Für das beste Nutzungserlebnis empfehlen wir jedoch, 
 bei der Installation von Contao den Contao Manager oder die Konsole zu verwenden.
 
 Diese Anleitung führt dich Schritt für Schritt durch die Installation.
 
-Der [Contao Manager](../../installation/contao-manager/) ist ein kleines Programm, das in deinem Webbrowser läuft.
+Der [Contao Manager]({{% relref "/installation/contao-manager" %}}) ist ein kleines Programm, das in deinem Webbrowser läuft.
 Er lädt Contao herunter, installiert es und richtet es mit wenigen Klicks ein.
 
 
@@ -43,7 +43,7 @@ bekommst du von deinem Hosting-Anbieter.
 Der Contao Manager braucht PHP 8.1 oder neuer auf deinem Server. Hat dein Server eine ältere PHP-Version, lädt der
 Contao Manager eine ältere Version von sich selbst herunter, die damit noch funktioniert. Dann fehlen die Funktionen
 der neuesten Version, du kannst Contao aber trotzdem installieren und aktualisieren. Details findest du unter
-[Systemvoraussetzungen](../../installation/contao-manager/#systemvoraussetzungen).
+[Systemvoraussetzungen]({{% relref "/installation/contao-manager#systemvoraussetzungen" %}}).
 {{% /notice %}}
 
 
@@ -181,4 +181,4 @@ Mit diesem Konto meldest du dich im Contao-Backend an, in dem du deine Website b
     Um später Erweiterungen und Updates zu verwalten, klicke stattdessen auf **Contao Manager starten** oder rufe
     `https://example.com/contao-manager.phar.php` erneut auf.
 
-Als Nächstes kannst du [die erste Startseite anlegen](../../anleitungen/die-erste-startseite/).
+Als Nächstes kannst du [die erste Startseite anlegen]({{% relref "/guides/add-first-index-page" %}}).

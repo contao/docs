@@ -326,6 +326,6 @@ own resolver above.
 
 
 [SymfonyGenerateUrls]: https://symfony.com/doc/5.x/routing.html#generating-urls
-[RouterService]: /reference/services/#router
-[LegacyParameters]: /framework/routing/legacy-parameters/
-[PageControllers]: /framework/page-controllers/
+[RouterService]: {{% relref "/reference/services#router" %}}
+[LegacyParameters]: {{% relref "/framework/routing/legacy-parameters" %}}
+[PageControllers]: {{% relref "/framework/page-controllers" %}}

@@ -117,7 +117,7 @@ see the `Hello World!` response.
 
 {{% notice tip %}}
 You might want to implement pages that should only exist once within a website (see
-Contao's 401, 403 and 404 error pages for example). Use the [`FilterPageTypeEvent`](/reference/events/#filterpagetypeevent)
+Contao's 401, 403 and 404 error pages for example). Use the [`FilterPageTypeEvent`]({{% relref "/reference/events#filterpagetypeevent" %}})
 to dynamically limit which pages are available for selection in the back end.
 {{% /notice %}}
 
@@ -465,9 +465,9 @@ $page->getFrontendUrl([
 
 
 [SymfonyRouting]: https://symfony.com/doc/current/routing.html
-[RoutingInContao]: /framework/routing/
-[FilterPageTypeEvent]: /reference/events/#filterpagetypeevent
+[RoutingInContao]: {{% relref "/framework/routing" %}}
+[FilterPageTypeEvent]: {{% relref "/reference/events#filterpagetypeevent" %}}
 [SymfonyRequestArgument]: https://symfony.com/doc/4.4/controller.html#the-request-object-as-a-controller-argument
-[PageModelRequestAttribute]: /framework/routing/#page-model
+[PageModelRequestAttribute]: {{% relref "/framework/routing#page-model" %}}
 [SymfonyArgumentValueResolver]: https://symfony.com/doc/4.4/controller/argument_value_resolver.html
-[AutoItem]: /framework/routing/legacy-parameters#the-auto-item
+[AutoItem]: {{% relref "/framework/routing/legacy-parameters#the-auto-item" %}}

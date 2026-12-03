@@ -90,7 +90,7 @@ The `<nav>`-element with the CSS class `pagination` contains the markup of the p
 You may have noticed that the search engine module contains both the search form, and the result list. However, on many websites, these elements are used separately to display a search field in the header. There are three solutions for this in Contao:
 
 1. You create a second search module, in which you use the redirect page to refer to the actual search page, and include it in the header.
-2. You create a search form with the form generator. This variant is described in section [Creating a search form](/en/form-generator/create-a-search-form/).
+2. You create a search form with the form generator. This variant is described in section [Creating a search form]({{% relref "/form-generator/create-a-search-form" %}}).
 3. You create a search form with the "Custom HTML code" module.
 
 **Create a search form with the HTML module**

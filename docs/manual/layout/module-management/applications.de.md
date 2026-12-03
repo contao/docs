@@ -15,7 +15,7 @@ kann darüber hinaus durch (Third-Party-)Erweiterungen beliebig verlängert werd
 ## Formular
 
 Mit dem Modultyp »Formular« kann ein Formular auf einer Seite hinzugefügt werden. Informationen zur Erstellung und 
-Verwaltung von Formularen findest du auf der Seite [Formulargenerator](../../../formulargenerator/).
+Verwaltung von Formularen findest du auf der Seite [Formulargenerator]({{% relref "/form-generator" %}}).
 
 **Formular:** Hier kannst du ein Formular auswählen
 

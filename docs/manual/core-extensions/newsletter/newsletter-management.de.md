@@ -391,7 +391,7 @@ Das Template für `mail_responsive`:
 **Mailer-Transport:** In vielen Fällen erlauben SMTP-Server nicht den Versand von beliebigen Absenderadressen. Meist
 muss die Absenderadresse zu den verwendeten SMTP-Server Zugangsdaten passen. Vor allem in Multidomain-Installationen von
 Contao kann es jedoch wichtig sein, dass die Absenderadresse der E-Mails, die Contao verschickt, zur jeweiligen Domain
-passt. Deshalb kannst du sogenannte »[Transports](/de/system/einstellungen/#verschiedene-e-mail-konfigurationen-und-absenderadressen)«
+passt. Deshalb kannst du sogenannte »[Transports]({{% relref "/system/settings#verschiedene-e-mail-konfigurationen-und-absenderadressen" %}})«
 anlegen und hier auswählen.
 
 
@@ -444,7 +444,7 @@ den Rich-Text-Editor.
 
 ### Newsletter personalisieren
 
-Wenn du Newsletter an registrierte Mitglieder verschickst, kannst du diese mithilfe der sogenannten »[Simple Tokens](https://docs.contao.org/manual/de/artikelverwaltung/simple-tokens/)«
+Wenn du Newsletter an registrierte Mitglieder verschickst, kannst du diese mithilfe der sogenannten »[Simple Tokens]({{% relref "/article-management/simple-tokens" %}})«
 personalisieren. Simple Tokens funktionieren ähnlich wie Insert-Tags und können sowohl im HTML- als auch im Text-Inhalt
 eines Newsletters verwendet werden. Nachfolgend ein kleines Beispiel:
 
@@ -526,7 +526,7 @@ Wenn du keine individuelle Absenderadresse vorgibst, wird die E-Mail-Adresse des
 **Mailer-Transport:** In vielen Fällen erlauben SMTP-Server nicht den Versand von beliebigen Absenderadressen. Meist
 muss die Absenderadresse zu den verwendeten SMTP-Server Zugangsdaten passen. Vor allem in Multidomain-Installationen von
 Contao kann es jedoch wichtig sein, dass die Absenderadresse der E-Mails, die Contao verschickt, zur jeweiligen Domain
-passt. Deshalb kannst du sogenannte »[Transports](/de/system/einstellungen/#verschiedene-e-mail-konfigurationen-und-absenderadressen)«
+passt. Deshalb kannst du sogenannte »[Transports]({{% relref "/system/settings#verschiedene-e-mail-konfigurationen-und-absenderadressen" %}})«
 anlegen und hier auswählen.
 
 

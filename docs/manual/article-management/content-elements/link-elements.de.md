@@ -46,7 +46,7 @@ Alternativ dazu kannst du auch ein Bildelement erstellen und mit einem Link vers
 **Quelldatei:** Hier wählst du das zu verwendende Bild aus.
 
 **Bildgröße:** Hier kannst du die Abmessungen des Bildes vorgeben. Weitere Informationen dazu findest du im 
-[Text](/de/artikelverwaltung/inhaltselemente/text-elemente/#bildeinstellungen).
+[Text]({{% relref "/article-management/content-elements/text-elements#bildeinstellungen" %}}).
 
 **Metadaten überschreiben:** Hier kannst du die Metadaten aus der Dateiverwaltung überschreiben.
 

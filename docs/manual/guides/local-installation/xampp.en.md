@@ -40,7 +40,7 @@ administrator rights.
 
 ## PHP configuration
 
-According to the [Contao system requirements](/en/installation/system-requirements/) we have to adjust the 
+According to the [Contao system requirements]({{% relref "/installation/system-requirements" %}}) we have to adjust the 
 PHP configuration once. To do this, first stop the modules »Apache« and »MySQL« in the »XAMPP Control-Panel«.
 
 In the file `D:\xampp\apache\php.ini` look for the lines »memory_limit« and »extension=intl« and change them as follows:
@@ -52,7 +52,7 @@ In the file `D:\xampp\apache\php.ini` look for the lines »memory_limit« and »
 
 {{% notice tip %}}
 The changes mentioned are mandatory for the installation via the [PHP composer](https://getcomposer.org/) or 
-the [Contao manager](/en/installation/contao-manager/). In addition, you can optionally change the entries 
+the [Contao manager]({{% relref "/installation/contao-manager" %}}). In addition, you can optionally change the entries 
 »allow_url_fopen«, »max_execution_time« or »file_uploads« and adjust them.
 {{% /notice %}}
 

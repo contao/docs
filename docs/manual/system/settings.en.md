@@ -52,7 +52,7 @@ Here are some examples of valid date and time specifications:
 reasons. Individual elements can be unfolded using a navigation icon if needed. Select this option to disable the 
 feature completely.
 
-**Items per page:** In the [Listing Records](/en/administration-area/list-data-records/#sort-and-filter-records) 
+**Items per page:** In the [Listing Records]({{% relref "/administration-area/list-data-records#sort-and-filter-records" %}}) 
 section, you learned that Contao limits the number of records per page to 30 by default. You can change this value here. 
 Higher values mean a longer loading time.
 
@@ -1166,7 +1166,7 @@ asynchronously by the server later. There are several reasons why this can be im
 
 
 [SymfonyMailer]: https://symfony.com/doc/4.4/mailer.html#transport-setup
-[InsertTags]: /en/article-management/insert-tags/
+[InsertTags]: {{% relref "/article-management/insert-tags" %}}
 [RequestTokens]: https://docs.contao.org/dev/framework/request-tokens/
 [PhpSessionSettings]: https://www.php.net/manual/en/session.configuration.php
 [SwiftmailerSpooling]: https://symfony.com/doc/4.2/email/spool.html

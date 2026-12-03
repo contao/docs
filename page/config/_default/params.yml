@@ -32,3 +32,5 @@ sidebarfootermenus:
         - type: languageswitcher
         - type: versionswitcher
         - type: variantswitcher
+        - type: historyclearer
+showVisitedLinks: true

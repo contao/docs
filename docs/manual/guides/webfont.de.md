@@ -55,8 +55,8 @@ Diese könnte z. B. wie folgt aussehen:
 ```
 
 Trage diese Anweisung im Bereich »Experten-Einstellungen -> Zusätzliche `<head>`-Tags« des 
-[Seitenlayouts](/de/layout/theme-manager/seitenlayouts-verwalten/#experten-einstellungen) deines 
-[Themes](/de/layout/theme-manager/) ein. Google liefert hierüber die vom jeweiligen Browser benötigten Informationen 
+[Seitenlayouts]({{% relref "/layout/theme-manager/manage-page-layouts#experten-einstellungen" %}}) deines 
+[Themes]({{% relref "/layout/theme-manager" %}}) ein. Google liefert hierüber die vom jeweiligen Browser benötigten Informationen 
 und es Bedarf diesbezüglich keiner weiteren Zuwendung deinerseits. Anschließend kannst du die ausgewählten 
 »Schriftart(en) / Schriftschnitt(e)« in deinen CSS-Angaben verwenden:
 
@@ -69,7 +69,7 @@ h1, h2 {
 ```
 
 {{% notice info %}}
-In den [Seitenlayouts](/de/layout/theme-manager/seitenlayouts-verwalten/) findest du u. U. noch direkte 
+In den [Seitenlayouts]({{% relref "/layout/theme-manager/manage-page-layouts" %}}) findest du u. U. noch direkte 
 Eingabemöglichkeiten für die Google Webfonts. Diese Option wird in zukünftigen Contao-Versionen nicht mehr zur 
 Verfügung stehen! Es wird daher die beschriebene Vorgehensweise empfohlen.
 {{% /notice %}}
@@ -92,7 +92,7 @@ Archiv lediglich Dateien in den Formaten ».ttf«.
 
 Webapplikationen wie »[Google Webfonts Helper](https://gwfh.mranftl.com/fonts)» oder »[Web Font Loader](https://webfontloader.altmann.de/)« 
 stellen die Google Webfonts in verschiedenen Dateiformaten zur Verfügung. Darüber hinaus werden, abhängig von deiner Auswahl, die passenden CSS Angaben 
-via »`@font-face`« mitgeliefert. Diese CSS Angaben müssen deiner eigenen ».css« Datei hinzugefügt werden. Dabei ist es gleichgültig, ob du direkt mit CSS-Dateien arbeitest oder ob du diese über [Präprozessoren](/de/anleitungen/sass-less-integration/) wie »Sass/Less« erstellst. 
+via »`@font-face`« mitgeliefert. Diese CSS Angaben müssen deiner eigenen ».css« Datei hinzugefügt werden. Dabei ist es gleichgültig, ob du direkt mit CSS-Dateien arbeitest oder ob du diese über [Präprozessoren]({{% relref "/guides/sass-less-integration" %}}) wie »Sass/Less« erstellst. 
 
 {{% notice note %}}
 Falls du nicht sicher bist, welche der genannten Webapplikationen du benutzen solltest, findest du [hier einen Beitrag](https://webfontloader.altmann.de/about/#more) 
@@ -100,7 +100,7 @@ der die Unterschiede verdeutlicht.
 {{% /notice  %}}
 
 Du bindest dann die CSS-Datei als externes Stylesheet im Bereich »Experten-Einstellungen -> Stylesheets« 
-des [Seitenlayouts](/de/layout/theme-manager/seitenlayouts-verwalten/#stylesheets) deines [Themes](/de/layout/theme-manager/)
+des [Seitenlayouts]({{% relref "/layout/theme-manager/manage-page-layouts#stylesheets" %}}) deines [Themes]({{% relref "/layout/theme-manager" %}})
 ein.
 
 {{% notice info %}}
@@ -128,7 +128,7 @@ Verzeichnis »files/theme/css«, dann wären die korrekten relativen Pfadangaben
 ```
 
 {{% notice note %}}
-Im [Seitenlayout](/de/layout/theme-manager/seitenlayouts-verwalten/#stylesheets) kannst du die Option 
+Im [Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts#stylesheets" %}}) kannst du die Option 
 »Skripte zusammenfassen« aktivieren. Hierbei werden alle CSS-Angaben der ausgewählten internen und externen CSS- 
 Dateien in eine einzige, neue Datei zusammengefasst und von Contao im Verzeichnis »assets/css« abgelegt.<br><br>
 Da sich die neue CSS-Datei nun im Verzeichnis »assets/css« befindet, passt Contao die Pfade zu den Schriften automatisch an.  

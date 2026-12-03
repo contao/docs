@@ -60,7 +60,7 @@ Backend-Design wählen. {{< version-tag "5.1" >}}
 
 ![Dunkles Design]({{% asset "images/manual/administration-area/de/dunkles-design.png" %}}?classes=shadow)
 
-**Debug-Modus:** Beim Klick auf diesen Link wird der [Debug-Modus](../../system/debug-modus/) eingeschaltet bzw. ausgeschaltet.
+**Debug-Modus:** Beim Klick auf diesen Link wird der [Debug-Modus]({{% relref "/system/debug-mode" %}}) eingeschaltet bzw. ausgeschaltet.
 
 **Vorschau:** Dieser Link ruft das Frontend, also die eigentliche Webseite, in einem neuen Fenster auf. Wenn du eine 
 bestimmte Seite oder einen Artikel im Backend bearbeitest, wirst du automatisch auf die entsprechende Seite im Frontend 
@@ -125,7 +125,7 @@ Zu erkennen ist die Frontend-Vorschau zum einen an der Frontend-Preview-Bar und 
 gewünschten Stelle eingefügt werden.
 
 **URL teilen:** Beim Klick auf den Link, wird das Backend in einem neuen Fenster geöffnet und du kannst den [Link 
-aktivieren](../../system/preview-link/).
+aktivieren]({{% relref "/system/preview-links" %}}).
 
 **Mitglied:** Wenn du einen Geschützen Bereich auf deiner Website eingerichtet hast und die Vorschau für ein bestimmtes 
 Mitglied anzeigen möchtest, kannst du den Benutzernamen eingeben.

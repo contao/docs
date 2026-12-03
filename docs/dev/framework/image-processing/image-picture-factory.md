@@ -141,4 +141,4 @@ $image = $this->pictureFactory->create(
 ```
 
 
-[SizeArray]: /framework/image-processing/image-sizes/#size-array
+[SizeArray]: {{% relref "/framework/image-processing/image-sizes#size-array" %}}

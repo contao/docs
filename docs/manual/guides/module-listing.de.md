@@ -12,12 +12,12 @@ tags:
 
 Wir möchten für eine fiktive Vereinsseite eine Liste der Mitglieder zusammen mit einer Kartendarstellung 
 über den Dienstleister [OpenStreetMap](https://www.openstreetmap.org/) realisieren. Hierzu benötigen wir entsprechende
-[Mitglieder](/de/benutzerverwaltung/mitglieder/) die jeweils einer oder mehreren 
-[Mitgliedergruppen](/de/benutzerverwaltung/mitglieder/#mitgliedergruppen) (z. B. »Turnierreiter« oder 
+[Mitglieder]({{% relref "/user-management/members" %}}) die jeweils einer oder mehreren 
+[Mitgliedergruppen]({{% relref "/user-management/members#mitgliedergruppen" %}}) (z. B. »Turnierreiter« oder 
 »Vorstand«) zugeordnet werden können.
 
 Diese Angaben werden in der Datenbanktabelle `tl_member` gespeichert und können dann über das Modul vom »Typ« 
-[Auflistung](/de/layout/modulverwaltung/anwendungen/#auflistung) abgefragt werden.
+[Auflistung]({{% relref "/layout/module-management/applications#auflistung" %}}) abgefragt werden.
 
 {{% notice note %}}
 Zur Listendarstellung bestehender Mitglieder könntest du auch die Erweiterung 
@@ -28,9 +28,9 @@ installieren. Mit Nutzung des Moduls »Auflistung« können wir dies u. a. ohne 
 
 ## Modultyp »Auflistung«
 
-Das Contao Frontend-Modul vom »Typ« [Auflistung](/de/layout/modulverwaltung/anwendungen/#auflistung) wird meist unterschätzt.
+Das Contao Frontend-Modul vom »Typ« [Auflistung]({{% relref "/layout/module-management/applications#auflistung" %}}) wird meist unterschätzt.
 Aus einer beliebigen Datenbanktabelle kannst du Datensätze abfragen, die anschließend im Frontend über 
-entsprechende [Template-Dateien](/de/layout/templates/) ausgegeben werden können.
+entsprechende [Template-Dateien]({{% relref "/layout/templates" %}}) ausgegeben werden können.
 
 Das Modul realisiert eine bequeme Eingabe einfacher SQL-Abfragen. Die Ergebnisse werden dann 
 standardmäßig u. a. zur Anzeige einer Liste (Template: »list_default.html5«) mit optionaler Verlinkung auf 
@@ -52,7 +52,7 @@ Datensätze im Bereich »Felder« aufgelistet. Setze hierzu im Modul folgende An
 ### Bedingungen
 
 Die Bedingung `disable != 1` filtert das Ergebnis der Abfrage dahin gehend, das nur als «aktiv« deklarierte Mitglieder
-angezeigt werden (im Sinne von: Keine [deaktivierten](/de/benutzerverwaltung/mitglieder/#kontoeinstellungen-1) Mitglieder). 
+angezeigt werden (im Sinne von: Keine [deaktivierten]({{% relref "/user-management/members#kontoeinstellungen-1" %}}) Mitglieder). 
 
 Für unsere Vereinsseite könnten wir uns zwei fiktive Mitgliedergruppen vorstellen: »Turnierreiter« und »Vorstand«. 
 Mitgliedergruppen werden in der Datenbanktabelle `tl_member_group` geführt. Wir gehen davon aus, das z. B. die Gruppe
@@ -69,7 +69,7 @@ Das Template »list_default.html5« ist umfangreich, da es im Zusammenspiel mit 
 Darstellung berücksichtigt. Für unser Beispiel, zusammen mit den noch folgenden Angaben hinsichtlich der 
 Kartendarstellung, vereinfachen wir das Template. 
 
-Erstelle dir in dem von dir unter »Themes« vorgegebenen [Template-Verzeichnis](/de/layout/templates/php/verwaltung/) ein 
+Erstelle dir in dem von dir unter »Themes« vorgegebenen [Template-Verzeichnis]({{% relref "/layout/templates/php/manage-template" %}}) ein 
 neues Template »list_default_member.html5« und benutze dieses anschließend in deinem Modul »Auflistung«:
 
 ```html
@@ -114,7 +114,7 @@ neues Template »list_default_member.html5« und benutze dieses anschließend in
 
 {{% notice info %}}
 Einfachheitshalber haben wir rudimentäre CSS-Angaben hier direkt im Template eingetragen. 
-Alternativ könntest du diese auch als [CSS-Asset](/de/layout/templates/php/assets/) hinterlegen.
+Alternativ könntest du diese auch als [CSS-Asset]({{% relref "/layout/templates/php/template-assets" %}}) hinterlegen.
 {{% /notice %}}
 
 
@@ -173,7 +173,7 @@ zur Verfügung.
 
 Die Erweiterung stellt zwei Backend [Widgets](https://docs.contao.org/dev/framework/widgets/) zur Geokodierung von Adressen 
 inkl. Umkreis zur Verfügung. Hinweise zur Einbindung findest du auf der [GitHub](https://github.com/netzmacht/contao-leaflet-geocode-widget)
-Seite. Nach der [Installation](/de/installation/erweiterungen-installieren/) der Erweiterung kannst du die 
+Seite. Nach der [Installation]({{% relref "/installation/install-extensions" %}}) der Erweiterung kannst du die 
 »contao/dca/tl_member.php« wie folgt anpassen:
 
 ```php
@@ -277,7 +277,7 @@ zwecks Darstellung der Karte zugeordnet. Kopiere diese Dateien in ein öffentlic
 Installation unterhalb von »files«.
 
 {{% notice info %}}
-Du musst weiterhin jQuery im [Seitenlayout](/de/layout/theme-manager/seitenlayouts-verwalten/#jquery) 
+Du musst weiterhin jQuery im [Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts#jquery" %}}) 
 deines Themes aktivieren. Das Beispiel bezieht sich auf das Standard Leaflet-Marker-Symbol »images/marker-icon.png«. 
 Wenn du hier ein anderes, eigenes Symbol nutzen möchtest, müssen die Angaben »iconSize«, »iconAnchor« und »popupAnchor« 
 ebenfalls angepasst werden.
@@ -349,7 +349,7 @@ Das bisherige Template »list_default_member.html5« ergänzen wir wie folgt:
 ```
 
 Zunächst referenzieren wir die benötigten CSS- und JS-Dateien (s. a.: 
-[CSS- und JavaScript-Assets](/de/layout/templates/php/assets/)). Weiterhin definieren wir einen HTML-Container mit der CSS-ID
+[CSS- und JavaScript-Assets]({{% relref "/layout/templates/php/template-assets" %}})). Weiterhin definieren wir einen HTML-Container mit der CSS-ID
 `MYMEMBERMAP` zur Kartendarstellung. In der PHP-Schleife erfassen wir über `tmpMemberMapData` u. a. die benötigten 
 Koordinaten und erzeugen im Anschluß hierüber ein JavaScript-Array zwecks Aufruf unserer Funktion `createMemberMap(arrMemberMapData)`.
 

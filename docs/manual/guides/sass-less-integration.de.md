@@ -55,14 +55,14 @@ Du kannst nun die Datei `theme.scss` in deinem Seitenlayout einbinden, analog zu
 `.css`-Dateien. Die Datei `_elements.scss` muß hierbei nicht zusätzlich ausgewählt werden. Deine Webseite sollte im Anschluß 
 rote H1-Überschriften und blaue Textabsätze anzeigen.
 
-Du kannst nun über die Contao [Dateiverwaltung](../../dateiverwaltung) die Datei `theme.scss` direkt bearbeiten. 
+Du kannst nun über die Contao [Dateiverwaltung]({{% relref "/file-manager" %}}) die Datei `theme.scss` direkt bearbeiten. 
 Setze für die Variable `$main-color` einen anderen Farbwert und speichere die Änderung ab. Die H1-Überschrift wird mit 
 dem geänderten Farbwert ausgegeben.
 
 
 ### Hinweis I - Umgang mit Partials
 
-Trage nun über die Contao [Dateiverwaltung](../../dateiverwaltung) in der Datei `_elements.scss` einen anderen Farbwert 
+Trage nun über die Contao [Dateiverwaltung]({{% relref "/file-manager" %}}) in der Datei `_elements.scss` einen anderen Farbwert 
 für den Absatz ein und speichere die Änderung ab. Diese Änderung wird leider im Frontend nicht sofort übernommen! 
 
 Damit deine Änderung in der Sass-Partial Datei wirksam wird musst du im Anschluss entweder die `theme.scss` bearbeiten (Einfach
@@ -87,7 +87,7 @@ Angaben des [scssphp/scssphp Entwicklers](https://github.com/scssphp/scssphp/blo
 
 Wenn du obige Hinweise berücksichtigst kannst du ohne weiteres mit `.scss` oder `.less` in Contao arbeiten. Dies gilt 
 besonders wenn du hauptsächlich Variablen oder Partials verwendest. Der Vorteil liegt hierbei in der Möglichkeit der 
-direkten Bearbeitung über den Contao [Dateimanager](../../dateiverwaltung). 
+direkten Bearbeitung über den Contao [Dateimanager]({{% relref "/file-manager" %}}). 
 
 Andererseits stehen dir möglicherweise nicht alle aktuellen Funktionen der CSS-Präprozessor-Versionen zur Verfügung. 
 Eine Fehlersuche ist dann aufwendig.

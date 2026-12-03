@@ -289,7 +289,7 @@ a translation from domain other than `default`:
 
 Contao's translations can also be accessed just as any other Symfony translation
 using Twig tags and filters. For more details refer to the
-[translations section](/framework/templates/creating-templates#translations) of
+[translations section]({{% relref "/framework/templates/creating-templates#translations" %}}) of
 the Contao Twig documentation.
 
 ```twig
@@ -332,8 +332,8 @@ In all cases the translation _keys_ remain the same as in the regular Contao tra
 (same as in the XLIFF case).
 
 
-[ContaoHistory]: /#history
+[ContaoHistory]: {{% relref "/#history" %}}
 [SymfonyTranslations]: https://symfony.com/doc/current/translation.html
-[dca]: /framework/dca/
+[dca]: {{% relref "/framework/dca" %}}
 [TwigTranslations]: https://symfony.com/doc/current/translation/templates.html
-[contaoConfig]: /getting-started/starting-development/#contao-configuration-translations
+[contaoConfig]: {{% relref "/getting-started/starting-development#contao-configuration-translations" %}}

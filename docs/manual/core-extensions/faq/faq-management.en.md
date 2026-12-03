@@ -26,7 +26,7 @@ To create a new category click on New ![Create a new category]({{% asset "icons/
 
 ### Comments
 
-You already know the Contao comment function from the "News/Blog" extension or the content element with the same name [(Comments)](../../../article-management/content-elements/#comments). It is also available for FAQs.
+You already know the Contao comment function from the "News/Blog" extension or the content element with the same name [(Comments)]({{% relref "/article-management/content-elements#comments" %}}). It is also available for FAQs.
 
 **Enable comments:** Here you can activate the comment function for the category.
 
@@ -180,7 +180,7 @@ Attachments are files that are linked to an FAQ. These files are offered for dow
 
 **Disable comments:** Here you deactivate the comment function for a question.
 
-{{< version-tag "5.6" >}} **Search indexer:** Here you can specify whether the FAQ page should be included or excluded from the internal [website search](/en/layout/module-management/website-search/). By default, FAQ pages inherit the search indexer setting from the page that contains the "FAQ reader" module. If necessary, this behavior can be adjusted per FAQ page:
+{{< version-tag "5.6" >}} **Search indexer:** Here you can specify whether the FAQ page should be included or excluded from the internal [website search]({{% relref "/layout/module-management/website-search" %}}). By default, FAQ pages inherit the search indexer setting from the page that contains the "FAQ reader" module. If necessary, this behavior can be adjusted per FAQ page:
 
 - **Default:** Indexing according to the search indexer setting from the page with the "FAQ reader" module. If no selection has been made there (-), indexing takes place according to the setting of the metadata robots tag.
 - **Always index:** Include the FAQ page, even if it has the robots tag *noindex* or the page with the "FAQ reader" module has a different setting.

@@ -26,10 +26,10 @@ Für unser Beispiel verwenden wir das Contao-Logo im SVG-Format (`contao.svg`):
 ```
 
 Kopiere die SVG-Datei hierzu in ein als »Öffentlich« gekennzeichnetes Verzeichnis unterhalb von »files«. Genau wie bei 
-anderen Bild-Formaten wird dir innerhalb der [Dateiverwaltung](/de/dateiverwaltung/) eine Vorschau angezeigt.
+anderen Bild-Formaten wird dir innerhalb der [Dateiverwaltung]({{% relref "/file-manager" %}}) eine Vorschau angezeigt.
 
-Anschließend kannst du die SVG-Datei u. a. im [Inhaltselement](/de/artikelverwaltung/inhaltselemente/) vom Typ "Bild" 
-auswählen. Optional können hier auch die Einstellungen für die »[Bildgröße](/de/artikelverwaltung/inhaltselemente/#bild)«, 
+Anschließend kannst du die SVG-Datei u. a. im [Inhaltselement]({{% relref "/article-management/content-elements" %}}) vom Typ "Bild" 
+auswählen. Optional können hier auch die Einstellungen für die »[Bildgröße]({{% relref "/article-management/content-elements#bild" %}})«, 
 analog zu anderen Bild-Formaten, festgelegt werden. Contao erstellt folgenden Quelltext:
 
 ```html
@@ -40,7 +40,7 @@ analog zu anderen Bild-Formaten, festgelegt werden. Contao erstellt folgenden Qu
 </div>
 ```
 
-Mit unterschiedlichen Einstellungen der »[Bildgröße](/de/artikelverwaltung/inhaltselemente/#bild)« 
+Mit unterschiedlichen Einstellungen der »[Bildgröße]({{% relref "/article-management/content-elements#bild" %}})« 
 erhalten wir folgende Darstellung(en) über das »`img`« HTML-Element:
 
 ![SVG Contao Brand 40px]({{% asset "images/manual/guides/de/svg/contao-gray.svg" %}}?width=40px)
@@ -55,12 +55,12 @@ Die Einbindung von SVG-Dateien über das HTML-Element »`img`« ist eine Variant
 wenn du die SVG-Datei »`inline`« einsetzt. Der Inhalt der SVG-Datei »`<svg>...</svg>`« wird dabei direkt im 
 HTML-Quelltext hinterlegt. In dieser Form kannst du dann die Darstellung mit CSS-Angaben beeinflussen.
 
-Zur Umsetzung benutzen wir ein [Template](/de/layout/templates) zusammen mit dem 
-[Insert-Tag](/de/artikelverwaltung/insert-tags/#include-elemente) `{{file::*}}`. Erstelle dir ein neues 
+Zur Umsetzung benutzen wir ein [Template]({{% relref "/layout/templates" %}}) zusammen mit dem 
+[Insert-Tag]({{% relref "/article-management/insert-tags#include-elemente" %}}) `{{file::*}}`. Erstelle dir ein neues 
 Template »mysvgicon.html5« im Verzeichnis »mysvgfolder« unterhalb des Verzeichnis »Templates« und kopiere den vollständigen 
 SVG-Code in die Template-Datei. 
 
-Anschließend kannst du die Datei in einem [Inhaltselement](/de/artikelverwaltung/inhaltselemente/) über das 
+Anschließend kannst du die Datei in einem [Inhaltselement]({{% relref "/article-management/content-elements" %}}) über das 
 Insert-Tag `{{file::mysvgfolder/mysvgicon.html5}}` einbinden und mit CSS-Angaben kontrollieren. Die Ausgabe 
 bei Nutzung innerhalb des Inhaltslements vom Typ »Text« (verkürzt):
 
@@ -118,10 +118,10 @@ CSS-KLasse »ce_text«. Wenn du gezielt das SVG-Symbol ändern möchtest:
 ## Das »{{file::*}}« Insert-Tag mit Argument
 
 Mit CSS kannst du deine »inline« verwendeten SVG-Dateien farblich gestalten. Möchtest du ohne weitere CSS Anpassungen 
-gezielt eine SVG-Datei über das [Inhaltselement](/de/artikelverwaltung/inhaltselemente/) 
+gezielt eine SVG-Datei über das [Inhaltselement]({{% relref "/article-management/content-elements" %}}) 
 ändern? 
 
-Das [Insert-Tag](/de/artikelverwaltung/insert-tags/#include-elemente) `{{file::*}}` unterstützt die Übergabe von 
+Das [Insert-Tag]({{% relref "/article-management/insert-tags#include-elemente" %}}) `{{file::*}}` unterstützt die Übergabe von 
 Argumenten. Du kannst hierüber z. B. den Farbwert definieren:
 
 `{{file::mysvgfolder/mysvgicon.html5?color=#ff0000}}`

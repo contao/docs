@@ -10,28 +10,28 @@ tags:
    - "Seitenstruktur"
 ---
 
-Du hast die [Contao Installation](../../installation) abgeschlossen und kannst jetzt deine Startseite erstellen. 
-Hierzu werden lediglich drei Schritte benötigt: Ein [Theme](../../theme-manager/themes-verwalten) mit 
-[Seitenlayout](../../theme-manager/seitenlayouts-verwalten) anlegen, den 
-[Webseiten Startpunkt](../../seitenstruktur/seiten-als-zentrale-elemente/#seitentypen) mit deinem Seitenlayout 
+Du hast die [Contao Installation]({{% relref "/installation" %}}) abgeschlossen und kannst jetzt deine Startseite erstellen. 
+Hierzu werden lediglich drei Schritte benötigt: Ein [Theme]({{% relref "/layout/theme-manager/manage-themes" %}}) mit 
+[Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts" %}}) anlegen, den 
+[Webseiten Startpunkt]({{% relref "/site-structure/pages-as-central-elements#seitentypen" %}}) mit deinem Seitenlayout 
 verknüpfen und abschließend die Startseite mit Inhalten erstellen.
 
 ## Ein neues Theme anlegen
 
-Zunächst benötigst du ein Contao Theme. Beim ersten Aufruf des [Theme-Manager](../../theme-manager) nach der Installation
+Zunächst benötigst du ein Contao Theme. Beim ersten Aufruf des [Theme-Manager]({{% relref "/layout/theme-manager" %}}) nach der Installation
 sollten noch keine Themes existieren. Das Theme erstellst du über das Icon ![Neu]({{% asset "icons/new.svg" %}}?classes=icon) `Neu`. 
-Weitere Informationen hierzu findest du unter [Themes konfigurieren](../../theme-manager/themes-verwalten/#themes-konfigurieren). 
+Weitere Informationen hierzu findest du unter [Themes konfigurieren]({{% relref "/layout/theme-manager/manage-themes#themes-konfigurieren" %}}). 
 
 Für unser erstes Theme sind hier lediglich die Angaben `Theme-Titel` und `Autor` notwendig. Als Beispiel 
 erstellen wir ein Theme mit Namen `Demo`. Im Anschluss kannst du hier jederzeit dein vorhandenes Theme 
-[verwalten](../../theme-manager/themes-verwalten) und Änderungen vornehmen.
+[verwalten]({{% relref "/layout/theme-manager/manage-themes" %}}) und Änderungen vornehmen.
 
 ![Neues Theme im Theme-Manager]({{% asset "images/manual/guides/de/first-page/neues-theme-im-theme-manager.png" %}}?classes=shadow)
 
 
 ## Ein neues Seitenlayout im Theme anlegen
 
-Du musst nun ein [Seitenlayout](../../theme-manager/seitenlayouts-verwalten) innerhalb deines Themes anlegen. Die 
+Du musst nun ein [Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts" %}}) innerhalb deines Themes anlegen. Die 
 Einstellungen erreichst du über das Icon ![Die Seitenlayouts des Theme bearbeiten]({{% asset "icons/layout.svg" %}}?classes=icon) für `Seitenlayouts`. 
 
 ![Die Seitenlayouts des Themes aufrufen]({{% asset "images/manual/guides/de/first-page/die-seitenlayouts-des-themes-aufrufen.png" %}}?classes=shadow)
@@ -121,7 +121,7 @@ Seiten kannst du den Wünschen entsprechend benennen: z. B. »kontakt« oder »i
 ## Den Artikel der Startseite bearbeiten
 
 Wähle in der linken Navigation im Bereich `Inhalte` den Link `Artikel`. Mit der Auswahl `Alle umschalten` erhältst du
-die untere Darstellung. Contao hat unterhalb deiner Startseite einen [Artikel](../../artikelverwaltung/artikel) mit 
+die untere Darstellung. Contao hat unterhalb deiner Startseite einen [Artikel]({{% relref "/article-management/articles" %}}) mit 
 gleichem Namen erstellt. Wähle im Artikel das Icon ![Bearbeiten]({{% asset "icons/edit.svg" %}}?classes=icon) für `Artikel bearbeiten` 
 zur Erstellung neuer Inhalte aus.
 
@@ -136,7 +136,7 @@ den Artikel bereits jetzt [veröffentlichen](#den-artikel-veroeffentlichen) oder
 ## Neue Inhalte im Artikel erstellen
 
 Du befindest dich nun im Bereich `Inhaltselemente` des `Artikels`. Wähle das Icon ![Neu]({{% asset "icons/new.svg" %}}?classes=icon) `Neu`, 
-um ein neues [Inhaltselement](../../artikelverwaltung/inhaltselemente) zu erstellen. Contao fragt dich nach der Position, 
+um ein neues [Inhaltselement]({{% relref "/article-management/content-elements" %}}) zu erstellen. Contao fragt dich nach der Position, 
 an der das Inhaltselement eingefügt werden soll. Wähle hier die Auswahl, die Contao vorschlägt.
 
 Über den `Elementtyp` können die verfügbaren Inhaltselemente selektiert werden. Die Voreinstellung ist vom Typ `Text`. 

@@ -668,7 +668,7 @@ parameters:
 ```
 
 
-[Contao_ME]: ../../getting-started/initial-setup/managed-edition
+[Contao_ME]: {{% relref "/getting-started/initial-setup/managed-edition" %}}
 [SymfonyFlex]: https://symfony.com/doc/current/setup.html#symfony-flex
 [SymfonyProxies]: https://symfony.com/doc/current/deployment/proxies.html
 [SymfonySwiftmailer]: https://symfony.com/doc/4.4/reference/configuration/swiftmailer.html

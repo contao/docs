@@ -9,7 +9,7 @@ aliases:
 weight: 20
 ---
 
-Wie schon im Abschnitt, [Contao im Schnelldurchlauf](../../../einleitung/contao-im-schnelldurchlauf/), erwähnt 
+Wie schon im Abschnitt, [Contao im Schnelldurchlauf]({{% relref "/introduction/contao-quickstart" %}}), erwähnt 
 wurde, sind Cascading Stylesheets, kurz CSS, das Mittel der Wahl bei der Formatierung von Webseiten. Falls du also 
 nicht zumindest über Grundkenntnisse in CSS verfügst, solltest du dir diese spätestens jetzt aneignen, denn die 
 Erstellung bzw. Anpassung eines Themes ist ohne CSS-Kenntnisse nicht möglich.

@@ -227,8 +227,8 @@ In Twig you can use the filter `csp_inline_styles`. See the following example fr
 
 [CSPWebsite]: https://content-security-policy.com/
 [CSPMDN]: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
-[ResponseContext]: /framework/response-context/
+[ResponseContext]: {{% relref "/framework/response-context" %}}
 [CSPNonce]: https://content-security-policy.com/nonce/
 [CSPHash]: https://content-security-policy.com/hash/
-[BundleConfig]: /reference/config/
+[BundleConfig]: {{% relref "/reference/config" %}}
 [CspPageSettings]: https://docs.contao.org/manual/en/site-structure/website-root/#content-security-policy

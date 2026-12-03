@@ -118,7 +118,7 @@ preview.php` in the URL.
 **Copy URL:** When you click on the link, the URL without `preview.php` is copied to the clipboard and can be pasted at 
 the desired position.
 
-**Share URL:** When you click on the link, the back end will open in a new window and you can [activate the link](../../system/preview-links/).
+**Share URL:** When you click on the link, the back end will open in a new window and you can [activate the link]({{% relref "/system/preview-links" %}}).
 
 **Member:** If you have set up a protected area on your website and you want to preview for a specific
 member, you can enter the username.

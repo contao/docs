@@ -21,7 +21,7 @@ eine bestimmte URL verweisen.
 **Quelldatei:** Hier wählst du das zu verwendende Bild aus.
 
 **Bildgröße:** Hier kannst du die Abmessungen des Bildes vorgeben. Weitere Informationen dazu findest du im 
-Abschnitt [Text](/de/artikelverwaltung/inhaltselemente/text-elemente/#bildeinstellungen).
+Abschnitt [Text]({{% relref "/article-management/content-elements/text-elements#bildeinstellungen" %}}).
 
 **Großansicht/Neues Fenster:** Ist diese Option gewählt, wird das Bild beim Anklicken in seiner Originalgröße 
 geöffnet. Diese Option steht bei verlinkten Bildern nicht zur Verfügung.
@@ -93,7 +93,7 @@ wurden, werden sie bei der Aktivierung nicht angezeigt.
 ### Bildeinstellungen
 
 **Bildgröße:** Hier kannst du die Abmessungen des Bildes vorgeben. Weitere Informationen dazu findest du im 
-Abschnitt [Text](/de/artikelverwaltung/inhaltselemente/text-elemente/#bildeinstellungen).
+Abschnitt [Text]({{% relref "/article-management/content-elements/text-elements#bildeinstellungen" %}}).
 
 **Vorschaubilder pro Reihe:** Hier legst du die Anzahl der Vorschaubilder pro Reihe fest.
 
@@ -245,7 +245,7 @@ eingeben.
 **Quelldatei:** Hier wählst du ein Bild aus der Dateiübersicht.
 
 **Bildgröße:** Hier kannst du die Abmessungen des Bildes vorgeben. Weitere Informationen dazu findest du im
-Abschnitt [Text](/de/artikelverwaltung/inhaltselemente/text-elemente/#bildeinstellungen).
+Abschnitt [Text]({{% relref "/article-management/content-elements/text-elements#bildeinstellungen" %}}).
 
 
 ### Template-Einstellungen
@@ -318,7 +318,7 @@ deaktivieren.
 **Quelldatei:** Hier wählst du ein Bild aus der Dateiübersicht.
 
 **Bildgröße:** Hier kannst du die Abmessungen des Bildes vorgeben. Weitere Informationen dazu findest du im 
-Abschnitt [Text](/de/artikelverwaltung/inhaltselemente/text-elemente/#bildeinstellungen).
+Abschnitt [Text]({{% relref "/article-management/content-elements/text-elements#bildeinstellungen" %}}).
 
 
 ### Template-Einstellungen

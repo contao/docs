@@ -8,7 +8,7 @@ aliases:
 ---
 
 
-Wenn du dich in der [Frontend-Vorschau](../../administrationsbereich/aufruf-und-aufbau-des-backends/#der-vorschaubereich) 
+Wenn du dich in der [Frontend-Vorschau]({{% relref "/administration-area/accessing-and-structure-of-the-backend#der-vorschaubereich" %}}) 
 befindest, kannst du einen Vorschau-Link anlegen.
 
 **Ziel-URL:** Die Frontend-URL, die freigegeben werden soll.

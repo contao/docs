@@ -19,10 +19,10 @@ Like a PHP template, a Twig template is used to output a module, content element
 
 {{% notice info %}}
 Twig templates consistently rely on the powerful template structuring and reuse methods, such as
-[Extend](reuse/#extend),
+[Extend]({{% relref "/layout/templates/twig/twig-template-reuse#extend" %}}),
 [Include](https://docs.contao.org/dev/framework/templates/creating-templates/#includes),
 [Embed](https://docs.contao.org/dev/framework/templates/creating-templates/#embeds),
-[Horizontal reuse](reuse/#horizontal-reuse) or
+[Horizontal reuse]({{% relref "/layout/templates/twig/twig-template-reuse#horizontal-reuse" %}}) or
 [Macros](https://docs.contao.org/dev/framework/templates/creating-templates/#macros).
 Therefore, templates should no longer be completely overwritten, as was often common or necessary with PHP templates.   
 Within the manual, we will only cover the most important technique - extending Twig templates for Contao in more detail.

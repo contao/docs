@@ -7,7 +7,7 @@ aliases:
 weight: 20
 ---
 
-As already mentioned in the section, [Contao quickstart](/en/introduction/contao-quickstart/), cascading stylesheets, 
+As already mentioned in the section, [Contao quickstart]({{% relref "/introduction/contao-quickstart" %}}), cascading stylesheets, 
 CSS for short, are the formatting tool of choice for formatting web pages. If you don't have at least some basic 
 knowledge of CSS, you should learn it now, because creating or adapting a theme is not possible without CSS knowledge.
 

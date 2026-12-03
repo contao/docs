@@ -41,7 +41,7 @@ verwalten.
 
 ### Systemvoraussetzungen
 
-Die Systemvoraussetzungen entsprechen grundsätzlich denen von [Contao](../../installation/systemvoraussetzungen). Der 
+Die Systemvoraussetzungen entsprechen grundsätzlich denen von [Contao]({{% relref "/installation/system-requirements" %}}). Der 
 Contao Manager prüft automatisch, ob die Anforderungen erfüllt sind.
 
 Für die neuste Version benötigst du:
@@ -112,8 +112,8 @@ Auflösung der Abhängigkeiten an einen Cloud-Dienst der [Contao Association](ht
 
 
 Nach der erfolgreichen Grundkonfiguration kann nun 
-[Contao installiert](../contao-installieren/#contao-mit-dem-contao-manager-installieren) werden. Der
-[Quickstart](../../installation/quickstart/) zeigt alle Schritte mit Screenshots.
+[Contao installiert]({{% relref "/installation/install-contao#contao-mit-dem-contao-manager-installieren" %}}) werden. Der
+[Quickstart]({{% relref "/installation/quickstart" %}}) zeigt alle Schritte mit Screenshots.
 
 
 ## Häufige Fragen zum Contao Manager {#haeufige-fragen-zum-contao-manager}
@@ -175,7 +175,7 @@ Der Manager erkennt bei der Grundinstallation, dass bereits Contao installiert i
 
 ### Kann ich die ».phar« Datei umbenennen?
 Ja. Du kannst einen beliebigen Dateinamen verwenden. Allerdings ist der Contao Manager dann nicht mehr über das Backend erreichbar.
-In diesem Fall kannst du die [config.yaml](/de/system/einstellungen/#config-yml) entsprechend anpassen. Anschließend musst du über den 
+In diesem Fall kannst du die [config.yaml]({{% relref "/system/settings#config-yml" %}}) entsprechend anpassen. Anschließend musst du über den 
 Contao Manager (»Systemwartung« > »Prod.-Cache erneuern«) oder über die Konsole einmalig den Anwendungs-Cache leeren.
 
 ```yaml

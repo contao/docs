@@ -33,9 +33,9 @@ den Zugriff auf einzelne Elemente bei Bedarf einschränken.
 
 {{< version "5.3" >}}
 
-Wenn du einer dieser Elementtypen [Akkordeon](/de/artikelverwaltung/inhaltselemente/verschiedenes/#akkordeon), 
-[Elementgruppe ](/de/artikelverwaltung/inhaltselemente/verschiedenes/#elementgruppe) und 
-[Content-Slider](/de/artikelverwaltung/inhaltselemente/verschiedenes/#content-slider) auswählst, erstellst du ein verschachteltes Inhaltselement. Früher musstest du ein
+Wenn du einer dieser Elementtypen [Akkordeon]({{% relref "/article-management/content-elements/miscellaneous#akkordeon" %}}), 
+[Elementgruppe ]({{% relref "/article-management/content-elements/miscellaneous#elementgruppe" %}}) und 
+[Content-Slider]({{% relref "/article-management/content-elements/miscellaneous#content-slider" %}}) auswählst, erstellst du ein verschachteltes Inhaltselement. Früher musstest du ein
 Umschlag Anfang und ein Umschlag Ende erstellen und darin wurde dann der Inhalt platziert.
 
 ![Die Zeit vor den verschachtelten Elementen]({{% asset "images/manual/article-management/de/die-zeit-vor-den-verschachtelten-elementen.png" %}}?classes=shadow)

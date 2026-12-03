@@ -14,7 +14,7 @@ If you want to update the extension "terminal42/contao-easy\_themes", switch to 
 
 ![Update extensions in Contao Manager]({{% asset "images/manual/installation/en/update-extensions-in-contao-manager.png" %}}?classes=shadow)
 
-Once the Contao Manager has updated the extension(s), you have to run the [Contao-Installtool](../contao-installtool/) to update the database if necessary.
+Once the Contao Manager has updated the extension(s), you have to run the [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) to update the database if necessary.
 
 ## Update via the command line
 
@@ -62,4 +62,4 @@ php-http/httplug            v1.1.0 v2.0.0  HTTPlug, the HTTP client abstraction 
 sensiolabs/security-checker v5.0.3 v6.0.2  A security checker for your composer.lock
 ```
 
-Once the update of the extension(s) is complete, you need to  run the [Contao-Installtool](../contao-installtool/) to update the database if necessary.
+Once the update of the extension(s) is complete, you need to  run the [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) to update the database if necessary.

@@ -7,7 +7,7 @@ aliases:
 ---
 
 {{% notice warning %}}
-This article covers legacy PHP templates. For modern templates, follow the [Twig documentation ](/framework/templates/).
+This article covers legacy PHP templates. For modern templates, follow the [Twig documentation ]({{% relref "/framework/templates" %}}).
 {{% /notice %}}
 
 A template is mainly composed of HTML and PHP code. It is used to structure a

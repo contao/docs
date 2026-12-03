@@ -223,6 +223,6 @@ Das Standard-Template generiert folgenden HTML-Code:
 ```
 
 Ein Beispiel für die Verwendung der Daten im Template findest du in der 
-[Beschreibung des Inhalts-Elements Individuelles Template](../../../artikelverwaltung/inhaltselemente/include-elemente/#individuelles-template).
+[Beschreibung des Inhalts-Elements Individuelles Template]({{% relref "/article-management/content-elements/include-elements#individuelles-template" %}}).
 
 

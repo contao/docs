@@ -12,7 +12,7 @@ weight: 28
 
 ## Akkordeon
 
-**Hierbei handelt es sich um ein [verschachteltes Inhaltselement](/de/artikelverwaltung/inhaltselemente/#verschachtelte-inhaltselemente).**
+**Hierbei handelt es sich um ein [verschachteltes Inhaltselement]({{% relref "/article-management/content-elements#verschachtelte-inhaltselemente" %}}).**
 
 Der Akkordeon-Effekt erlaubt das Anlegen mehrerer Abschnitte, von denen jeweils nur einer geöffnet ist. Wird ein
 anderer Abschnitt ausgewählt, schließt sich der erste automatisch. Als Vorlage für die Umsetzung in Contao dient dabei 
@@ -65,7 +65,7 @@ Das Element generiert folgenden HTML-Code:
 
 ## Elementgruppe
 
-**Hierbei handelt es sich um ein [verschachteltes Inhaltselement](/de/artikelverwaltung/inhaltselemente/#verschachtelte-inhaltselemente).**
+**Hierbei handelt es sich um ein [verschachteltes Inhaltselement]({{% relref "/article-management/content-elements#verschachtelte-inhaltselemente" %}}).**
 
 Mit Elementgruppen kannst du Inhalte gruppieren und damit die Übersichtlichkeit in Backend erhöhen. Du kannst dieses 
 Element auch verwenden, wenn du ein einzelnes Kindelement im Content-Slider bzw. Akkordeon mit mehreren 
@@ -98,7 +98,7 @@ Das Element generiert folgenden HTML-Code:
 
 ## Content-Slider
 
-**Hierbei handelt es sich um ein [verschachteltes Inhaltselement](/de/artikelverwaltung/inhaltselemente/#verschachtelte-inhaltselemente).**
+**Hierbei handelt es sich um ein [verschachteltes Inhaltselement]({{% relref "/article-management/content-elements#verschachtelte-inhaltselemente" %}}).**
 
 Mit dem Inhaltselement »Content-Slider« wird aus verschiedenen Inhaltselementen ein Slider erstellt. Als Vorlage für die 
 Umsetzung in Contao dient dabei das Paket [Swiper](https://swiperjs.com/).

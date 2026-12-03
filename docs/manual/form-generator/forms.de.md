@@ -19,7 +19,7 @@ Ohne Angaben eines eigenen SMTP-Servers werden die Daten über [Sendmail](https:
 versendet, was zu Problemen führen kann.
 
 {{% notice note %}}
-Wir empfehlen den Versand über das [E-Mail-Transportprotkoll (SMTP)](../../system/einstellungen/#smtp-versand).
+Wir empfehlen den Versand über das [E-Mail-Transportprotkoll (SMTP)]({{% relref "/system/settings#smtp-versand" %}}).
 {{% /notice %}}
 
 

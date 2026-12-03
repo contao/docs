@@ -75,8 +75,8 @@ einfachen [Installation]({{% relref "install-extensions.de.md" %}}) zur Verfügu
 Du bist nicht auf die Nutzung des »Contao-Grid« angewiesen. Mit dem 
 »[CSS-Grid-Layout](https://developer.mozilla.org/de/docs/Web/CSS/CSS_Grid_Layout)« kannst du jederzeit entsprechende
 Darstellungen über deine eigenen CSS-Angaben umsetzen. Angenommen du benötigst in 
-einem »[Artikel](/de/artikelverwaltung/artikel/)« zwei oder mehrere Inhaltselemente vom Typ 
-»[Text](/de/artikelverwaltung/inhaltselemente/#text)« und möchtest diese jeweils in zwei Spalten aufteilen.
+einem »[Artikel]({{% relref "/article-management/articles" %}})« zwei oder mehrere Inhaltselemente vom Typ 
+»[Text]({{% relref "/article-management/content-elements#text" %}})« und möchtest diese jeweils in zwei Spalten aufteilen.
 
 Zur Grid-Definition wird immer ein umschließender HTML-Container benötigt. Dieser liegt uns in Form des Artikels bereits
 vor. Die Inhaltselemente werden im Artikel, in der jeweiligen Reihenfolge, untereinander aufgeführt. 
@@ -109,7 +109,7 @@ der Artikel Einstellungen. Anschließend erstellst du dir zwei oder mehrere Inha
 {{< /tabs >}}
 
 Falls du ein Grid nur gezielt innerhalb einzelner Bereiche eines Artikels setzen möchtest, kannst du die umschließenden
-HTML-Container mit dem Inhaltselement vom Typ »[HTML](/de/artikelverwaltung/inhaltselemente/#html)« realisieren. 
+HTML-Container mit dem Inhaltselement vom Typ »[HTML]({{% relref "/article-management/content-elements#html" %}})« realisieren. 
 Erstelle dir hierzu zwei entsprechende Inhaltselemente mit den Angaben »&lt;div class="mygrid"&gt;« und »&lt;/div&gt;«.
 Deine Text-Elemente müssen sich dann innerhalb dieser beiden Inhaltselemente vom Typ »HTML« befinden.
  

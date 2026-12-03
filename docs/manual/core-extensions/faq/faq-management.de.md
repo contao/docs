@@ -35,7 +35,7 @@ wird. Die Zielseite sollte das Modul »FAQ-Leser« enthalten, um die Antwort auf
 ### Kommentare
 
 Die Contao-Kommentarfunktion kennst du bereits von der »News/Blog«-Erweiterung bzw. dem gleichnamigen 
-[Inhaltselement (Kommentare)](../../../artikelverwaltung/inhaltselemente/#kommentare). Sie steht auch für FAQs zur 
+[Inhaltselement (Kommentare)]({{% relref "/article-management/content-elements#kommentare" %}}). Sie steht auch für FAQs zur 
 Verfügung.
 
 **Kommentare aktivieren:** Hier aktivierst du die Kommentarfunktion für die Kategorie..
@@ -221,7 +221,7 @@ Download angeboten.
 
 **Kommentare deaktivieren:** Hier deaktivierst du die Kommentarfunktion für eine Frage.
 
-{{< version-tag "5.6" >}} **Suchindexierer:** Hier kannst du festlegen, ob die FAQ-Seite bei der internen [Website-Suche](/de/layout/modulverwaltung/website-suche/) einbezogen oder ausgeschlossen werden soll. Standardmäßig erben FAQ-Seiten die Suchindexierer-Einstellung von der Seite, die das »FAQ-Leser«-Modul enthält. Bei Bedarf lässt sich dieses Verhalten pro FAQ-Seite anpassen:
+{{< version-tag "5.6" >}} **Suchindexierer:** Hier kannst du festlegen, ob die FAQ-Seite bei der internen [Website-Suche]({{% relref "/layout/module-management/website-search" %}}) einbezogen oder ausgeschlossen werden soll. Standardmäßig erben FAQ-Seiten die Suchindexierer-Einstellung von der Seite, die das »FAQ-Leser«-Modul enthält. Bei Bedarf lässt sich dieses Verhalten pro FAQ-Seite anpassen:
 
 - **Standard (-):** Indizierung gemäß der Suchindexierer-Einstellung von der Seite mit dem »FAQ-Leser«-Modul. Falls dort keine Auswahl getroffen wurde (-), erfolgt die Indizierung gemäß der Einstellung des Metadaten-Robots-Tags.
 - **Immer indizieren:** Die FAQ-Seite einbeziehen, auch wenn sie den Robots-Tag *noindex* hat oder die Seite mit dem »FAQ-Leser«-Modul andere Einstellungen hat.

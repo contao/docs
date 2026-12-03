@@ -202,5 +202,5 @@ The default template generates the following HTML code:
 ```
 
 See the the 
-[Custom Template content element description](../../../article-management/content-elements/include-elements/#custom-template) 
+[Custom Template content element description]({{% relref "/article-management/content-elements/include-elements#custom-template" %}}) 
 for an example on how to use the data in the template.

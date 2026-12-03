@@ -1122,6 +1122,6 @@ class SelectButtonsCallbackListener
 ```
 {{% /expand %}}
 
-[hooks]: /framework/hooks/
-[registerCallbacks]: /framework/dca/#registering-callbacks
-[DcaListOperations]: /reference/dca/list/#operations
+[hooks]: {{% relref "/framework/hooks" %}}
+[registerCallbacks]: {{% relref "/framework/dca#registering-callbacks" %}}
+[DcaListOperations]: {{% relref "/reference/dca/list#operations" %}}

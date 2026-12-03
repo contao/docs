@@ -14,7 +14,7 @@ text as return value or `false` if the flag was not handled.
 
 {{% notice note %}}
 Using the `insertTagFlags` hook has been deprecated and will no longer work in Contao 6. See
-[here](/framework/insert-tags/#register-custom-insert-tag-flags) on how to register custom insert tag flags.
+[here]({{% relref "/framework/insert-tags#register-custom-insert-tag-flags" %}}) on how to register custom insert tag flags.
 {{% /notice %}}
 
 

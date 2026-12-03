@@ -410,5 +410,5 @@ See also [Symfony's documentation][esi] on _Edge Side Includes_.
 [2]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching
 [3]: https://foshttpcachebundle.readthedocs.io/en/latest/
 [4]: https://symfony.com/doc/current/components/http_kernel.html
-[5]: /reference/dca/callbacks/#config-oninvalidate-cache-tags
+[5]: {{% relref "/reference/dca/callbacks#config-oninvalidate-cache-tags" %}}
 [esi]: https://symfony.com/doc/current/http_cache/esi.html

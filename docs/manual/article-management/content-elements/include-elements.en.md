@@ -37,7 +37,7 @@ Alias elements use the same HTML markup as the original element.
 ## Form
 
 The content element "Form" adds a form to the article. For information on creating and managing forms, see the 
-[Form Generator](/en/form-generator/) section.
+[Form Generator]({{% relref "/form-generator" %}}) section.
 
 
 ### Include settings
@@ -48,7 +48,7 @@ The content element "Form" adds a form to the article. For information on creati
 ## Module
 
 The content element "Module" adds a frontend module to the article. You already know how to create and configure modules 
-from the section [Module Management](/en/layout/module-management/).
+from the section [Module Management]({{% relref "/layout/module-management" %}}).
 
 
 ### Include settings

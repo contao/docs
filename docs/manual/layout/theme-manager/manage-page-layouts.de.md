@@ -151,7 +151,7 @@ Verfügung.
 | Formulare                | Grundlegende Formatierung von Formular-Elementen und Schaltflächen.                                                                              |
 | Icons                    | Grundlegende Icons for Downloads und Dateianhänge.                                                                                               |
 
-**Interne Stylesheets:** Hier kannst du dem Layout [interne Stylesheets](../stylesheets-verwalten/) hinzufügen.
+**Interne Stylesheets:** Hier kannst du dem Layout [interne Stylesheets]({{% relref "/layout/theme-manager/manage-stylesheets" %}}) hinzufügen.
  
 **Externe Stylesheets:** Hier kannst du externe CSS-, SCSS- oder LESS-Dateien aus dem Dateisystem hinzufügen.
 

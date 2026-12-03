@@ -137,7 +137,7 @@ rights will be inherited from a parent page.
 **Access rights**: Here you assign the rights to the individual access levels.
 
 For more information on the permissions system and the configuration of users and user groups, see the
-[system settings](/en/system/settings/) page.
+[system settings]({{% relref "/system/settings" %}}) page.
 
 
 ## Expert settings

@@ -63,7 +63,7 @@ the [command line](#installation-via-the-command-line).
 2. Search for the extension you want to install, then click "Add".
 3. Repeat step 2 if you want to add more extensions.
 4. Open the "Packages" tab and click "Apply changes" to start the installation process.
-5. Once finished, run the [Contao install tool](../contao-installtool/) to update the database.
+5. Once finished, run the [Contao install tool]({{% relref "/installation/contao-installtool" %}}) to update the database.
 
 {{% notice note %}}
 The installation process may take several minutes. Details about the running process can be displayed by clicking on the
@@ -81,7 +81,7 @@ If you want to install the extension `terminal42/contao-easy_themes`, enter "Eas
 
 ![Installing extensions in Contao Manager]({{% asset "images/manual/installation/en/install-package-in-contao-manager.png" %}}?classes=shadow)
 
-Once finished, run the [Contao install tool](../contao-installtool/) to update the database. The extension is now ready
+Once finished, run the [Contao install tool]({{% relref "/installation/contao-installtool" %}}) to update the database. The extension is now ready
 to be used.
 
 ![Extensions installed in Contao Manager]({{% asset "images/manual/installation/en/package-installed-in-the-contao-manager.png" %}}?classes=shadow)
@@ -92,7 +92,7 @@ to be used.
 2. Navigate to your project's root directory.
 3. Run `php composer.phar require <extension>` to install a single extension or `php composer.phar require <extension1> <extension2> …`
    to install multiple extensions.
-4. Once finished, run `contao:migrate` or use the [Contao install tool](../contao-installtool/) to update the database.
+4. Once finished, run `contao:migrate` or use the [Contao install tool]({{% relref "/installation/contao-installtool" %}}) to update the database.
 
 #### Example
 We log in and navigate to the project root.
