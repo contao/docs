@@ -76,7 +76,7 @@ Beim Anklicken werden deine Eingaben gespeichert, und du gelangst direkt zur Bea
 
 **Speichern und zurück:** Beim Klick auf diese Schaltfläche werden deine Eingaben gespeichert, und das Formular 
 geschlossen. Du wirst auf die übergeordnete Seite weitergeleitet, also z. B. von einem Inhaltselement direkt zur 
-Artikelübersicht.
+Artikelübersicht. {{< version "5.7" >}} Diese Funktion existiert nicht mehr.
 
 Zu den [Tastaturkürzel im Bearbeitungsmodus]({{% relref "/administration-area/back-end-keyboard-shortcuts#tastaturkuerzel-im-bearbeitungsmodus" %}}).
 

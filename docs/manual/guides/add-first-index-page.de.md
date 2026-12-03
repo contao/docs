@@ -140,7 +140,7 @@ um ein neues [Inhaltselement]({{% relref "/article-management/content-elements" 
 an der das Inhaltselement eingefügt werden soll. Wähle hier die Auswahl, die Contao vorschlägt.
 
 Über den `Elementtyp` können die verfügbaren Inhaltselemente selektiert werden. Die Voreinstellung ist vom Typ `Text`. 
-Für unser Beispiel befülle hier lediglich die Angaben `Überschrift` und `Text` und bestätige mit `Speichern und zurück`.
+Für unser Beispiel befülle hier lediglich die Angaben `Überschrift` und `Text` und bestätige mit `Speichern und schließen`.
 
 ![Das Inhaltselement Text]({{% asset "images/manual/guides/de/first-page/das-inhaltselement-text.png" %}}?classes=shadow)
 
