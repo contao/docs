@@ -378,6 +378,10 @@ automatically picked up by the template `Finder` and provided in the respective 
 end.
 {{% /example %}}
 
+To let users create variants for your own template groups in the Template Studio of the back end, see
+[adding a Create variant operation]({{% relref "/framework/templates/template-studio" %}}).
+
+
 #### Finder
 
 If, in your own code, you need to compile a list of templates, it can get quite cumbersome to loop through and filter
