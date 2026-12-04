@@ -378,8 +378,8 @@ automatically picked up by the template `Finder` and provided in the respective 
 end.
 {{% /example %}}
 
-To let users create variants for your own template groups in the back end, see
-[adding a Create variant operation to the Template Studio]({{% relref "/framework/templates/template-studio" %}}).
+To let users create variants for your own template groups in the Template Studio of the back end, see
+[adding a Create variant operation]({{% relref "/framework/templates/template-studio" %}}).
 
 
 #### Finder
