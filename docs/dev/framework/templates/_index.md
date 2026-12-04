@@ -38,6 +38,7 @@ All right! Get yourself a big coffee and start your deep-dive into the Contao-Tw
  2. [Architecture]({{% relref "/framework/templates/architecture" %}}) <span style="color:gray">— About the inner workings and how things are set up</span>
  3. [Creating templates]({{% relref "/framework/templates/creating-templates" %}}) <span style="color:gray">— How to use the various template features</span>
  4. [Debugging]({{% relref "/framework/templates/debugging" %}}) <span style="color:gray">— Problem-solving and developer experience</span>
+ 5. [Template Studio]({{% relref "/framework/templates/template-studio" %}}) - Adding operations for custom template groups
 
 {{% notice tip %}}
 If you already got some understanding of the system and want to get started quickly, please have a look at our
