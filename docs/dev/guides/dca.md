@@ -430,6 +430,9 @@ of the field to `1`, the child records will be grouped by their name's initial l
 
 ```php
 // contao/dca/tl_parts.php
+use Contao\Config;
+use Contao\DataContainer;
+
 $GLOBALS['TL_DCA']['tl_parts'] = [
     'config' => […],
     'list' => […],
@@ -448,7 +451,7 @@ $GLOBALS['TL_DCA']['tl_parts'] = [
         ],
         'name' => [
             'search' => true,
-            'flag' => 1,
+            'flag' => DataContainer::SORT_INITIAL_LETTER_ASC,
             'inputType' => 'text',
             'eval' => ['tl_class' => 'w50', 'maxlength' => 255, 'mandatory' => true],
             'sql' => ['type' => 'string', 'length' => 255, 'default' => '']
@@ -470,7 +473,7 @@ $GLOBALS['TL_DCA']['tl_parts'] = [
                 'tl_class' => 'clr',
                 'fieldType' => 'radio',
                 'filesOnly' => true,
-                'extensions' => \Contao\Config::get('validImageTypes'),
+                'extensions' => Config::get('validImageTypes'),
                 'mandatory' => true,
             ],
             'sql' => ['type' => 'binary', 'length' => 16, 'notnull' => false, 'fixed' => true]
@@ -572,7 +575,7 @@ $GLOBALS['TL_DCA']['tl_parts'] = [
         ],
         'name' => [
             'search' => true,
-            'flag' => 1,
+            'flag' => DataContainer::SORT_INITIAL_LETTER_ASC,
             'inputType' => 'text',
             'eval' => ['tl_class' => 'w50', 'maxlength' => 255, 'mandatory' => true],
             'sql' => ['type' => 'string', 'length' => 255, 'default' => '']

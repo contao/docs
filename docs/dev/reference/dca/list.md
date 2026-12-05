@@ -50,7 +50,7 @@ The `Contao\DataContainer` class provides constants for the various sorting mode
 // Records are displayed as tree (see site structure)
 'mode' => Contao\DataContainer::MODE_TREE, // 5
 
-//Sort by initial letter ascending
+// Sort by initial letter ascending
 'flag' => Contao\DataContainer::SORT_INITIAL_LETTER_ASC, // 1
 
 // Sort by initial letter descending
