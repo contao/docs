@@ -803,6 +803,38 @@ class MyService
 ```
 
 
+## HtmlDecoder
+
+The `contao.string.html_decoder` helps with dealing with content that is meant for HTML to be used in other places where
+you only want ah plain text representation and no HTML entities. E.g. for the title or description of the HTML document,
+or JSON-LD metadata.
+
+````php
+// src/MyService.php
+namespace App;
+
+use Contao\CoreBundle\String\HtmlDecoder;
+
+class MyService
+{
+    public function __construct(private readonly HtmlDecoder $htmlDecoder)
+    {
+    }
+
+    public function __invoke(): void
+    {
+        // …
+
+        // Converts input encoded data to plain text, optionally removing insert tags
+        $this->htmlDecoder->inputEncodedToPlainText($inputEncoded, true);
+
+        // Converts HTML data (e.g. from a RTE) to plain text, also optionally removing insert tags
+        $this->htmlDecoder->htmlToPlainText($htmlContent, true);
+    }
+}
+```
+
+
 [SimpleTokenUsage]: https://github.com/contao/contao/blob/5.x/core-bundle/tests/String/SimpleTokenParserTest.php
 [ExpressionLanguage]: https://symfony.com/doc/current/components/expression_language.html
 [ExpressionProvider]: https://symfony.com/doc/current/components/expression_language/extending.html#components-expression-language-provider

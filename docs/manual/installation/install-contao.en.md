@@ -136,6 +136,3 @@ You can use the following [command]({{% relref "/cli/user" %}}) on the [command 
 ```bash
 php vendor/bin/contao-console contao:user:create
 ``` 
-
-
-
