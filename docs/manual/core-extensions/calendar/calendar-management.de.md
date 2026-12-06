@@ -93,16 +93,38 @@ Seit Contao 4.4 wird diese Frage nur noch den Spambots »angezeigt«.
 Jeder Kalender kann auf Wunsch als RSS-Feed exportiert werden. RSS-Feeds sind XML-Dateien mit deinen Beiträgen, die mit 
 einem RSS-Reader abonniert und z. B. in eine andere Webseite eingebunden werden können.
 
-Die Feeds können über das [Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) im 
-Kopfbereich der Seite eingebaut werden. Mit »Kopfbereich« ist dabei nicht die Kopfzeile deines Seitenlayouts gemeint, 
-sondern das `<head>`-Tag des HTML-Quelltextes.
+Damit der Feed automatisch erkannt werden kann, wähle ihn im
+[Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) aus. Contao fügt dann einen Link
+zum Feed im `<head>`-Element des HTML-Quelltextes ein.
 
-Um einen neuen Feed anzulegen klicke auf ![RSS-Feeds verwalten]({{% asset "icons/rss.svg" %}}?classes=icon "RSS-Feeds verwalten") 
+
+### Ab Contao 5.6
+
+Kalender-Feeds werden als Seiten in der Seitenstruktur verwaltet. So erstellst du einen Feed:
+
+1. Erstelle im Bereich »Seiten« eine Seite innerhalb deiner Webseite und wähle den Seitentyp
+   »[Kalender-Feed]({{% relref "/site-structure/pages-as-central-elements/calendar-feed" %}})« aus.
+2. Wähle unter »Kalender« die Kalender aus, deren Events der Feed enthalten soll.
+3. Wähle unter »Feed-Einstellungen« das Format (RSS 2.0, Atom oder JSON), ob Teasertexte oder komplette Events
+   exportiert werden sollen, und die maximale Anzahl an Beiträgen und Wiederholungen.
+4. Veröffentliche die Seite, um den Feed zugänglich zu machen.
+
+Der Feed ist unter der URL der Seite erreichbar. Contao verwendet das Suffix `.xml` für RSS und Atom und `.json` für
+JSON-Feeds. Alle Einstellungen findest du in der Dokumentation zum
+[Seitentyp »Kalender-Feed«]({{% relref "/site-structure/pages-as-central-elements/calendar-feed" %}}).
+
+
+### Vor Contao 5.6
+
+Kalender-Feeds werden als separate Datensätze in der Kalenderverwaltung verwaltet. Um einen neuen Feed anzulegen,
+klicke auf ![RSS-Feeds verwalten]({{% asset "icons/rss.svg" %}}?classes=icon "RSS-Feeds verwalten")
 **RSS-Feeds** und danach auf ![Einen neuen Feed erstellen]({{% asset "icons/new.svg" %}}?classes=icon "Einen neuen Feed erstellen") 
 **Neu**.
 
+Der erzeugte XML-Feed ist unter `share/<feed-alias>.xml` relativ zur Basis-URL deiner Webseite erreichbar.
 
-### Titel und Sprache
+
+#### Titel und Sprache
 
 **Titel:** Der Titel wird als Feed-Titel in der XML-Datei ausgeben.
 
@@ -111,12 +133,12 @@ Um einen neuen Feed anzulegen klicke auf ![RSS-Feeds verwalten]({{% asset "icons
 **Feed-Sprache:** Hier kanst du die Sprache des [Feeds](http://www.rssboard.org/rss-language-codes#table) eingeben.
 
 
-### Kalender
+#### Kalender
 
 **Kalender:** Hier legst du fest, welche  Kalender in dem Feed enthalten sind.
 
 
-### Feed-Einstellungen
+#### Feed-Einstellungen
 
 **Feed-Format:** Hier legst du das Format des Feeds fest. Contao unterstützt RSS 2.0 und Atom, die beiden am weitesten 
 verbreiteten Formate.
@@ -133,7 +155,7 @@ Contao-Installation betreibst. Damit der Feed auf die richtige Domain verlinkt, 
 **Feed-Beschreibung:** Hier kannst du eine Beschreibung des Feeds eingeben.
 
 
-### Bildeinstellungen
+#### Bildeinstellungen
 
 **Bildgröße:** Hier kannst du die gewünschte Bildgröße angeben. Dabei kannst du zwischen folgenden Skalierungsmodi
 auswählen:
