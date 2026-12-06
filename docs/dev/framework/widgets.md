@@ -12,9 +12,10 @@ needs to extend from the abstract `\Contao\Widget` class. The custom widget clas
 is then registered either via the `$GLOBALS['BE_FFL']` array (back end widgets)
 or the `$GLOBALS['TL_FFL']` array (front end widgets). 
 
-Also in both cases, the abstract method `generate()` needs to be implemented ({{< version-tag "6.0" >}} removed in
-Contao 6). However, when the widget is rendered, Contao will execute the `parse()` method of the widget (also both in
-the front and back end). It is then up to each widget's implementation how the output is delivered.
+Also in both cases, the abstract method `generate()` needs to be implemented. However,
+when the widget is rendered, Contao will execute the `parse()` method of the widget
+(also both in the front and back end). It is then up to each widget's implementation
+how the output is delivered.
 
 The abstract class also contains some member variables that control the output and
 behavior of the widget. The default value of these member variables will need to be
@@ -33,7 +34,7 @@ The following example creates a simple text input widget for the back end. The i
 is allowed to be submitted and the generated label should contain the `for` attribute.
 The template is set to `be_widget`, which most back end widgets commonly use. It
 contains the label as a headline and executes `$this->generateWithError(true)`, 
-which in turn will execute `$this->generate()` ({{< version-tag "6.0" >}} removed in Contao 6).
+which in turn will execute `$this->generate()`.
 
 ```php
 // src/Widget/Backend/CustomWidget.php
@@ -48,7 +49,6 @@ class CustomWidget extends Widget
     protected $blnForAttribute = true;
     protected $strTemplate = 'be_widget';
 
-    // Not needed anymore in Contao 6
     public function generate(): string
     {
         return sprintf(
@@ -97,7 +97,6 @@ class CustomField extends Widget
     protected $strTemplate = 'form_custom_field';
     protected $strPrefix = 'widget widget-custom-field';
 
-    // Not needed anymore in Contao 6
     public function generate(): string
     {
         // Not actually used
