@@ -90,14 +90,37 @@ spambots.
 Each calendar can be exported as RSS feed if desired. RSS feeds are XML files containing your contributions, which can 
 be subscribed to with an RSS reader and integrated into another website, for example.
 
-The feeds can be integrated via the [page layout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) in the 
-header of the page. The "header" is not the header of your page layout, but the `<head>` tag of the HTML source code.
+To make the feed discoverable, select it in the
+[page layout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}). Contao then adds a link to the
+feed in the `<head>` element of the HTML source code.
 
-To create a new feed click on ![Manage calendar feeds]({{% asset "icons/rss.svg" %}}?classes=icon "Manage calendar feeds") 
+
+### Contao 5.6 and later
+
+Calendar feeds are managed as pages in the page structure. To create a feed:
+
+1. In the "Pages" area, create a page within your website and select the
+   [Calendar feed]({{% relref "/site-structure/pages-as-central-elements/calendar-feed" %}}) page type.
+2. Under "Calendars", select the calendars whose events you want to include in the feed.
+3. Under "Feed settings", choose the format (RSS 2.0, Atom or JSON), whether to export teasers or complete events, and
+   the maximum number of items and recurrences.
+4. Publish the page to make the feed available.
+
+The feed is available at the page's URL. Contao uses the suffix `.xml` for RSS and Atom and `.json` for JSON feeds.
+You can find all settings in the documentation for the
+[Calendar feed page type]({{% relref "/site-structure/pages-as-central-elements/calendar-feed" %}}).
+
+
+### Before Contao 5.6
+
+Calendar feeds are managed as separate records in calendar management. To create a new feed, click on
+![Manage calendar feeds]({{% asset "icons/rss.svg" %}}?classes=icon "Manage calendar feeds")
 **RSS feeds** and then click on ![Create a new feed]({{% asset "icons/new.svg" %}}?classes=icon "Create a new feed") **New**.
 
+The generated XML feed is available at `share/<feed-alias>.xml` relative to your website's base URL.
 
-### Title and language
+
+#### Title and language
 
 **Title:** The title is output as a feed title in the XML file.
 
@@ -106,12 +129,12 @@ To create a new feed click on ![Manage calendar feeds]({{% asset "icons/rss.svg"
 **Feed language:** Here you can enter the language of the [feed](http://www.rssboard.org/rss-language-codes#table).
 
 
-### Calendars
+#### Calendars
 
 **Calendars:** Here you define which calendars are included in the feed.
 
 
-### Feed settings
+#### Feed settings
 
 **Feed format:** Here you define the format of the feed. Contao supports RSS 2.0 and Atom, the two most popular formats.
 
@@ -127,7 +150,7 @@ Contao installation. To make sure that the feed links to the correct domain, you
 **Feed description:** Here you can enter a description of the feed.
 
 
-### Image settings
+#### Image settings
 
 **Image size:** Here you can specify the desired image size. You can choose between the following scaling modes:
 
