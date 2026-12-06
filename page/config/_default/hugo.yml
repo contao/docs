@@ -9,6 +9,8 @@ markup:
   goldmark:
     parser:
       autoHeadingIDType: blackfriday
+      attribute:
+        block: true
     renderer:
       unsafe: true
   tableOfContents:

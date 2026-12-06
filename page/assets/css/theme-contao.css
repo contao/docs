@@ -67,6 +67,7 @@
 
 h1 {
     text-align: left;
+    text-transform: uppercase;
 }
 
 b, strong, label, th {
