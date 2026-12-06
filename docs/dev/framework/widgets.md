@@ -97,6 +97,7 @@ class CustomField extends Widget
     protected $strTemplate = 'form_custom_field';
     protected $strPrefix = 'widget widget-custom-field';
 
+    // Not needed anymore in Contao 6
     public function generate(): string
     {
         // Not actually used
