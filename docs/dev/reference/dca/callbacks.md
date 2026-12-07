@@ -71,14 +71,11 @@ use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 use Symfony\Component\HttpFoundation\RequestStack;
 
-#[AsCallback(table: 'tl_content', target: 'config.onload')]
+#[AsCallback('tl_content', 'config.onload')]
 class MakeTextNotMandatoryCallback
 {
-    private $requestStack;
-
-    public function __construct(RequestStack $requestStack)
+    public function __construct(private readonly RequestStack $requestStack)
     {
-        $this->requestStack = $requestStack;
     }
 
     public function __invoke(DataContainer|null $dc = null): void
@@ -135,7 +132,7 @@ namespace App\EventListener\DataContainer;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 
-#[AsCallback(table: 'tl_member', target: 'config.onbeforesubmit')]
+#[AsCallback('tl_member', 'config.onbeforesubmit')]
 class MemberOnBeforeSubmitCallbackListener
 {
     public function __invoke(array $record, DataContainer $dc): array
@@ -181,14 +178,11 @@ use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 use Doctrine\DBAL\Connection;
 
-#[AsCallback(table: 'tl_news', target: 'config.onsubmit')]
+#[AsCallback('tl_news', 'config.onsubmit')]
 class NewsSubmitCallbackListener
 {
-    private $db;
-
-    public function __construct(Connection $db)
+    public function __construct(private readonly Connection $db)
     {
-        $this->db = $db;
     }
 
     public function __invoke(DataContainer $dc): void
@@ -237,14 +231,11 @@ use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 use Doctrine\DBAL\Connection;
 
-#[AsCallback(table: 'tl_member', target: 'config.ondelete')]
+#[AsCallback('tl_member', 'config.ondelete')]
 class MemberDeleteCallbackListener
 {
-    private $db;
-
-    public function __construct(Connection $db)
+    public function __construct(private readonly Connection $db)
     {
-        $this->db = $db;
     }
 
     public function __invoke(DataContainer $dc, int $undoId): void
@@ -378,7 +369,7 @@ use Contao\CoreBundle\DataContainer\PaletteManipulator;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 
-#[AsCallback(table: 'tl_page', target: 'config.onpalette')]
+#[AsCallback('tl_page', 'config.onpalette')]
 class PagePaletteCallback
 {
     public function __invoke(string $palette, DataContainer $dc): string
@@ -450,13 +441,18 @@ Defines how child elements are rendered in "parent view".
 namespace App\EventListener\DataContainer;
 
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
+use Twig\Environment;
 
-#[AsCallback(table: 'tl_example', target: 'list.sorting.child_record')]
+#[AsCallback('tl_example', 'list.sorting.child_record')]
 class ExampleChildRecordCallbackListener
 {
+    public function __construct(private readonly Environment $twig)
+    {
+    }
+
     public function __invoke(array $row): string
     {
-        return '<div class="tl_content_left">'.$row['title'].'</div>';
+        return $this->twig->createTemplate('<div class="tl_content_left">{{ title }}</div>')->render($row);
     }
 }
 ```
@@ -487,15 +483,11 @@ use Doctrine\DBAL\Connection;
 /**
  * Adds the total number of events to the header fields.
  */
-#[AsCallback(table: 'tl_calendar_events', target: 'list.sorting.header')]
+#[AsCallback('tl_calendar_events', 'list.sorting.header')]
 class CalendarHeaderCallback
 {
-    /** @var Connection */
-    private $db;
-
-    public function __construct(Connection $db)
+    public function __construct(private readonly Connection $db)
     {
-        $this->db = $db;
     }
 
     public function __invoke(array $labels, DataContainer $dc): array
@@ -586,15 +578,23 @@ namespace App\EventListener\DataContainer;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 use Contao\Image;
+use Twig\Environment;
 
-#[AsCallback(table: 'tl_example', target: 'list.label.label')]
+#[AsCallback('tl_example', 'list.label.label')]
 class ExampleLabelCallbackListener
 {
+    public function __construct(private readonly Environment $twig)
+    {
+    }
+
     public function __invoke(array $row, string $label, DataContainer $dc, string $imageAttribute = '', bool $returnImage = false, bool|null $isProtected = null): string
     {
-        $icon = Image::getHtml('bundles/app/images/example.svg');
-
-        return $icon.sprintf(' %s <span class="tl_gray" style="margin-left:3px;">[%s]</span>', $row['title'], $row['name']);
+        return $this->twig->createTemplate('{{ icon|raw }} {{ row.title }} <span class="tl_gray">[{{ row.name }}]</span>')
+            ->render([
+                'icon' => Image::getHtml('bundles/app/images/example.svg'),
+                'row' => $row,
+            ])
+        ;
     }
 }
 ```
@@ -611,14 +611,11 @@ use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-#[AsCallback(table: 'tl_example', target: 'list.label.label')]
+#[AsCallback('tl_example', 'list.label.label')]
 class ExampleLabelCallbackListener
 {
-    private TranslatorInterface $translator;
-
-    public function __construct(TranslatorInterface $translator)
+    public function __construct(private readonly TranslatorInterface $translator)
     {
-        $this->translator = $translator;
     }
     
     public function __invoke(array $row, string $label, DataContainer $dc, array $labels): array
@@ -700,7 +697,7 @@ use Contao\CoreBundle\DataContainer\DataContainerOperation;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Symfony\Component\Security\Core\Authorization\AuthorizationCheckerInterface;
 
-#[AsCallback(table: 'tl_example', target: 'list.operations.custom.button')]
+#[AsCallback('tl_example', 'list.operations.custom.button')]
 class ExampleListOperationListener
 {
     public function __construct(
@@ -763,7 +760,7 @@ namespace App\EventListener\DataContainer;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 
-#[AsCallback(table: 'tl_content', target: 'fields.text.attributes')]
+#[AsCallback('tl_content', 'fields.text.attributes')]
 class AttributesCallback
 {
     public function __invoke(array $attributes, DataContainer|null $dc = null): array
@@ -882,7 +879,7 @@ namespace App\EventListener\DataContainer;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 
-#[AsCallback(table: 'tl_content', target: 'fields.text.save')]
+#[AsCallback('tl_content', 'fields.text.save')]
 class ContentTextSaveCallback
 {
     public function __invoke($value, DataContainer $dc)
@@ -949,7 +946,7 @@ use Contao\Config;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\PageModel;
 
-#[AsCallback(table: 'tl_example', target: 'fields.serpPreview.eval.url')]
+#[AsCallback('tl_example', 'fields.serpPreview.eval.url')]
 class ExampleSerpPreviewUrlCallbackListener
 {
     public function __invoke(ExampleModel $model): string
@@ -1000,7 +997,7 @@ use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\LayoutModel;
 use Contao\PageModel;
 
-#[AsCallback(table: 'tl_example', target: 'fields.serpPreview.eval.title_tag')]
+#[AsCallback('tl_example', 'fields.serpPreview.eval.title_tag')]
 class ExampleSerpPreviewTitleTagCallbackListener
 {
     public function __invoke(ExampleModel $model): string
@@ -1066,7 +1063,7 @@ namespace App\EventListener\DataContainer;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 
-#[AsCallback(table: 'tl_example', target: 'edit.buttons')]
+#[AsCallback('tl_example', 'edit.buttons')]
 class EditButtonsCallbackListener
 {
     public function __invoke(array $buttons, DataContainer $dc): array
@@ -1108,7 +1105,7 @@ namespace App\EventListener\DataContainer;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsCallback;
 use Contao\DataContainer;
 
-#[AsCallback(table: 'tl_example', target: 'select.buttons')]
+#[AsCallback('tl_example', 'select.buttons')]
 class SelectButtonsCallbackListener
 {
     public function __invoke(array $buttons, DataContainer $dc): array
