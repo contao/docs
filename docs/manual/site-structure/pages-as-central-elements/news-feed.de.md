@@ -49,6 +49,9 @@ als Feed exportiert werden.
 **Maximale Anzahl an Beiträgen:** Hier kannst du die Anzahl der Beiträge des Feeds beschränken. In der Regel reichen um
 die 25 Beiträge pro Feed vollkommen aus. Meistens werden ohnehin nur die ersten drei bis fünf tatsächlich verwendet.
 
+{{< version-tag "5.7.16" >}} **Basis-URL:** Gib die Basis-URL der Webseite inklusive Protokoll ein, zum Beispiel
+`https://www.example.com/`. Diese URL wird als Link zur Webseite im Feed verwendet.
+
 **Hervorgehobene Beiträge:** Hier legst du fest, ob alle, nur hervorgehobene oder nur nicht hervorgehobene Beiträge der
 ausgewählten Archive angezeigt werden.
 

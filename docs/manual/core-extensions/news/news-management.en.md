@@ -89,11 +89,22 @@ comment, you can disable the security question here. Since Contao 4.4, this ques
 Every news or blog archive can be exported as RSS/Atom or JSON feed if desired. RSS feeds are XML files containing your 
 news contributions, which can be subscribed to with an RSS reader and integrated into another website, for example.
 
-To create a news feed, select the page type [news feed]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}}) in the "Pages" area and make the 
-desired settings for your feed.
+Since Contao 5.3, news feeds are managed as pages in the page structure. To create a feed:
 
-The feeds can be integrated via the [page layout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) in the
-header of the page. The "header" is not the header of your page layout, but the tag `head` of the HTML source code.
+1. In the "Pages" area, create a page within your website and select the
+   [News feed]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}}) page type.
+2. Under "News archives", select the archives whose posts you want to include in the feed.
+3. Under "Feed settings", choose the format (RSS 2.0, Atom or JSON), whether to export teasers or complete posts, and
+   the maximum number of posts.
+4. Publish the page to make the feed available.
+
+The feed is available at the page's URL. Contao uses the suffix `.xml` for RSS and Atom and `.json` for JSON feeds.
+You can find all settings in the documentation for the
+[News feed page type]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}}).
+
+To make the feed discoverable, select it in the
+[page layout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}). Contao then adds a link to the
+feed in the `<head>` element of the HTML source code.
 
 
 ## News items

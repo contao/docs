@@ -96,12 +96,22 @@ Jedes News- bzw. Blog-Archiv kann auf Wunsch als RSS-, Atom- oder JSON-Feed expo
 JSON-Dateien mit deinen Beiträgen, die mit einem RSS-Reader abonniert und z. B. in eine andere Webseite eingebunden 
 werden können.
 
-Um einen News-Feed zu erstellen, wähle im Bereich »Seiten« den Seitentyp »[News-Feed]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}})« 
-aus und nehme die gewünschten Einstellungen für deinen Feed vor.
+Seit Contao 5.3 werden News-Feeds als Seiten in der Seitenstruktur verwaltet. So erstellst du einen Feed:
 
-Die Feeds können über das [Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) im Kopfbereich
-der Seite eingebaut werden. Mit »Kopfbereich« ist dabei nicht die Kopfzeile deines Seitenlayouts gemeint, sondern das
-`head`-Tag des HTML-Quelltextes.
+1. Erstelle im Bereich »Seiten« eine Seite innerhalb deiner Webseite und wähle den Seitentyp
+   »[News-Feed]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}})« aus.
+2. Wähle unter »Nachrichtenarchive« die Archive aus, deren Beiträge der Feed enthalten soll.
+3. Wähle unter »Feed-Einstellungen« das Format (RSS 2.0, Atom oder JSON), ob Teasertexte oder komplette Beiträge
+   exportiert werden sollen, und die maximale Anzahl an Beiträgen.
+4. Veröffentliche die Seite, um den Feed zugänglich zu machen.
+
+Der Feed ist unter der URL der Seite erreichbar. Contao verwendet das Suffix `.xml` für RSS und Atom und `.json` für
+JSON-Feeds. Alle Einstellungen findest du in der Dokumentation zum
+[Seitentyp »News-Feed«]({{% relref "/site-structure/pages-as-central-elements/news-feed" %}}).
+
+Damit der Feed automatisch erkannt werden kann, wähle ihn im
+[Seitenlayout]({{% relref "/layout/theme-manager/manage-page-layouts#rss-atom-feeds" %}}) aus. Contao fügt dann einen Link
+zum Feed im `<head>`-Element des HTML-Quelltextes ein.
 
 
 ## Nachrichtenbeiträge {#nachrichtenbeitraege}
