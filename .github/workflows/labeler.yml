@@ -2,7 +2,7 @@ name: Label the Pull Requests automatically
 
 on:
     schedule:
-        - cron: '*/15 * * * *'
+        - cron: '0 * * * *'
 
 jobs:
     label:
