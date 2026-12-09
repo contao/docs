@@ -114,19 +114,18 @@ b, strong, label, th {
 }
 
 /* Logo */
-#R-header-wrapper #logo {
+#R-header-wrapper #R-logo {
     display: block;
-    margin: 1rem 0;
 }
 
-#logo svg {
+#R-logo svg {
     max-width: 184px;
     height: auto;
     margin: 0;
     display: block;
 }
 
-#logo span {
+#R-logo span {
     display: block;
     text-align: left;
     margin-top: 4px;

@@ -92,8 +92,8 @@
 }
 
 /* Invert contao logo */
-#logo svg path:nth-last-of-type(1) { fill: var(--PRIMARY-color) }
-#logo svg path:nth-last-of-type(2) { fill: #fff }
+#R-logo svg path:nth-last-of-type(1) { fill: var(--PRIMARY-color) }
+#R-logo svg path:nth-last-of-type(2) { fill: #fff }
 
 /* White color for tags */
 article .R-taxonomy.tags a.term-link {
