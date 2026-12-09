@@ -100,7 +100,7 @@ The actual content - until now, it was only about the page structure and design 
 Each article consists of content elements that provide input and output functions for each content type, such as text, 
 images or tables.
 
-![The content element "Listing" in the back end]({{% asset "images/manual/layout/introduction/en/the-content-element-listing-in-the-back-end.png" %}}?classes=shadow)
+![The content element "Listing" in the back end]({{% asset "images/manual/introduction/en/the-content-element-listing-in-the-back-end.png" %}}?classes=shadow)
 
 The concept of content elements has many advantages. For example, the risk of redundant or even invalid HTML code is 
 reduced compared to using a rich text editor because each element is generated separately, and it is easy to move 
