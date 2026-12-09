@@ -78,6 +78,10 @@ b, strong, label, th {
     border-bottom: 4px solid var(--MENU-HEADER-BORDER-color);
 }
 
+:has(~ #R-content-wrapper), #R-content-wrapper > :not(#R-scrollbar) {
+    border-inline-end-style: none;
+}
+
 .children-li p {
     font-size: small;
 }
@@ -112,7 +116,7 @@ b, strong, label, th {
 /* Logo */
 #R-header-wrapper #logo {
     display: block;
-    margin-bottom: 1rem;
+    margin: 1rem 0;
 }
 
 #logo svg {
