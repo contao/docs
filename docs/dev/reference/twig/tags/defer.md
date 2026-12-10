@@ -15,7 +15,7 @@ add additional meta tags or change the document title.
 
 ```twig
 {% defer %}
-    {{ frontend_module(2) }}
+    {{ frontend_module('breadcrumb') }}
 {% enddefer %}
 
 {# This content element actually renders first, but its output is kept in place #}
