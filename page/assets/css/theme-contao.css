@@ -470,10 +470,10 @@ span[class^="issue-label-"] {
 */
 .env-converter {
     display: inline-block;
-    background: var(--INTERNAL-MAIN-BG-color);
+    background: var(--MAIN-BG-color);
     max-inline-size: 100%;
     padding: 1rem 1rem 0.25rem;
-    border: 1px solid var(--INTERNAL-CODE-BLOCK-BORDER-color);
+    border: 1px solid var(--BOX-NEUTRAL-color);
     border-radius: 6px;
 }
 
@@ -518,7 +518,7 @@ span[class^="issue-label-"] {
 }
 
 .env-converter .env-widget.separator {
-    border-bottom: 1px solid var(--INTERNAL-CODE-BLOCK-BORDER-color);
+    border-bottom: 1px solid var(--BOX-NEUTRAL-color);
     margin-bottom: 0.85rem;
     padding-bottom: 1rem;
 }
