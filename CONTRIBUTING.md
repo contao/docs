@@ -14,8 +14,7 @@ Only major versions are documented (e.g. Contao 4 and later on Contao 5).
   for available markdown and shortcode syntax.
 * Always add two empty lines above each headline.
 * Add line breaks after 140 characters in paragraphs.
-* Code examples should follow the Symfony Best Practices Book, use PHP 7.1 and
-  put Contao related files to `contao`.
+* Code examples should follow the Symfony Best Practices Book, use the minimum PHP version supported by the minimum Contao version the example is aimed at and follow Contao's coding style.
 * When using examples for PHP code or YAML configurations etc., include the example
   path to the file as a comment as the very first line. Do not use the `<?php` open
   tag and also do not use the `declare()` statement.
