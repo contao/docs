@@ -5,7 +5,7 @@ aliases:
     - /en/article-management/content-elements/content-slider/
 hidden: true
 type: redirect
-target: "/en/article-management/content-elements/legacy-element/"
+target: "/article-management/content-elements/legacy-elements"
 ---
 
 

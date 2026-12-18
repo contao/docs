@@ -5,7 +5,7 @@ aliases:
     - /en/article-management/content-elements/accordion/
 hidden: true
 type: redirect
-target: "/en/article-management/content-elements/legacy-elements/"
+target: "/article-management/content-elements/legacy-elements"
 ---
 
 

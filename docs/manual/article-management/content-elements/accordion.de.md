@@ -6,7 +6,7 @@ aliases:
     - /de/artikelverwaltung/inhaltselemente/akkordeon/
 hidden: true
 type: redirect
-target: "/de/artikelverwaltung/inhaltselemente/legacy-elemente/"
+target: "/article-management/content-elements/legacy-elements"
 ---
 
 

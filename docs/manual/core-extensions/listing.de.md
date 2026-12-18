@@ -4,5 +4,5 @@ description: "Fügt der Webseite eine Liste von Datensätzen hinzu, die im Front
 url: "core-erweiterung/auflistung"
 weight: 10
 type: redirect
-target: "/de/layout/modulverwaltung/anwendungen/#auflistung"
+target: "/layout/module-management/applications#auflistung"
 ---

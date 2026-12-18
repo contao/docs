@@ -4,5 +4,5 @@ description: "This offers visitors the possibility to leave comments on your web
 url: "core-extensions/comments"
 weight: 10
 type: redirect
-target: "/en/article-management/content-elements/include-elements/#comments"
+target: "/article-management/content-elements/include-elements#comments"
 ---

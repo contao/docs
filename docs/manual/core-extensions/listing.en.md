@@ -4,5 +4,5 @@ description: "This adds a list of database records to the website that can be so
 url: "core-extensions/listing"
 weight: 10
 type: redirect
-target: "/en/layout/module-management/applications/#listing"
+target: "/layout/module-management/applications#listing"
 ---
