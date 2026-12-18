@@ -4,5 +4,5 @@ description: "Bietet Besuchern die Möglichkeit, Kommentare auf deiner Webseite 
 url: "core-erweiterung/kommentare"
 weight: 10
 type: redirect
-target: "/de/artikelverwaltung/inhaltselemente/include-elemente/#kommentare"
+target: "/article-management/content-elements/include-elements#kommentare"
 ---
