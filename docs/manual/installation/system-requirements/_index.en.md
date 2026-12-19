@@ -27,7 +27,7 @@ always use them.
 
 ### PHP Extensions
 
-| Extension Name                                    | Contao 4                                    | Contao 5                                    |
+| Extension Name                                    | Contao 4                                    | Contao 5 & 6                                |
 |:--------------------------------------------------|:--------------------------------------------|:--------------------------------------------|
 | [DOM][ext-dom] (`ext-dom`)                        | **required**                                | **required**                                |
 | [PCRE][ext-pcre] (`ext-pcre`)                     | **required**                                | **required**                                |

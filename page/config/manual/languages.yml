@@ -11,7 +11,7 @@ en:
                 baseURL: https://docs.contao.org/5.x/manual/en/
                 identifier: 5.x
                 isLatest: true
-                title: 5.x
+                title: 5.x, 6.x
             - 
                 baseURL: https://docs.contao.org/4.x/manual/en/
                 identifier: 4.x
@@ -31,7 +31,7 @@ de:
                 baseURL: https://docs.contao.org/5.x/manual/de/
                 identifier: 5.x
                 isLatest: true
-                title: 5.x
+                title: 5.x, 6.x
             - 
                 baseURL: https://docs.contao.org/4.x/manual/de/
                 identifier: 4.x

@@ -29,7 +29,7 @@ empfohlen, diese immer zu verwenden.
 
 ### PHP-Erweiterungen
 
-| Extension Name                                    | Contao 4                                       | Contao 5                                       |
+| Extension Name                                    | Contao 4                                       | Contao 5 & 6                                   |
 |:--------------------------------------------------|:-----------------------------------------------|:-----------------------------------------------|
 | [DOM][ext-dom] (`ext-dom`)                        | **erforderlich**                               | **erforderlich**                               |
 | [PCRE][ext-pcre] (`ext-pcre`)                     | **erforderlich**                               | **erforderlich**                               |
