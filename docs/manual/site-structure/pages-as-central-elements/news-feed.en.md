@@ -45,8 +45,11 @@ JSON.
 **Export settings:** Here you can specify whether only the teaser texts of the posts or the complete posts are exported
 as feed.
 
-**Maximum number of contributions:** Here you can limit the number of posts of the feed. Usually about 25 posts per
+**Maximum number of items:** Here you can limit the number of posts of the feed. Usually about 25 posts per
 feed are sufficient. Most of the time only the first three to five are actually used anyway.
+
+{{< version-tag "5.7.16" >}} **Base URL:** Enter the website's base URL, including the protocol, for example
+`https://www.example.com/`. This URL is used as the website link in the feed.
 
 **Featured items:** Here you can specify whether all, only featured or only non-featured items from the selected 
 archives are displayed.
