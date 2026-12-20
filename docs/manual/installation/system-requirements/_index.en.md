@@ -15,7 +15,7 @@ its [System requirements]({{% relref "/installation/contao-manager#system-requir
 {{% /notice %}}
 
 
-## Software Recommendations
+## Software Recommendations and Requirements
 
 The minimum requirements depend on whether you are installing the latest or the _Long Term Support_ version. All
 maintained versions of Contao are compatible with the latest PHP and MySQL versions. Therefore, we recommend to
@@ -24,6 +24,13 @@ always use them.
 - **PHP:** Version 8.4+ (latest patch version)
 - **MySQL:** Version 8.0+ or equivalent **MariaDB** server
 
+### Minimum PHP Version
+
+| Contao version  | Minimum PHP version |
+| --------------- | ------------------- |
+| Contao **6.0+** | PHP **8.4.1**       |
+| Contao **5.7+** | PHP **8.3.0**       |
+| Contao **5.3+** | PHP **8.1.0**       |
 
 ### PHP Extensions
 
@@ -158,31 +165,6 @@ that Contao does not work, but may cause unexpected behavior or performance degr
 | `open_basedir`                  | `NULL`                     | `NULL`                | If active, make sure that the system's temporary directory can be accessed.                                              |
 | `opcache.save_comments`         | `On`                       | _not applicable_      | This is needed to read Annotations in PHP files.                                                                         |
 
-
-### MySQL Configuration
-
-- **MySQL** storage engine `InnoDB` (default since MySQL 5.7)
-- **MySQL** option `innodb_large_prefix = 1` (enabled by default since MySQL 5.7.7)
-- **MySQL** option `innodb_file_format = Barracuda` (not necessary any more since MySQL 8.0)
-- **MySQL** option `innodb_file_per_table = 1` (enabled by default since MySQL 5.6.7)
-- **MySQL** character set `utf8mb4`
-
-
-### Minimum PHP Requirements
-
-### Contao 5.7 and higher
-
-- **PHP** Version 8.3.0 or higher is required.
-
-### Contao 5.5 and higher
-
-- **PHP** Version 8.2.0 or higher is required.
-
-#### Contao 5.0 and higher
-
-- **PHP** Version 8.1.0 or higher is required.
-
-
 ### Switching the PHP version
 
 In case you want to switch the PHP version of an already running PHP instance, you should always run a full `composer update` after
@@ -194,7 +176,6 @@ with.
 In case you are using the Contao Manager, you can run the `composer update` process in the maintenance section under _Composer Dependencies_:
 
 ![Composer update in the Contao Manager]({{% asset "images/manual/installation/en/composer-update.png" %}}?classes=shadow)
-
 
 ### MySQL minimum requirements
 
@@ -248,6 +229,13 @@ of strict mode is that erroneous database operations will actually cause an erro
 leading to better data integrity and security.
 {{% /notice %}}
 
+### MySQL Configuration
+
+- **MySQL** storage engine `InnoDB` (default since MySQL 5.7)
+- **MySQL** option `innodb_large_prefix = 1` (enabled by default since MySQL 5.7.7)
+- **MySQL** option `innodb_file_format = Barracuda` (not necessary any more since MySQL 8.0)
+- **MySQL** option `innodb_file_per_table = 1` (enabled by default since MySQL 5.6.7)
+- **MySQL** character set `utf8mb4`
 
 ## Web server
 
