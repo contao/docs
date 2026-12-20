@@ -185,15 +185,6 @@ Unter Verwendung des Contao Managers kann das `composer update` in der Systemwar
 ![Composer Update im Contao Manager]({{% asset "images/manual/installation/de/composer-update.png" %}}?classes=shadow)
 
 
-### MySQL-Konfiguration
-
-- **MySQL** Tabellenformat `InnoDB` (Standard seit MySQL 5.7)
-- **MySQL** Option `innodb_large_prefix = 1` (standardmäßig aktiviert seit MySQL 5.7.7)
-- **MySQL** Option `innodb_file_format = Barracuda` (nicht mehr notwendig seit MySQL 8.0)
-- **MySQL** Option `innodb_file_per_table = 1` (standardmäßig aktiviert seit MySQL 5.6.7)
-- **MySQL** Zeichensatz `utf8mb4`
-
-
 ### MySQL-Mindestanforderungen 
 
 Obwohl Contao die [Doctrine DBAL](https://www.doctrine-project.org/projects/dbal.html) Datenbank-Abstraktionsschicht 
@@ -246,6 +237,15 @@ ist aktiv wenn einer dieser Modi aktiviert ist. Der »Strict Modus« ist in aktu
 dass fehlerhafte Datenbankoperationen auch tatsächlich einen Fehler verursachen, anstatt ohne Meldung vom Datenbankserver ignoriert zu
 werden. Dies führt zu einer verbesserten Datenintegrität und Sicherheit.
 {{% /notice %}}
+
+
+### MySQL-Konfiguration
+
+- **MySQL** Tabellenformat `InnoDB` (Standard seit MySQL 5.7)
+- **MySQL** Option `innodb_large_prefix = 1` (standardmäßig aktiviert seit MySQL 5.7.7)
+- **MySQL** Option `innodb_file_format = Barracuda` (nicht mehr notwendig seit MySQL 8.0)
+- **MySQL** Option `innodb_file_per_table = 1` (standardmäßig aktiviert seit MySQL 5.6.7)
+- **MySQL** Zeichensatz `utf8mb4`
 
 
 ## Webserver
