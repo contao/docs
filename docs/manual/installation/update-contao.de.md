@@ -70,9 +70,8 @@ werden.
 
 ### Datenbanktabellen aktualisieren
 
-Öffne das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) und überprüfe, ob nach der Aktualisierung irgendwelche 
-Änderungen an deiner Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch und schließe 
-dann das Installtool.
+Überprüfe über die Datenbankaktualisierung im [Contao Manager]({{% relref "/installation/contao-manager" %}}), ob nach der
+Aktualisierung irgendwelche Änderungen an deiner Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch.
 
 Deine Contao-Installation ist jetzt auf dem neuesten Stand.
 

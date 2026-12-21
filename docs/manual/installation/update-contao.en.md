@@ -70,8 +70,8 @@ icon ![Show/Hide Console Output]({{% asset "icons/konsolenausgabe.png" %}}?class
 
 ### Update database tables
 
-Open the [Contao install tool]({{% relref "/installation/contao-installtool" %}}) and check if any changes to your database are necessary after 
-the update. If necessary, make the suggested changes and then close the install tool.
+Use the database update in the [Contao Manager]({{% relref "/installation/contao-manager" %}}) to check if any changes to your
+database are necessary after the update. If necessary, apply the suggested changes.
 
 Your Contao installation is now up to date.
 

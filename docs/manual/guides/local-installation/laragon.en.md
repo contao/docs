@@ -306,23 +306,18 @@ in addition:
 
 ![Edit drivers\etc\hosts in the Laragon management panel]({{% asset "images/manual/guides/local-installation/en/laragon/20_laragon_hosts.png" %}}?width=500px&classes=shadow)
 
-- If the new virtual host is configured correctly, you should now be able to launch the 
-[Contao install tool]({{% relref "/installation/contao-installtool" %}}) via `http://mycompany.local/contao/install`.
-- After confirming the license terms, you first set the password of the Contao installation tool as usual 
-and then enter the database access data in the corresponding fields. By default, the DB user name is root, the 
-DB password field remains empty (if no password has been set) and the project name (i.e. mycompany) is entered for the database name:
-
-![Contao installation tool]({{% asset "images/manual/guides/local-installation/en/laragon/21_contao_installtool.png" %}}?width=800px&classes=shadow)
-
-- If Contao can successfully connect to the specified database, the database will be updated immediately afterwards by 
-generating all necessary tables and the database structure.
-- At the end of the installation process, an administrator account is created for the Contao back end.
-- The Contao front and back end, the Contao installation tool and the Contao Manager should now be accessible via the following URLs:
+- If the new virtual host is configured correctly, you should now be able to launch the
+[Contao Manager]({{% relref "/installation/contao-manager" %}}) via `http://mycompany.local/contao-manager.phar.php`.
+- Enter the database credentials in the corresponding fields. By default, the DB user name is root, the
+DB password field remains empty (if no password has been set) and the project name (i.e. mycompany) is entered for the database name.
+- Update the database via the Contao Manager or `vendor/bin/contao-console contao:migrate`.
+- At the end of the installation process, create an administrator account for the Contao back end via the Contao Manager or
+[`contao:user:create`]({{% relref "/cli/user#contaousercreate" %}}).
+- The Contao front and back end and the Contao Manager should now be accessible via the following URLs:
 
   
 **Contao front end:** [http://mycompany.local/](http://mycompany.local/)<br> 
 **Contao back end:** [http://mycompany.local/contao](http://mycompany.local/contao) (or [http://mycompany.local/contao/login](http://mycompany.local/contao/login))<br>
-**Contao installation tool:** [http://mycompany.local/contao/install](http://mycompany.local/contao/install)<br>
 **Contao Manager:** [http://mycompany.local/contao-manager.phar.php](http://mycompany.local/contao-manager.phar.php)<br>
 (The system check of the Contao Manager should automatically detect the path to the PHP binary if a manual configuration is selected in 
 the server configuration via "*Other ...*")
@@ -384,7 +379,7 @@ composer require contao/official-demo:4.4.0
 ```
 
 - Composer then performs a dependency resolution. If this is successful, the package is downloaded and installed in the system.
-- Call the Contao install tool and import the SQL database dump of the Contao Official Demo (COD). Note: All data 
+- Use phpMyAdmin to import the SQL database dump of the Contao Official Demo (COD). Note: All data
 already in the database will be deleted when the COD dump is imported.
 
 {{% notice info %}}

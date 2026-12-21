@@ -17,9 +17,8 @@ deine Vorschläge hinzufügen kannst. Anschließend kannst du über GitHub einen
 ## Allgemein
 
 {{% faq "Ich habe mein Administrator-Passwort vergessen, wie kann ich es zurücksetzen?" %}}
-Falls es in der Datenbank-Tabelle »tl_user« mehrere Datensätze gibt, bei denen das Admin-Flag gesetzt ist, kannst du den Wert 
-zunächst bei allen zurücksetzen, um anschließend im Contao [Install-Tool]({{% relref "/installation/contao-installtool" %}}) 
-einen neuen Administrator anzulegen.
+Du kannst dein Passwort über die Kommandozeile mit
+[`contao:user:password`]({{% relref "/cli/user#contaouserpassword" %}}) zurücksetzen.
 {{% /faq %}}
 
 {{% faq "Kann ich mit Contao mehrere Webseiten pflegen?" %}}

@@ -91,7 +91,7 @@ To add the dependency, add the following to your `composer.json`:
 {{% /expand %}}
 
 After making this adjustment, run a `composer update` on the command line or update your packages via the Contao 
-Manager. Then open the Contao Install Tool to update the database as usual.
+Manager. Then update the database via the Contao Manager or `vendor/bin/contao-console contao:migrate`.
 
 
 ### Contao 3

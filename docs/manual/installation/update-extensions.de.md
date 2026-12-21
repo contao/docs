@@ -21,8 +21,8 @@ nun mehrere Minuten in Anspruch nehmen. Details zum Aktualisierungsprozess könn
 
 ![Erweiterungen im Contao Manager aktualisieren]({{% asset "images/manual/installation/de/erweiterungen-im-contao-manager-aktualisieren.png" %}}?classes=shadow)
 
-Sobald der Contao Manager die Erweiterung(en) aktualisiert hat, musst du das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) 
-aufrufen, um die Datenbank, falls nötig, zu aktualisieren.
+Sobald der Contao Manager die Erweiterung(en) aktualisiert hat, musst du die Datenbank, falls nötig, über die entsprechende
+Funktion im Contao Manager aktualisieren.
 
 
 ## Aktualisierung über die Kommandozeile {#aktualisierung-ueber-die-kommandozeile}
@@ -75,5 +75,5 @@ php-http/httplug            v1.1.0 v2.0.0  HTTPlug, the HTTP client abstraction 
 sensiolabs/security-checker v5.0.3 v6.0.2  A security checker for your composer.lock
 ``` 
 
-Sobald die Aktualisierung der Erweiterung(en) abgeschlossen ist, musst du das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) 
-aufrufen um die Datenbank, falls nötig, zu aktualisieren.
+Sobald die Aktualisierung der Erweiterung(en) abgeschlossen ist, musst du `php vendor/bin/contao-console contao:migrate`
+aufrufen, um die Datenbank, falls nötig, zu aktualisieren.

@@ -91,9 +91,8 @@ PaletteManipulator::create()
 unset($GLOBALS['TL_DCA']['tl_member']['fields']['company']);
 ```
 
-Beachte: dadurch wird beim nächsten 
-[Aktualisieren der Datenbank]({{% relref "/installation/contao-installtool#tabellen-aktualisieren" %}}) die Spalte `company` 
-zum Löschen vorgeschlagen!
+Beachte: dadurch wird beim nächsten Aktualisieren der Datenbank über den Contao Manager oder
+[`contao:migrate`]({{% relref "/cli/migrate" %}}) die Spalte `company` zum Löschen vorgeschlagen!
 {{% /expand %}}
 
 

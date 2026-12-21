@@ -28,7 +28,7 @@ Usually such changes are documented in the `UPGRADE.md` of the `contao/core-bund
 Contao instance in the debug mode.
 
 
-## Contao `3.5` to `4.x`
+## Contao `3.5` to `4.13`
 
 1. Create a copy of your Contao 3.5 database.
 2. Create a new [Contao 4 installation][ContaoInstallation].
@@ -42,8 +42,7 @@ Contao instance in the debug mode.
     * `templates/`
 5. Point the domain of your Contao installation to the `public/` folder in your web server's settings
 (see [hosting configuration][HostingConfig]).
-6. Open the [Contao Install Tool][ContaoInstallTool] in your browser or use the `vendor/bin/contao-console contao:migrate` command on the 
-console in order to start the database migration. _Note:_ do not delete any tables or fields at this point.
+6. Start the database migration via the Contao Manager or use the `vendor/bin/contao-console contao:migrate` command. _Note:_ do not delete any tables or fields at this point.
 
 
 ### Extensions
@@ -193,7 +192,6 @@ vendor/bin/contao-console contao:migrate
 
 
 [ContaoInstallation]: {{% relref "/installation/install-contao" %}}
-[ContaoInstallTool]: {{% relref "/installation/contao-installtool" %}}
 [HostingConfig]: {{% relref "/installation/system-requirements#hosting-configuration" %}}
 [ContaoManager]: {{% relref "/installation/contao-manager" %}}
 [TwigTemplates]: {{% relref "/layout/templates/twig" %}}

@@ -25,8 +25,8 @@ Anspruch nehmen. Details zum Deinstallationsprozess können durch Klick auf folg
 
 ![Erweiterungen im Contao Manager deinstallieren]({{% asset "images/manual/installation/de/erweiterungen-im-contao-manager-deinstallieren.png" %}}?classes=shadow)
 
-Sobald der Contao Manager die Erweiterung(en) deinstalliert hat, musst du das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) 
-aufrufen, um die Datenbank, falls nötig, zu aktualisieren.
+Sobald der Contao Manager die Erweiterung(en) deinstalliert hat, musst du die Datenbank, falls nötig, über die entsprechende
+Funktion im Contao Manager oder über die Kommandozeile aktualisieren.
 
 
 ## Deinstallation über die Kommandozeile {#deinstallation-ueber-die-kommandozeile}
@@ -62,5 +62,5 @@ php composer.phar remove terminal42/contao-easy_themes
 php composer.phar remove terminal42/notification_center terminal42/contao-leads
 ```
 
-Sobald die Deinstallation der Erweiterung(en) abgeschlossen ist, musst du das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) 
-aufrufen um die Datenbank, falls nötig, zu aktualisieren.
+Sobald die Deinstallation der Erweiterung(en) abgeschlossen ist, musst du `php vendor/bin/contao-console contao:migrate`
+aufrufen, um die Datenbank, falls nötig, zu aktualisieren.

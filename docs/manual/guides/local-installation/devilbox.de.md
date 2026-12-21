@@ -188,10 +188,9 @@ vendor/bin/contao-console cache:warmup --env=dev -v
 {{% /notice %}} 
 
 
-## Angaben im Contao-Installtool
+## Datenbankverbindung
 
-Die Angaben im [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) sind grundsätzlich identisch. Du musst 
-lediglich bei `Datenbankverbindung` auf folgende Einträge achten:
+Verwende bei der [Installation von Contao]({{% relref "/installation/install-contao" %}}) folgende Datenbankzugangsdaten:
 
 | Eintrag             | Wert                  |
 |:--------------------|:----------------------|
@@ -202,8 +201,10 @@ lediglich bei `Datenbankverbindung` auf folgende Einträge achten:
 {{% notice info %}}
 Der Benutzer `root` mit leerem Passwort ist die Devilbox Standard Einstellung. Dies kann über die 
 [Konfiguration](https://devilbox.readthedocs.io/en/latest/support/faq.html#can-i-change-the-mysql-root-password) 
-geändert werden. In diesem Fall musst du im Contao-Installtool deine Werte entsprechend eintragen.
+geändert werden. In diesem Fall musst du für die Datenbankverbindung deine Werte entsprechend eintragen.
 {{% /notice %}}
+
+Aktualisiere danach die Datenbank über den Contao Manager oder `vendor/bin/contao-console contao:migrate`.
 
 
 ## Nützliche Informationen: Mehrere php Versionen parallel betreiben (ab devilbox 3) 

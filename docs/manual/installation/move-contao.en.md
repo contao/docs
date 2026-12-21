@@ -115,8 +115,7 @@ scp -r files/ templates/ composer.json composer.lock your_server:/www/project/
    installation.
 3.  If you don’t want to use the command line, open this URL in your browser: `https://example.com/contao-manager.phar.php`
 	The Contao Manager will launch and ask for a username and password for the Contao Manager. The Contao installation will then begin.
-    Finally, a connection to the database will be established. In Contao 5, there is no longer an installation tool; step 4 is not possible or required.
-4. Run the [install tool]({{% relref "/installation/contao-installtool" %}}) to configure the new database connection. 
+    Finally, configure the new database connection in the Contao Manager or in your application configuration.
 
 {{% notice info %}}
 If you have not moved to another server and have simply created a 1:1 copy on the same server, make sure to delete and recreate the application cache via the Contao Manager after adjusting the database connection to ensure that the changes are applied correctly and that you are on the correct database.
