@@ -481,7 +481,7 @@ Um die Anmeldung im Frontend zu ermöglichen, musst du mindestens die Felder Ben
 **Abonnierbare Newsletter:** Wenn du die Contao Newsletter-Erweiterung verwendest, kannst du hier festlegen, welche 
 Verteiler ein Mitglied abonnieren kann.
 
-**Spam-Schutz deaktivieren:** Hier kannst du den Spam-Schutz deaktivieren (nicht empfohlen). Diese Frage wirdn nur den
+**Spam-Schutz deaktivieren:** Hier kannst du den Spam-Schutz deaktivieren (nicht empfohlen). Diese Frage wird nur den
 Spambots »angezeigt«. Ohne Sicherheitsfrage ist es unter Umständen möglich, dass Spammer automatisiert Benutzerkonten
 erstellen und deine Webseite missbrauchen.
 
