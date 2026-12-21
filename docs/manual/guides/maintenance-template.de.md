@@ -15,7 +15,7 @@ Der Wartungsmodus lässt sich über den Menüpunkt Systemwartung aktivieren. Sob
 
 ![Contao Wartungsmodus]({{% asset "images/manual/guides/de/maintenance/wartungsmodus.jpg" %}}?classes=shadow)
 
-Im Core von Contao 4.9 sind für die Frontendausgabe im Wartungsmodus folgende Dateien zuständig:
+Im Core von Contao sind für die Frontendausgabe im Wartungsmodus folgende Dateien zuständig:
 
 - `service_unavailable.html.twig` - Wartungstemplate
 - `layout.html.twig` - Layoutemplate für alle Errortemplates

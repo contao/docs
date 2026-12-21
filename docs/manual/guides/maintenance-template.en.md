@@ -14,7 +14,7 @@ The maintenance mode can be activated via the menu item System Maintenance. As s
 
 ![Contao maintenance mode]({{% asset "images/manual/guides/de/maintenance/wartungsmodus.jpg" %}}?classes=shadow)
 
-In the core of Contao 4.9, the following files are responsible for the frontend output in maintenance mode:
+In the core of Contao, the following files are responsible for the frontend output in maintenance mode:
 
 - `service_unavailable.html.twig` - maintenance template
 - `layout.html.twig` - layout template for all error templates

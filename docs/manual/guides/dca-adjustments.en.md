@@ -13,7 +13,7 @@ tags:
 The Contao "[Data Container Array](https://docs.contao.org/dev/reference/dca/)" (DCA) offers numerous, 
 practical configuration options. Here you can find a selection of helpful examples.
 
-Starting with Contao 4.9, the respective customizations are expected in the »contao/dca« directory. If the directories 
+The respective customizations are expected to be in the »contao/dca« directory. If the directories 
 do not exist yet, you have to create them first. For each Contao table you need a separate file, 
 for example »contao/dca/tl_content.php«. After that, you need to recreate the application cache via the 
 [Contao Manager]({{% relref "/installation/contao-manager" %}}) or via the console. This step is required after every change.

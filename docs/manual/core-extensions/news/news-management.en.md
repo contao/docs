@@ -81,7 +81,7 @@ comments already submitted will still be visible to all visitors of the website.
 
 **Disable spam protection:** By default, visitors have to answer a security question when creating comments, so that 
 the comment function cannot be misused for spam purposes. However, if you want to allow only logged in members to 
-comment, you can disable the security question here. Since Contao 4.4, this question is only "displayed" to spambots.
+comment, you can disable the security question here. This question is only "displayed" to spambots.
 
 
 ## RSS feeds

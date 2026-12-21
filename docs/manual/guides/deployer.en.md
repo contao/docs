@@ -9,10 +9,6 @@ tags:
     - "Deployment"
 ---
 
-{{% notice info %}}
-The Deployer recipe is part of Deployer 7 and is intended to work for Contao 4.13 and higher.
-{{% /notice %}}
-
 ## Install Deployer
 
 If not done yet, install Deployer in your project as described [in the docs:][1]

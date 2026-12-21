@@ -6,7 +6,7 @@ aliases:
 weight: 40
 ---
 
-Simple tokens are placeholders that can output content just like insert tags. The difference is that simple tokens can not only output content, but also parse values with case queries and regular expressions. Simple tokens have been an integral part of Contao since version 2.x. Unlike insert tags, which can be used globally, simple tokens allow developers to decide which simple tokens are available and where they can be used. It is recommended to consult the documentation of the extension. Starting with Contao 4.10, simple tokens use the Symfony Expression Language, which can be used to extend the range of applications.
+Simple tokens are placeholders that can output content just like insert tags. The difference is that simple tokens can not only output content, but also parse values with case queries and regular expressions. Simple tokens have been an integral part of Contao since version 2.x. Unlike insert tags, which can be used globally, simple tokens allow developers to decide which simple tokens are available and where they can be used. It is recommended to consult the documentation of the extension. Simple tokens use the Symfony Expression Language, which can be used to extend the range of applications.
 
 ## How do I use simple tokens?
 
@@ -93,7 +93,7 @@ The operators can be set with or without spaces. Therefore both `{if form_name !
 
 ## Improved Simple Tokens
 
-As of Contao 4.10, Simple Tokens have been improved and now support the entire Symfony Expression Language.
+Simple Tokens support the entire Symfony Expression Language.
 This means that you can combine statements with AND/OR statements using `&&` and `||`:
 
 `{if form_value == "foo" || form_value == "bar"}`

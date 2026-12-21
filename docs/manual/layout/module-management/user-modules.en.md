@@ -469,9 +469,9 @@ login in the front end, you have to activate at least the fields username and pa
 **Subscribable newsletters:** If you are using the Contao newsletter extension, you can define here which distribution 
 lists a member can subscribe to.
 
-**Disable spam protection:** Here you can disable the spam protection (not recommended). Since Contao 4.4, this 
-question is only "displayed" to spambots. Without a security question it is possible that spammers automatically create 
-user accounts and abuse your website.
+**Disable spam protection:** Here you can disable the spam protection (not recommended). This question is only
+"displayed" to spambots. Without a security question it is possible that spammers automatically create user accounts and
+abuse your website.
 
 
 ### Account settings
@@ -758,9 +758,9 @@ clicking on this confirmation link is it possible to enter a new password.
 
 **Skip username:** If you select this option, the username will not be queried when you request it.
 
-**Disable spam protection:** Here you can disable the spam protection (not recommended). Since Contao 4.4, this 
-question is only "displayed" to spambots. Without a security question it is possible that spammers automatically 
-create user accounts and abuse your website.
+**Disable spam protection:** Here you can disable the spam protection (not recommended). This question is only
+"displayed" to spambots. Without a security question it is possible that spammers automatically create user accounts and
+abuse your website.
 
 
 ### Redirect settings
