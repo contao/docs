@@ -28,7 +28,7 @@ Darüberhinaus kann es nicht rückwärts-kompatible Änderungen geben, auf die m
 sind solche Änderungen in der `UPGRADE.md` des `contao/core-bundle` verzeichnet.
 
 
-## Contao `3.5` auf `4.x`
+## Contao `3.5` auf `4.13`
 
 1. Eine Kopie der Contao 3.5 Datenbank erzeugen.
 2. Eine neue [Contao 4 Installation][ContaoInstallation] erzeugen.
