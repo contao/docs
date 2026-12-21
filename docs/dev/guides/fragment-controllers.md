@@ -17,11 +17,6 @@ A regular page in Contao consists of various partials that build the actual page
 
 Splitting the page into these partials is the foundation of flexible page building in Contao.
 
-{{% notice info %}}
-The concept of modules and elements exists since the beginning of Contao.
-Front end modules and content elements as Symfony controller fragments are available since **Contao 4.5**.
-{{% /notice %}}
-
 {{% notice warning %}}
 Before you learn about fragments, make sure to
 [understand Symfony controllers](https://symfony.com/doc/current/controller.html).
@@ -80,7 +75,7 @@ Modules are used to simplify, everything mentioned here works exactly the same f
 Sometimes, one might need to override/extend the functionality of an existing Contao module.
 While you can still create a module the legacy way, it limits functionality and is not
 recommended anymore. However, there's nothing limiting us from extending an existing class and
-using it as a controller in Contao 4!
+using it as a controller!
 
 ```php
 // src/Controller/FrontendModule/AppExampleController.php

@@ -92,8 +92,8 @@ Die folgenden Dateien und Ordner müssen vom Quell- in den **Hauptordner** (**ni
 
 Die folgenden Dateien und Ordner sollten - sofern genutzt - vom Quell- zum Zielserver übertragen werden:
 
-- `config`  (bzw. **vor Contao 4.8** `app/config/`)         
-- `contao`  (bzw. **vor Contao 4.8** `app/Resources/contao/`
+- `config`
+- `contao`
 - `src`
 - `.env*`
 

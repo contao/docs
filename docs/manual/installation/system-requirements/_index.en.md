@@ -34,21 +34,21 @@ always use them.
 
 ### PHP Extensions
 
-| Extension Name                                    | Contao 4                                    | Contao 5 & 6                                |
-|:--------------------------------------------------|:--------------------------------------------|:--------------------------------------------|
-| [DOM][ext-dom] (`ext-dom`)                        | **required**                                | **required**                                |
-| [PCRE][ext-pcre] (`ext-pcre`)                     | **required**                                | **required**                                |
-| [Intl][ext-intl] (`ext-intl`)                     | **required**                                | **required**                                |
-| [PDO][ext-pdo] (`ext-pdo`)                        | **required**                                | **required**                                |
-| [ZLIB][ext-zlib] (`ext-zlib`)                     | **required**                                | **required**                                |
-| [JSON][ext-json] (`ext-json`)                     | **required**                                | **required**                                |
-| [Curl][ext-curl] (`ext-curl`)                     | **required**                                | **required**                                |
-| [Mbstring][ext-mbstring] (`ext-mbstring`)         | **required**                                | **required**                                |
-| [GD][ext-gd] (`ext-gd`)                           | **required**<sup>1</sup>                    | **required**<sup>1</sup>                    |
-| [Imagick][ext-imagick] (`ext-imagick`)            | requires GD, Imagick or Gmagick<sup>1</sup> | requires GD, Imagick or Gmagick<sup>1</sup> |
-| [Gmagick][ext-gmagick] (`ext-gmagick`)            | requires GD, Imagick or Gmagick<sup>1</sup> | requires GD, Imagick or Gmagick<sup>1</sup> |
-| [File Information][ext-fileinfo] (`ext-fileinfo`) | **required**                                | **required**                                |
-| [Sodium][ext-sodium] (`ext-sodium`)               | -                                           | **required** for PHP 8.3+<sup>2</sup>       |
+| Extension Name                                    | Contao 5 & 6                                |
+|:--------------------------------------------------|:--------------------------------------------|
+| [DOM][ext-dom] (`ext-dom`)                        | **required**                                |
+| [PCRE][ext-pcre] (`ext-pcre`)                     | **required**                                |
+| [Intl][ext-intl] (`ext-intl`)                     | **required**                                |
+| [PDO][ext-pdo] (`ext-pdo`)                        | **required**                                |
+| [ZLIB][ext-zlib] (`ext-zlib`)                     | **required**                                |
+| [JSON][ext-json] (`ext-json`)                     | **required**                                |
+| [Curl][ext-curl] (`ext-curl`)                     | **required**                                |
+| [Mbstring][ext-mbstring] (`ext-mbstring`)         | **required**                                |
+| [GD][ext-gd] (`ext-gd`)                           | **required**<sup>1</sup>                    |
+| [Imagick][ext-imagick] (`ext-imagick`)            | requires GD, Imagick or Gmagick<sup>1</sup> |
+| [Gmagick][ext-gmagick] (`ext-gmagick`)            | requires GD, Imagick or Gmagick<sup>1</sup> |
+| [File Information][ext-fileinfo] (`ext-fileinfo`) | **required**                                |
+| [Sodium][ext-sodium] (`ext-sodium`)               | **required** for PHP 8.3+<sup>2</sup>       |
 
 {{% notice info %}}
 <sup>1</sup> Contao automatically selects an image processing library depending on its availability.
@@ -290,7 +290,7 @@ conditions are not met, only URLs like `https://example.com/index.php/contao/ins
 
 You will also need to enable the `Options SymLinksIfOwnerMatch` directive for your `Directory` as Contao uses symlinks.
 
-The minimum `VirtualHost` configuration would look like this for example (exchange `…/public` for `…/web` in Contao 4.9 or older):
+The minimum `VirtualHost` configuration would look like this for example:
 
 ```
 <VirtualHost *:80>
@@ -312,7 +312,7 @@ The minimum `VirtualHost` configuration would look like this for example (exchan
 Most importantly you need to make sure that all requests not pointing to an actual file are passed along to be processed by the application
 via `try_files $uri /index.php$is_args$args;`.
 
-The minimum `server` definition could look like this for example (exchange `…/public` for `…/web` in Contao 4.9 or older):
+The minimum `server` definition could look like this for example:
 
 ```
 server {

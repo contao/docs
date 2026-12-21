@@ -88,8 +88,8 @@ The following files and folders must be transferred from the source server to th
 
 The following files and folders need to be transferred from the source to the target machine, if applicable.
 
-- `config`  (or **before Contao 4.8** `app/config/`)         
-- `contao`  (or **before Contao 4.8** `app/Resources/contao/`
+- `config`
+- `contao`
 - `src`
 - `.env*`
 

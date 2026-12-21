@@ -187,7 +187,6 @@ the Access Token also must have the rights to create timeline posts on the Faceb
 ![News archive settings]({{% asset "images/manual/extensions/en/contao-news-facebook_archive_settings_en.png" %}}?classes=shadow)
 
 Any downloaded images will be saved to the folder configured in your news archive (`files/facebook_images` by default).
-Like any other folder, this folder needs to be made public under Contao 4!
 
 
 ### Additional settings

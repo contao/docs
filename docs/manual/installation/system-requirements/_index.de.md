@@ -38,21 +38,21 @@ empfohlen, diese immer zu verwenden.
 
 ### PHP-Erweiterungen
 
-| Extension Name                                    | Contao 4                                       | Contao 5 & 6                                   |
-|:--------------------------------------------------|:-----------------------------------------------|:-----------------------------------------------|
-| [DOM][ext-dom] (`ext-dom`)                        | **erforderlich**                               | **erforderlich**                               |
-| [PCRE][ext-pcre] (`ext-pcre`)                     | **erforderlich**                               | **erforderlich**                               |
-| [Intl][ext-intl] (`ext-intl`)                     | **erforderlich**                               | **erforderlich**                               |
-| [PDO][ext-pdo] (`ext-pdo`)                        | **erforderlich**                               | **erforderlich**                               |
-| [ZLIB][ext-zlib] (`ext-zlib`)                     | **erforderlich**                               | **erforderlich**                               |
-| [JSON][ext-json] (`ext-json`)                     | **erforderlich**                               | **erforderlich**                               |
-| [Curl][ext-curl] (`ext-curl`)                     | **erforderlich**                               | **erforderlich**                               |
-| [Mbstring][ext-mbstring] (`ext-mbstring`)         | **erforderlich**                               | **erforderlich**                               |
-| [GD][ext-gd] (`ext-gd`)                           | **erforderlich**<sup>1</sup>                   | **erforderlich**<sup>1</sup>                   |
-| [Imagick][ext-imagick] (`ext-imagick`)            | erfordert GD, Imagick oder Gmagick<sup>1</sup> | erfordert GD, Imagick oder Gmagick<sup>1</sup> |
-| [Gmagick][ext-gmagick] (`ext-gmagick`)            | erfordert GD, Imagick oder Gmagick<sup>1</sup> | erfordert GD, Imagick oder Gmagick<sup>1</sup> |
-| [File Information][ext-fileinfo] (`ext-fileinfo`) | **erforderlich**                               | **erforderlich**                               |
-| [Sodium][ext-sodium] (`ext-sodium`)               | -                                              | **erforderlich** für PHP 8.3+<sup>2</sup>      |
+| Extension Name                                    | Contao 5 & 6                                   |
+|:--------------------------------------------------|:-----------------------------------------------|
+| [DOM][ext-dom] (`ext-dom`)                        | **erforderlich**                               |
+| [PCRE][ext-pcre] (`ext-pcre`)                     | **erforderlich**                               |
+| [Intl][ext-intl] (`ext-intl`)                     | **erforderlich**                               |
+| [PDO][ext-pdo] (`ext-pdo`)                        | **erforderlich**                               |
+| [ZLIB][ext-zlib] (`ext-zlib`)                     | **erforderlich**                               |
+| [JSON][ext-json] (`ext-json`)                     | **erforderlich**                               |
+| [Curl][ext-curl] (`ext-curl`)                     | **erforderlich**                               |
+| [Mbstring][ext-mbstring] (`ext-mbstring`)         | **erforderlich**                               |
+| [GD][ext-gd] (`ext-gd`)                           | **erforderlich**<sup>1</sup>                   |
+| [Imagick][ext-imagick] (`ext-imagick`)            | erfordert GD, Imagick oder Gmagick<sup>1</sup> |
+| [Gmagick][ext-gmagick] (`ext-gmagick`)            | erfordert GD, Imagick oder Gmagick<sup>1</sup> |
+| [File Information][ext-fileinfo] (`ext-fileinfo`) | **erforderlich**                               |
+| [Sodium][ext-sodium] (`ext-sodium`)               | **erforderlich** für PHP 8.3+<sup>2</sup>      |
 
 {{% notice info %}}
 <sup>1</sup> Contao wählt automatisch eine Bildverarbeitungsbibliothek je nach Verfügbarkeit aus.
@@ -302,8 +302,7 @@ nur URLs wie `https://example.com/index.php/contao/install` möglich sein.
 
 Für Contao muss auch die Einstellung `Options SymLinksIfOwnerMatch` in der `Directory` Konfiguration aktiv sein, da Symlinks zum Einsatz kommen.
 
-Eine minimale `VirtualHost` Konfiguration für den Apache-Webserver könnte also z. B. so aussehen (`…/public` mit `…/web` austauschen für
-Contao 4.9 oder älter):
+Eine minimale `VirtualHost` Konfiguration für den Apache-Webserver könnte also z. B. so aussehen:
 
 ```
 <VirtualHost *:80>
@@ -325,8 +324,7 @@ Contao 4.9 oder älter):
 Am wichtigsten ist es sicherzustellen, dass alle Anfragen, die nicht an eine existierende Datei gehen, an die PHP-Applikation zur Verarbeitung
 weitergegeben werden. Dies passiert über die Anweisung `try_files $uri /index.php$is_args$args;`.
 
-Eine minimale `server` Definition für den NGINX könnte so aussehen (`…/public` mit `…/web` austauschen für
-Contao 4.9 oder älter):
+Eine minimale `server` Definition für den NGINX könnte so aussehen:
 
 ```
 server {

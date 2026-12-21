@@ -133,7 +133,7 @@ $ composer update
 Open the [Contao install tool]({{% relref "/installation/contao-installtool" %}}) and check if any changes to your database are necessary after 
 the update. If necessary, make the suggested changes and then close the install tool.
 
-Instead of using the Contao install tool, (with Contao 4.9 or later) you can use the command
+Instead of using the Contao install tool, you can use the command
 
 ```bash
 $ vendor/bin/contao-console contao:migrate
@@ -207,7 +207,7 @@ Finally you have to update the database tables.
 Open the [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) and check if changes to your database are necessary. If necessary, 
 make the suggested changes and then close the install tool.
 
-Instead of the Contao install tool, (with Contao 4.9 or later) you can use the command line and run the command 
+Instead of the Contao install tool, you can use the command line and run the command 
 
 ```bash
 $ vendor/bin/contao-console contao:migrate

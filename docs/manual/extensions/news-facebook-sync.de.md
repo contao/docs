@@ -193,8 +193,7 @@ hier anmeldet, muss außerdem die Berechtigung haben, Posts auf der Timeline der
 
 ![Nachrichtenarchiv Einstellungen]({{% asset "images/manual/extensions/de/contao-news-facebook_archive_settings_de.png" %}}?classes=shadow)
 
-Heruntergeladene Bilder werden im eingestellten Ordner gespeichert (Standard: `files/facebook_images`). Dieser Ordner
-muss in Contao 4 veröffentlicht werden!
+Heruntergeladene Bilder werden im eingestellten Ordner gespeichert (Standard: `files/facebook_images`).
 
 
 ### Zusätzliche Einstellungen

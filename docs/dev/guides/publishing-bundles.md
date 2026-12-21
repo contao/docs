@@ -42,7 +42,7 @@ your package contains.
     integrate their functionality into the CMS. 
 
  4. The `contao-module` type was necessary to integrate a Contao 3 extension into
-    Composer and Contao 4. Using it is not recommended anymore, as Contao 3 has reached
+    Composer and Contao 4 and higher. Using it is not recommended anymore, as Contao 3 has reached
     its end of life. Refer to the [CCA Plugin Documentation][CCA] for integration details.    
 
 

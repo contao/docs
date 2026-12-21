@@ -300,10 +300,6 @@ There are two fundamentally different ways to render fragments:
 
 ### Inline Fragments
 
-{{% notice info %}}
-Before **Contao 4.9**, inline fragments cannot affect the cache time of the page response.
-{{% /notice %}}
-
 By default, fragments like frontend modules and content elements are rendered directly inside the main request.
 This means the content of an inline fragment will be cached for as long as the page is cached, as configured
 in the page setting. If a fragment returns caching information in its response, the page's cache time and the fragment

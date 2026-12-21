@@ -29,7 +29,7 @@ Further functions are planned for the future, such as Define system settings.
 The Contao Manager is optional and not required for running Contao. However, the tool makes it easier for beginners to 
 install and manage extensions because no composer knowledge is required.
 
-It is still possible to manage the installation of Contao 4 and extensions directly from the command line using Composer.
+It is still possible to manage the installation of Contao and extensions directly from the command line using Composer.
 
 ## Install Contao Manager
 

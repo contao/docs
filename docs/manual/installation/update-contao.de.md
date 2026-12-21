@@ -138,7 +138,7 @@ $ composer update
 Änderungen an deiner Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch und schließe 
 dann das Installtool.
 
-Anstelle des Contao-Installtools kannst du (ab Contao 4.9) zur Aktualisierung der Datenbanktabellen auf der 
+Anstelle des Contao-Installtools kannst du zur Aktualisierung der Datenbanktabellen auf der 
 Kommandozeile das Command 
 ```bash
 $ vendor/bin/contao-console contao:migrate
@@ -214,7 +214,7 @@ Zum Abschluss musst du noch die Datenbanktabellen aktualisieren.
 Öffne das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) und überprüfe, ob nach der Aktualisierung Änderungen an deiner 
 Datenbank notwendig sind. Führe gegebenenfalls die vorgeschlagenen Änderungen durch und schließe dann das Installtool.
 
-Anstelle des Contao-Installtools kannst du (ab Contao 4.9) zur Aktualisierung der Datenbanktabellen auf der 
+Anstelle des Contao-Installtools kannst du zur Aktualisierung der Datenbanktabellen auf der 
 Kommandozeile das Command 
 ```bash
 $ vendor/bin/contao-console contao:migrate

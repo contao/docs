@@ -686,10 +686,6 @@ a rule of thumb, we suggest to stick to **Contao 5 only** for new extensions, *i
 be doable without maintaining a completely different branch but there are some pitfalls. Read more about that in the
 following section.
 
-🔴 From a Twig support perspective, supporting Contao 4.9 LTS is not feasible, as native support for it was only added
-to the core in Contao 4.12. Also note, that Contao 4.9 is in the [security-only phase][Release plan] as of mid february
-2023 and will not be maintained anymore a year after that.
-
 #### Considerations when also supporting Contao 4.13
 
 In Contao 5.0, a new structure for content elements was introduced, that features directories (`content_element`),
