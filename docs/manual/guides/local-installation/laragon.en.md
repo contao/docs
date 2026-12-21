@@ -312,7 +312,7 @@ in addition:
 DB password field remains empty (if no password has been set) and the project name (i.e. mycompany) is entered for the database name.
 - Update the database via the Contao Manager or `vendor/bin/contao-console contao:migrate`.
 - At the end of the installation process, create an administrator account for the Contao back end via the Contao Manager or
-[`contao:user:create`]({{% relref "/cli/user#contaousercreate" %}}).
+[`contao:user:create`]({{% relref "/cli/user#contao-user-create" %}}).
 - The Contao front and back end and the Contao Manager should now be accessible via the following URLs:
 
   

@@ -17,7 +17,7 @@ You can then use GitHub to create a pull request.
 
 {{% faq "I have forgotten my administrator password, how can I reset it?" %}}
 You can reset your password on the command line using
-[`contao:user:password`]({{% relref "/cli/user#contaouserpassword" %}}).
+[`contao:user:password`]({{% relref "/cli/user#contao-user-password" %}}).
 {{% /faq %}}
 
 {{% faq "Can I maintain multiple websites with Contao?" %}}

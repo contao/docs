@@ -18,7 +18,7 @@ deine Vorschläge hinzufügen kannst. Anschließend kannst du über GitHub einen
 
 {{% faq "Ich habe mein Administrator-Passwort vergessen, wie kann ich es zurücksetzen?" %}}
 Du kannst dein Passwort über die Kommandozeile mit
-[`contao:user:password`]({{% relref "/cli/user#contaouserpassword" %}}) zurücksetzen.
+[`contao:user:password`]({{% relref "/cli/user#contao-user-password" %}}) zurücksetzen.
 {{% /faq %}}
 
 {{% faq "Kann ich mit Contao mehrere Webseiten pflegen?" %}}

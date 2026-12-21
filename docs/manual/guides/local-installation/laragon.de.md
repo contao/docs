@@ -266,7 +266,7 @@ hinzu:
 das DB-Passwortfeld bleibt leer (sofern kein Passwort gesetzt wurde) und für den Datenbanknamen wird der Projektname (also mycompany) eingetragen.
 + Aktualisiere die Datenbank über den Contao Manager oder `vendor/bin/contao-console contao:migrate`.
 + Lege am Ende des Installationsprozesses ein Administratorkonto für das Contao-Backend über den Contao Manager oder
-[`contao:user:create`]({{% relref "/cli/user#contaousercreate" %}}) an.
+[`contao:user:create`]({{% relref "/cli/user#contao-user-create" %}}) an.
 + Das Contao-Frontend und Backend und der Contao Manager sollten nun über folgende URLs aufrufbar sein:
 
 **Contao-Frontend:** http://mycompany.local/  

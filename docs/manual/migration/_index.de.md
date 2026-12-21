@@ -42,7 +42,8 @@ sind solche Änderungen in der `UPGRADE.md` des `contao/core-bundle` verzeichnet
     * `templates/`
 5. In der Konfiguration des Webservers die Domain auf den `public/` Unterordner zeigen lassen 
 (siehe [Hosting Konfiguration][HostingConfig]).
-6. Starte die Datenbankmigration über den Contao Manager oder über `vendor/bin/contao-console contao:migrate` auf der Konsole. _Hinweis:_ vorerst keine Tabellen oder Felder löschen lassen.
+6. Starte die Datenbankmigration über den Contao Manager oder über `vendor/bin/contao-console contao:migrate` auf der Konsole.
+_Hinweis:_ vorerst keine Tabellen oder Felder löschen lassen.
 
 
 ### Extensions
@@ -52,7 +53,7 @@ eines solchen Updates überprüft werden, ob es nicht neuere, dediziert für Con
 oder kompatible Alternativen - welche dann direkt über Composer oder dem Contao Manager installiert werden können. Im Zweifelsfall sollte 
 man prüfen, ob die jeweilige Extension tatsächlich noch gebraucht wird und ansonsten ausgebaut werden kann.
 
-Hat man eine oder mehrere Extensions nachinstalliert, kann danach wieder das Installtool im Browser oder `contao:migrate` auf der Konsole
+Hat man eine oder mehrere Extensions nachinstalliert, kann danach wieder der Contao Manager oder `contao:migrate` auf der Konsole
 aufgerufen werden, um wiederum Migrationen durchführen zu lassen die die jeweilige Extension evt. mitbringt.
 
 
@@ -192,7 +193,6 @@ vendor/bin/contao-console contao:migrate
 
 
 [ContaoInstallation]: {{% relref "/installation/install-contao" %}}
-[ContaoInstallTool]: https://docs.contao.org/4.x/manual/de/installation/contao-installtool/
 [HostingConfig]: {{% relref "/installation/system-requirements#hosting-konfiguration" %}}
 [ContaoManager]: {{% relref "/installation/contao-manager" %}}
 [TwigTemplates]: {{% relref "/layout/templates/twig" %}}

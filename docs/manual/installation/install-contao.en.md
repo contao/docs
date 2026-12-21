@@ -118,7 +118,7 @@ You can also create a database beforehand on the command line:<br>
 {{% notice note %}}
 Contao needs to know the corresponding connection data for your database. This information can either be retrieved via 
 an existing "config/parameters.yaml"
-or via a "[.env.local](https://docs.contao.org/dev/getting-started/starting-development/#application-configuration)" file 
+or via a "[.env.local](https://docs.contao.org/dev/getting-started/starting-development/#application-configuration)" file
 in the root directory of your installation.<br><br> 
 For details on the necessary environment variables ([DATABASE_URL](https://docs.contao.org/dev/reference/config/#database-url) 
 and [APP_SECRET](https://docs.contao.org/dev/reference/config/#app-secret)) in a ".env" file you can find 
