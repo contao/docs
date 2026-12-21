@@ -80,8 +80,8 @@ folgendes Symbol ![Konsolenausgabe anzeigen/verstecken]({{% asset "icons/konsole
 
 ![Erweiterungen im Contao Manager installieren]({{% asset "images/manual/installation/de/erweiterungen-im-contao-manager-installieren.png" %}}?classes=shadow)
 
-Sobald der Contao Manager die Erweiterung(en) installiert hat, musst du das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) 
-aufrufen, um die Datenbank zu aktualisieren.
+Sobald der Contao Manager die Erweiterung(en) installiert hat, musst du die Datenbank über die entsprechende Funktion im
+Contao Manager oder über die Kommandozeile aktualisieren.
 
 ![Erweiterungen im Contao Manager installiert]({{% asset "images/manual/installation/de/erweiterungen-im-contao-manager-installiert.png" %}}?classes=shadow)
 

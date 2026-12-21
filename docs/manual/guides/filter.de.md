@@ -258,8 +258,8 @@ PaletteManipulator::create()
 ```
 
 Damit Contao diese Angaben übernimmt musst du im Anschluss über den [Contao Manager]({{% relref "/installation/contao-manager" %}}) 
-im Bereich »Systemwartung« den »Anwendungs-Cache« aktualisieren. Rufe dann das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) auf. Dieses erkennt 
-das neue Feld und bietet dir die Erstellung in der Datenbanktabelle »tl_content« an. Bei jeder Änderung der Datei 
+im Bereich »Systemwartung« den »Anwendungs-Cache« aktualisieren. Aktualisiere dann die Datenbank über den Contao Manager oder
+`vendor/bin/contao-console contao:migrate`. Dadurch wird das neue Feld in der Datenbanktabelle »tl_content« angelegt. Bei jeder Änderung der Datei
 »contao/dca/tl_content.php« wird dies dann erneut notwendig.
 
 Das Inhaltselement vom Typ »Text« enthält nun ein neues Eingabefeld (als Schlüssel/Wert-Paar) für unsere 

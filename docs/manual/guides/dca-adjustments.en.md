@@ -90,8 +90,8 @@ PaletteManipulator::create()
 unset($GLOBALS['TL_DCA']['tl_member']['fields']['company']);
 ```
 
-Note: with this change, the column `company` will be suggested for deletion when you run
-[Update tables]({{% relref "/installation/contao-installtool#update-tables" %}}) in the Contao Install Tool!
+Note: with this change, the column `company` will be suggested for deletion when you update the database via the
+Contao Manager or [`contao:migrate`]({{% relref "/cli/migrate" %}})!
 {{% /expand %}}
 
 {{% expand "Show IDs in page tree" %}}

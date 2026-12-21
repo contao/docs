@@ -16,8 +16,8 @@ You can then use GitHub to create a pull request.
 ## General
 
 {{% faq "I have forgotten my administrator password, how can I reset it?" %}}
-If there are multiple records in the database table "tl_user" for which the admin flag is set, you can reset the first 
-value for all of them to create a new administrator in the Contao [install toolbar]({{% relref "/installation/contao-installtool" %}}).
+You can reset your password on the command line using
+[`contao:user:password`]({{% relref "/cli/user#contao-user-password" %}}).
 {{% /faq %}}
 
 {{% faq "Can I maintain multiple websites with Contao?" %}}

@@ -201,11 +201,6 @@ keine Emojis).
 Es wird außerdem empfohlen, MySQL im "Strict Mode" zu betreiben, um korrupte oder abgeschnittene
 Daten zu verhindern und die Datenintegrität zu gewährleisten.
 
-{{% notice info %}}
-Das Install-Tool zeigt jetzt eine Warnmeldung an, wenn der Datenbankserver nicht im
-"Strict Mode" läuft.
-{{% /notice %}}
-
 Um den "Strict Mode" zu aktivieren, ergänze folgendes in deiner `my.cnf` oder `my.ini` Datei
 bzw. stelle sicher, dass die Einstellung entsprechend angepasst oder erweitert wird:
 
@@ -297,8 +292,8 @@ ab. Weit verbreitete Beispiele sind Apache und NGINX:
 Für Apache stellt Contao eine [Standard `.htaccess`](https://github.com/contao/contao/blob/5.0.7/manager-bundle/skeleton/public/.htaccess) 
 Datei im öffentlichen Verzeichnis zur Verfügung. Damit diese Datei von Apache verarbeitet wird muss sichergestellt sein, dass die Direktive
 `AllowOverride All` für das `Directory` in der `VirtualHost` Definition der Webserver-Konfiguration vorhanden ist. Darüberhinaus muss das
-Apache-Modul `mod_rewrite` aktiv sein, damit URLs wie `https://example.com/contao/install` möglich sind. Falls beides nicht zutrifft würden
-nur URLs wie `https://example.com/index.php/contao/install` möglich sein.
+Apache-Modul `mod_rewrite` aktiv sein, damit URLs wie `https://example.com/contao` möglich sind. Falls beides nicht zutrifft würden
+nur URLs wie `https://example.com/index.php/contao` möglich sein.
 
 Für Contao muss auch die Einstellung `Options SymLinksIfOwnerMatch` in der `Directory` Konfiguration aktiv sein, da Symlinks zum Einsatz kommen.
 

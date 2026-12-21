@@ -91,8 +91,8 @@ Um die Abhängigkeit hinzuzufügen, muss folgendes in der `composer.json` eingef
 {{% /expand %}}
 
 Nachdem diese Änderungen gemacht wurden, kann nun ein `composer update` auf der Kommandozeile oder eine
-Paketaktualisierung im Contao Manager durchgeführt werden. Danach wie gewohnt das Contao Install Tool aufrufen, um die
-Datenbank zu aktualisieren.
+Paketaktualisierung im Contao Manager durchgeführt werden. Danach die Datenbank über den Contao Manager oder
+`vendor/bin/contao-console contao:migrate` aktualisieren.
 
 
 ### Contao 3

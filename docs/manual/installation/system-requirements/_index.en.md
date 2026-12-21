@@ -192,11 +192,6 @@ The use of `utf8` instead of the `utf8mb4` character set results in a worse UTF8
 It is further recommended to run MySQL in "strict mode" to prevent corrupt or truncated
 data and to guarantee data integrity.
 
-{{% notice info %}}
-The install tool now shows a warning if the database server is not running
-in strict mode.
-{{% /notice %}}
-
 To enable it, add the following to your `my.cnf` or `my.ini` file or make sure that the
 setting is adjusted accordingly:
 
@@ -285,8 +280,8 @@ Apache and NGINX:
 Contao provides a [default `.htaccess`](https://github.com/contao/contao/blob/5.0.7/manager-bundle/skeleton/public/.htaccess) file in the 
 public directory in case you are using Apache as your web server. You will need to make sure that the `AllowOverride All` directive for your
 `Directory` in your `VirtualHost` definition is set, so that the `.htaccess` is actually processed by Apache. Furthermore you will need 
-`mod_rewrite` to be enabled in your Apache web server so that URLs like `https://example.com/contao/install` will work. If either of these 
-conditions are not met, only URLs like `https://example.com/index.php/contao/install` will work.
+`mod_rewrite` to be enabled in your Apache web server so that URLs like `https://example.com/contao` will work. If either of these
+conditions are not met, only URLs like `https://example.com/index.php/contao` will work.
 
 You will also need to enable the `Options SymLinksIfOwnerMatch` directive for your `Directory` as Contao uses symlinks.
 

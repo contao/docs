@@ -115,8 +115,8 @@ scp -r files/ templates/ composer.json composer.lock your_server:/www/project/
    herstellen.
    Nutze dazu entweder den [Contao Manager]({{% relref "/installation/install-contao#installation-mit-dem-contao-manager" %}}) oder die [Kommandozeile]({{% relref "/installation/install-contao#installation-ueber-die-kommandozeile" %}}).
 3. Wenn Du nicht mit der Kommandozeile arbeiten willst rufe im Browser diese URL auf: `https://example.com/contao-manager.phar.php`
-	Der Contao Manager startet und frägt nach Benutzernamen und Passwort für den Contao Manager. Anschließend beginnt die Installation von Contao. Zum Schluss wird noch die Verbindung zur Datenbank hergestellt. Bei Contao 5 gibt es kein Installtool mehr, Schritt 4 ist nicht möglich/erforderlich.
-4. Führe dann das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) aus, um die neue Datenbankverbindung einzurichten.
+	Der Contao Manager startet und frägt nach Benutzernamen und Passwort für den Contao Manager. Anschließend beginnt die Installation
+    von Contao. Zum Schluss richtest du die neue Datenbankverbindung im Contao Manager oder in deiner Anwendungskonfiguration ein.
 
 {{% notice info %}}
 Solltest du keinen Umzug auf einen anderen Server durchgeführt, sondern lediglich eine 1:1-Kopie auf demselben Server erstellt haben, achte unbedingt darauf, nach der Anpassung der Datenbankverbindung den Anwendungscache über den Contao Manager zu löschen und neu zu erstellen, um sicherzustellen, dass die Änderungen korrekt übernommen werden und du auf der richtigen Datenbank bist.

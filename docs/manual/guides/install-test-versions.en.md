@@ -165,7 +165,7 @@ next version:
 }
 ```
 
-Note that in this case we also need to require the `contao/core-bundle` and the `contao/installation-bundle`, which we
+Note that in this case we also need to require the `contao/core-bundle`, which we
 would usually not include in the project's `composer.json`. This is necessary, since we want to tell Composer to
 specifically install a development version, without lowering the `minimum-stability` to `dev` (wich would drastically
 increase computation time and memory consumption during a composer update).

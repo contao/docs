@@ -260,18 +260,17 @@ hinzu:
 
 ![Bearbeiten drivers\etc\hosts im Laragon-Verwaltungspanel]({{% asset "images/manual/guides/local-installation/de/laragon/20_laragon_hosts.png" %}}?width=500px&classes=shadow)
 
-+ Wenn der neue virtuelle Host korrekt konfiguriert ist, sollte man jetzt das [Contao-Installtool]({{% relref "/installation/contao-installtool" %}}) über `http://mycompany.local/contao/install` aufrufen können.
-+ Nach Bestätigung der Lizenzbedingungen setzt man zunächst wie gewohnt das Passwort des Contao-Installtools und trägt im nächsten Schritt die Datenbankzugangsdaten in die entsprechenden Felder ein. Standardmäßig lautet der DB-Benutzername root, das DB-Passwortfeld bleibt leer (sofern kein Passwort gesetzt wurde) und für den Datenbanknamen wird der Projektname (also mycompany) eingetragen:
-
-![Contao-Installtool]({{% asset "images/manual/guides/local-installation/de/laragon/21_contao_installtool.png" %}}?width=800px&classes=shadow)
-
-+ Sofern Contao erfolgreich eine Verbindung zur angegebenen Datenbank aufbauen kann, erfolgt unmittelbar danach die Aktualisierung der Datenbank, indem alle erforderlichen Tabellen und die Datenbankstruktur generiert werden.
-+ Am Ende des Installationsprozesses wird schließlich noch ein Administratorkonto für das Contao-Backend angelegt.
-+ Das Contao-Frontend und Backend, das Contao-Installtool und der Contao Manager sollten nun über folgende URLs aufrufbar sein:
++ Wenn der neue virtuelle Host korrekt konfiguriert ist, sollte man jetzt den
+[Contao Manager]({{% relref "/installation/contao-manager" %}}) über `http://mycompany.local/contao-manager.phar.php` aufrufen können.
++ Trage die Datenbankzugangsdaten in die entsprechenden Felder ein. Standardmäßig lautet der DB-Benutzername root,
+das DB-Passwortfeld bleibt leer (sofern kein Passwort gesetzt wurde) und für den Datenbanknamen wird der Projektname (also mycompany) eingetragen.
++ Aktualisiere die Datenbank über den Contao Manager oder `vendor/bin/contao-console contao:migrate`.
++ Lege am Ende des Installationsprozesses ein Administratorkonto für das Contao-Backend über den Contao Manager oder
+[`contao:user:create`]({{% relref "/cli/user#contao-user-create" %}}) an.
++ Das Contao-Frontend und Backend und der Contao Manager sollten nun über folgende URLs aufrufbar sein:
 
 **Contao-Frontend:** http://mycompany.local/  
 **Contao-Backend:** http://mycompany.local/contao (bzw. http://mycompany.local/contao/login)  
-**Contao-Installtool:** http://mycompany.local/contao/install  
 **Contao Manager:** http://mycompany.local/contao-manager.phar.php  
 (der Systemcheck des Contao Managers sollte den Pfad zur PHP-Binary automatisch erkennen, wenn in der Serverkonfiguration eine manuelle Konfiguration über »_Andere …_«  ausgewählt wird)
 
@@ -328,7 +327,8 @@ composer require contao/official-demo:4.4.0
 ```
 
 + Composer führt anschließend eine Abhängigkeitsauflösung aus. Ist diese erfolgreich, wird das Paket heruntergeladen und im System installiert.
-+ Das Contao-Installtool aufrufen und den SQL-Datenbankdump der Contao Official Demo (COD) importieren. Achtung: Alle bereits in der Datenbank vorhandenen Daten werden beim Import des COD-Dumps gelöscht.
++ Den SQL-Datenbankdump der Contao Official Demo (COD) mit phpMyAdmin importieren. Achtung: Alle bereits in der Datenbank
+vorhandenen Daten werden beim Import des COD-Dumps gelöscht.
 
 {{% notice info %}}
 Wie jedes andere Paket/Bundle auch, kann die Contao Official Demo (COD) selbstverständlich genauso via Contao Manager installiert werden.
