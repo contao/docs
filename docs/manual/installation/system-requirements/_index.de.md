@@ -17,7 +17,7 @@ seine [Systemvoraussetzungen]({{% relref "/installation/contao-manager#systemvor
 {{% /notice %}}
 
 
-## Software-Empfehlungen
+## Software-Empfehlungen und -Mindestanforderungen
 
 Die Mindestanforderungen hängen davon ab, ob du die neueste oder die _Long Term Support-Version_ installierst. Alle 
 gepflegten Versionen von Contao sind mit den neuesten PHP- und MySQL-Versionen kompatibel. Daher wird grundsätzlich 
@@ -25,6 +25,15 @@ empfohlen, diese immer zu verwenden.
 
 - **PHP:** Version 8.4+ (neueste Patch-Version)
 - **MySQL:** Version 8.0+ oder gleichwertiger **MariaDB** Server
+
+
+### Minimale PHP Version
+
+| Contao Version  | Minimale PHP Version |
+| --------------- | -------------------- |
+| Contao **6.0+** | PHP **8.4.1**        |
+| Contao **5.7+** | PHP **8.3.0**        |
+| Contao **5.3+** | PHP **8.1.0**        |
 
 
 ### PHP-Erweiterungen
@@ -163,30 +172,6 @@ führen.
 | `opcache.save_comments`         | `On`                      | _nicht anwendbar_       | Dies wird für das Lesen von Annotations in PHP Dateien benötigt.                                                                                          |
 
 
-### MySQL-Konfiguration
-
-- **MySQL** Tabellenformat `InnoDB` (Standard seit MySQL 5.7)
-- **MySQL** Option `innodb_large_prefix = 1` (standardmäßig aktiviert seit MySQL 5.7.7)
-- **MySQL** Option `innodb_file_format = Barracuda` (nicht mehr notwendig seit MySQL 8.0)
-- **MySQL** Option `innodb_file_per_table = 1` (standardmäßig aktiviert seit MySQL 5.6.7)
-- **MySQL** Zeichensatz `utf8mb4`
-
-
-### Mindestanforderungen an PHP
-
-### Contao 5.7 und höher
-
-- **PHP** Version 8.3.0 oder höher ist erforderlich.
-
-### Contao 5.5 und höher
-
-- **PHP** Version 8.2.0 oder höher ist erforderlich.
-
-#### Contao 5.0 und höher
-
-- **PHP** Version 8.1.0 oder höher ist erforderlich.
-
-
 ### Wechsel der PHP-Version
 
 Falls die PHP-Version einer laufenden Contao-Instanz geändert werden soll, sollte immer ein volles `composer update` nach dem Wechsel
@@ -252,6 +237,15 @@ ist aktiv wenn einer dieser Modi aktiviert ist. Der »Strict Modus« ist in aktu
 dass fehlerhafte Datenbankoperationen auch tatsächlich einen Fehler verursachen, anstatt ohne Meldung vom Datenbankserver ignoriert zu
 werden. Dies führt zu einer verbesserten Datenintegrität und Sicherheit.
 {{% /notice %}}
+
+
+### MySQL-Konfiguration
+
+- **MySQL** Tabellenformat `InnoDB` (Standard seit MySQL 5.7)
+- **MySQL** Option `innodb_large_prefix = 1` (standardmäßig aktiviert seit MySQL 5.7.7)
+- **MySQL** Option `innodb_file_format = Barracuda` (nicht mehr notwendig seit MySQL 8.0)
+- **MySQL** Option `innodb_file_per_table = 1` (standardmäßig aktiviert seit MySQL 5.6.7)
+- **MySQL** Zeichensatz `utf8mb4`
 
 
 ## Webserver
