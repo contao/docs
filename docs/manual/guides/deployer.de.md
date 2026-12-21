@@ -119,9 +119,9 @@ verwendet, dann definiere diesen entsprechend in `composer.json`, damit Deployer
 
 ```json
 {
-  "extra": {
-    "public-dir": "web"
-  }
+    "extra": {
+        "public-dir": "web"
+    }
 }
 ```
 {{% /notice %}}

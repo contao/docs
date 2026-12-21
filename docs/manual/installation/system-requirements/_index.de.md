@@ -276,9 +276,9 @@ dann definiere diesen entsprechend, um für zukünftige Contao Versionen gerüst
 
 ```json
 {
-  "extra": {
-    "public-dir": "web"
-  }
+    "extra": {
+        "public-dir": "web"
+    }
 }
 ```
 

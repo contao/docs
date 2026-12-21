@@ -111,9 +111,9 @@ of the project:
 
 ```json
 {
-  "extra": {
-    "public-dir": "web"
-  }
+    "extra": {
+        "public-dir": "web"
+    }
 }
 ```
 {{% /notice %}}

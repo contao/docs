@@ -264,9 +264,9 @@ of the project in order to be prepared for future versions of contao:
 
 ```json
 {
-  "extra": {
-    "public-dir": "web"
-  }
+    "extra": {
+        "public-dir": "web"
+    }
 }
 ```
 
