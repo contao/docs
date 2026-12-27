@@ -232,7 +232,7 @@ Contao [DCA](https://docs.contao.org/dev/framework/dca/) Manipulation. In Zusamm
 die Contao-Datei [tl_content.php](https://github.com/contao/contao/blob/4.13/core-bundle/src/Resources/contao/dca/tl_content.php) 
 und die entsprechende Datenbanktabelle `tl_content` verantwortlich die wir wie folgt erweitern:
 
-Sofern noch nicht vorhanden, erstellst du dir in deinem Contao-Hauptverzeichnis ein neues Verzeichns `contao/dca` mit 
+Sofern noch nicht vorhanden, erstellst du dir in deinem Contao-Hauptverzeichnis ein neues Verzeichnis `contao/dca` mit 
 einer Datei `tl_content.php`:
 
 ```php
@@ -346,7 +346,7 @@ Falls du dich fragen solltest, warum in diesem Kontext wieder eine Erweiterung v
 {{% notice note %}}
 <strong>Vorteil:</strong>  
 Du nutzt drei unterschiedliche Erweiterungen von verschiedenen Autoren z. B. einen »Frontend-Filter«, einen 
-alternativen »Content-Slider« und deine favorisierte »Foto-Gallerie». Je mehr Erweiterungen zum Einsatz kommen, desto 
+alternativen »Content-Slider« und deine favorisierte »Foto-Galerie«. Je mehr Erweiterungen zum Einsatz kommen, desto 
 höher ist möglicherweise dein Aufwand bei kommenden Contao Updates.<br><br>
 Mit Einsatz von »RSCE« beschränkst du diesen Umstand auf eine einzige Erweiterung 
 und du kannst dir und den Redakteuren für alle drei Anforderungen dennoch eine bequeme Bearbeitung innerhalb von Contao 
@@ -365,8 +365,8 @@ Dabei handelt es sich einerseits um eine ».php« Konfigurationsdatei mit Contao
 [DCA Informationen](https://docs.contao.org/dev/reference/dca/) und einer ».html5« [Template-Datei]({{% relref "/layout/templates" %}}) 
 zur Ausgabe. Bei den Dateinamen musst du folgende Konvention berücksichtigen:
 
-Der Name der Template-Datei muss mit »rsce_« beginnen, die Konfigurationsdatei muss den selben Namen wie das Template 
-und zusätzlich das Suffix »_config« beinhalten: Beispielsweise »rsce_my_filter.html5« und »rsce_my_filter_config.php».
+Der Name der Template-Datei muss mit »rsce_« beginnen, die Konfigurationsdatei muss denselben Namen wie das Template 
+und zusätzlich das Suffix »_config« beinhalten: Beispielsweise »rsce_my_filter.html5« und »rsce_my_filter_config.php«.
 
 ```php
 // rsce_my_filter_config.php
@@ -432,7 +432,7 @@ return array(
 </div>
 ```
 
-Hierüber erhältst du ein neues, eigenes Inhaltselement unter der Bezeichnug »Filter-Element» zur Auswahl. Dieses kannst
+Hierüber erhältst du ein neues, eigenes Inhaltselement unter der Bezeichnung »Filter-Element« zur Auswahl. Dieses kannst
 du im Anschluss für die zu filternden Inhalte in Kombination mit den Inhaltselementen vom Typ »HTML« (s. o.) einsetzen. 
 
 {{% notice tip %}}
@@ -444,7 +444,7 @@ und diese statt der bisherigen Inhaltselemente vom Typ »HTML« verwenden.
 {{% notice info %}}
 Die Erweiterung »[MetaModels]({{% relref "/extensions/metamodels" %}})« verfolgt einen ähnlichen Ansatz und konfrontiert dich 
 dabei nicht mit einer direkten Contao »DCA Konfiguration«. Allerdings geht diese Erweiterung weit über die hier 
-erfoderlichen Anforderungen hinaus. Die Lernkurve (s. [Dokumentation](https://metamodels.readthedocs.io/de/latest/)) 
+erforderlichen Anforderungen hinaus. Die Lernkurve (s. [Dokumentation](https://metamodels.readthedocs.io/de/latest/)) 
 ist entsprechend höher.
 {{% /notice %}}
 
