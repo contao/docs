@@ -51,11 +51,11 @@ Datensätze im Bereich »Felder« aufgelistet. Setze hierzu im Modul folgende An
 
 ### Bedingungen
 
-Die Bedingung `disable != 1` filtert das Ergebnis der Abfrage dahin gehend, das nur als «aktiv« deklarierte Mitglieder
+Die Bedingung `disable != 1` filtert das Ergebnis der Abfrage dahin gehend, dass nur als »aktiv« deklarierte Mitglieder
 angezeigt werden (im Sinne von: Keine [deaktivierten]({{% relref "/user-management/members#kontoeinstellungen-1" %}}) Mitglieder). 
 
 Für unsere Vereinsseite könnten wir uns zwei fiktive Mitgliedergruppen vorstellen: »Turnierreiter« und »Vorstand«. 
-Mitgliedergruppen werden in der Datenbanktabelle `tl_member_group` geführt. Wir gehen davon aus, das z. B. die Gruppe
+Mitgliedergruppen werden in der Datenbanktabelle `tl_member_group` geführt. Wir gehen davon aus, dass z. B. die Gruppe
 »Vorstand« hier mit einer »id« von »2« vorliegt. Die Referenz der Gruppenzugehörigkeit eines Mitglieds erfolgt 
 in der Tabelle `tl_member` über den Datensatz `groups`. 
 
@@ -122,7 +122,7 @@ Alternativ könntest du diese auch als [CSS-Asset]({{% relref "/layout/templates
 
 Für die Kartendarstellung benötigen wir je Mitglied die entsprechenden Geo-Koordinaten der Adresse in Form von 
 Breitengrad und Längengrad. Sofern noch nicht vorhanden erstellst du dir in deinem Contao-Hauptverzeichnis ein neues 
-Verzeichns »contao/dca« mit einer Datei »tl_member.php«:
+Verzeichnis »contao/dca« mit einer Datei »tl_member.php«:
 
 ```php
 // contao/dca/tl_member.php
@@ -143,7 +143,7 @@ PaletteManipulator::create()
 ;
 ```
 
-Damit Contao diese Angaben übernimmt musst du im Anschluß über die Konsole oder über den Contao Manager im Bereich 
+Damit Contao diese Angaben übernimmt musst du im Anschluss über die Konsole oder über den Contao Manager im Bereich 
 »Systemwartung« den »Anwendungs-Cache« aktualisieren. 
 
 Aktualisiere dann die Datenbank über den Contao Manager oder über die Konsole:
@@ -218,7 +218,7 @@ Die benötigten Voraussetzungen für eine Kartendarstellung liegen uns damit vor
 
 Die Kartendarstellung erfolgt über [OpenStreetMap](https://www.openstreetmap.org/) und zur Erstellung der Karte benutzen 
 wir das JavaScript-Framework [leaflet.js](https://leafletjs.com/). Über den 
-[leaflet Download](https://github.com/Leaflet/Leaflet/tags) findest du im Anschluß in dem ZIP-Archiv (zur Zeit Version 1.7.1) 
+[leaflet Download](https://github.com/Leaflet/Leaflet/tags) findest du im Anschluss in dem ZIP-Archiv (zur Zeit Version 1.7.1) 
 das Verzeichnis »dist« mit den Dateien »leaflet.js«, »leaflet.css« und »images/marker-icon.png« vor. Basierend auf 
 »leaflet.js« erstellen wir uns eine JavaScript-Datei `myMemberLeafletMap.js` mit folgendem Inhalt:
 
@@ -271,8 +271,8 @@ function createMemberMap(arrMemberData){
 ```
 
 Die Verzeichnisangabe auf das Marker Symbol (s. o.: »myMarkerIconURL«) musst du entsprechend anpassen. Über `mapCssId` 
-wird die CSS-ID für den HTML-Container definiert. Die JavaScript-Funktion erwatet als Argument ein Array mit den 
-entsprechenden Informationen. Diese werden einer Gruppe `memberGroup`, zusammen mit `OpenStreeMap` als Kartenanbieter, 
+wird die CSS-ID für den HTML-Container definiert. Die JavaScript-Funktion erwartet als Argument ein Array mit den 
+entsprechenden Informationen. Diese werden einer Gruppe `memberGroup`, zusammen mit `OpenStreetMap` als Kartenanbieter, 
 zwecks Darstellung der Karte zugeordnet. Kopiere diese Dateien in ein öffentliches Verzeichnis deiner Contao 
 Installation unterhalb von »files«.
 
@@ -351,7 +351,7 @@ Das bisherige Template »list_default_member.html5« ergänzen wir wie folgt:
 Zunächst referenzieren wir die benötigten CSS- und JS-Dateien (s. a.: 
 [CSS- und JavaScript-Assets]({{% relref "/layout/templates/php/template-assets" %}})). Weiterhin definieren wir einen HTML-Container mit der CSS-ID
 `MYMEMBERMAP` zur Kartendarstellung. In der PHP-Schleife erfassen wir über `tmpMemberMapData` u. a. die benötigten 
-Koordinaten und erzeugen im Anschluß hierüber ein JavaScript-Array zwecks Aufruf unserer Funktion `createMemberMap(arrMemberMapData)`.
+Koordinaten und erzeugen im Anschluss hierüber ein JavaScript-Array zwecks Aufruf unserer Funktion `createMemberMap(arrMemberMapData)`.
 
 {{% notice info %}}
 Der HTML-Container zur Kartendarstellung benötigt zwingend eine CSS-Height Angabe. Wir haben diese einfachheitshalber 
@@ -359,7 +359,7 @@ inline gesetzt.
 {{% /notice %}}
 
 {{% notice note %}}
-Mit dem Abruf der Karte wird eine Kommunikation des Browsers und dem OpenStreetMap-Server angestossen. Diese Übermittlung 
+Mit dem Abruf der Karte wird eine Kommunikation zwischen dem Browser und dem OpenStreetMap-Server angestoßen. Diese Übermittlung 
 ist bei der DSGVO oder ePrivacy zu beachten.
 {{% /notice %}}
 
@@ -370,7 +370,7 @@ Die Erstellung und Darstellung der Karte soll erst nach Bestätigung durch den A
 beispielsweise zunächst ein Bild der Karte zusammen mit entsprechenden Informationen anzeigen lassen. Nachdem der Anwender
 diese Einverständniserklärung bestätigt wird die eigentliche Kartendarstellung eingeleitet.
 
-Zunächst ergänzen wir hierzu in unserem Template den HTML-Container mit einer neuen CSS-Klasse »static» zusammen 
+Zunächst ergänzen wir hierzu in unserem Template den HTML-Container mit einer neuen CSS-Klasse »static« zusammen 
 mit entsprechenden CSS-Definitionen:
 
 ```html
@@ -447,6 +447,6 @@ Das Leaflet-Framework kann man mit [Plugins](https://leafletjs.com/) erweitern. 
 - [Leaflet.fullscreen](https://github.com/Leaflet/Leaflet.fullscreen): Erweitert die Karte mit einer FullScreen Ansicht.
 - [Leaflet.TileLayer.Grayscale](https://github.com/Zverik/leaflet-grayscale): Manche Kartenanbieter verfügen über SW/Graustufen 
 Tiles. Mit diesem Plugin kann man bel. Karten in Graustufen anzeigen lassen.
-- [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster): Bei zahlreichern Markern werden hierüber, 
+- [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster): Bei zahlreichen Markern werden hierüber, 
 abhängig vom Zoom-Level, mehrere Marker übersichtlich zusammengefasst 
 und dargestellt.
