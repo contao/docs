@@ -21,7 +21,7 @@ grundsätzlich deine eigene Seitenstruktur, inkl. Erweiterungen und Layout, bei 
 
 Über den »[Theme-Manager]({{% relref "/layout/theme-manager" %}})« im Backend kannst du vorhandene Themes als `.cto` Datei 
 [exportieren und importieren]({{% relref "/layout/theme-manager/manage-themes" %}}). Diese exportierte `.cto` ist so aber nicht für die Nutzung im Contao Manager
-geeignet! Es erfordert hierzu weiterer Angaben. 
+geeignet! Es erfordert hierzu weitere Angaben. 
 
 
 ## Theme Struktur für den Manager
@@ -44,15 +44,15 @@ du auch zusätzlich deine »config/config.yaml«, mit Einstellungen, wie z. B. `
 
 ### Assets und die »theme.xml«
 
-Diese Daten deiner bestehenden Installation erhälst du über den »[Theme-Manager]({{% relref "/layout/theme-manager" %}})« im Backend. Die exportierte
-»`.cto`« Datei ist eigentlich ein »`.zip`« Archiv. Daher kannst du die Datei entsprechend umbenennen und entpacken. Im Anschluß
+Diese Daten deiner bestehenden Installation erhältst du über den »[Theme-Manager]({{% relref "/layout/theme-manager" %}})« im Backend. Die exportierte
+»`.cto`« Datei ist eigentlich ein »`.zip`« Archiv. Daher kannst du die Datei entsprechend umbenennen und entpacken. Im Anschluss
 findest du hier die Verzeichnisse »files«, »templates« und die Datei »theme.xml«.
 
 
 ### SQL-Dump
 
 Den aktuellen SQL-Dump deiner Theme-Installation musst du über den [Backup-Befehl]({{% relref "/cli/db-backups" %}}) auf der Konsole oder
-über den [Contao Manger]({{% relref "/installation/contao-manager" %}}) (`Systemwartung - Datenbank-Migrationen und -Backups`) erstellen. Ein 
+über den [Contao Manager]({{% relref "/installation/contao-manager" %}}) (`Systemwartung - Datenbank-Migrationen und -Backups`) erstellen. Ein 
 normaler PHPMyAdmin Export wäre z. B. nicht ausreichend. Das Verzeichnis »var/backups« mit deinem aktuellen SQL-Dump kopierst du anschließend 
 in das obige, entpackte Verzeichnis. In diesem Verzeichnis darf dabei nur ein einziger SQL-Dump vorliegen. 
 
