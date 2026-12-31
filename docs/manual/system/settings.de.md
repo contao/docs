@@ -32,6 +32,11 @@ Kevin Jones [kevin.jones@example.com]
 [PHP-Funktion date](https://www.php.net/manual/de/function.date.php) eingegeben werden. Contao verarbeitet im Backend 
 ausschließlich numerische Formate, also die Buchstaben j, d, m, n, y, Y, g, G, h, H, i und s.
 
+{{% notice warning %}}
+Das Datumsformat muss maschinenlesbar sein, damit Contao jedes Datum eindeutig erkennen kann. Verwende z. B. nicht
+`d.m.`, da hier die Jahreszahl fehlt. Verwende stattdessen `d.m.Y`.
+{{% /notice %}}
+
 Hier sind einige Beispiele gültiger Datums- und Zeitangaben:
 
 | Angaben  | Erklärung                                                     |
@@ -39,10 +44,15 @@ Hier sind einige Beispiele gültiger Datums- und Zeitangaben:
 | Y-m-d    | JJJJ-MM-TT, international ISO-8601, z. B. `2005-01-28`        |
 | m/d/Y    | MM/TT/JJJJ, Englisches Format, z. B. `01/28/2005`             |
 | d.m.Y    | TT.MM.JJJJ, Deutsches Format, z. B. `28.01.2005`              |
-| y-n-j    | JJ-M-T, ohne führende Nullen, z. B. `05-1-28`                 |
 | Ymd      | JJJJMMTT, Zeitstempel, z. B. `20050128`                       |
 | H:i:s    | 24 Stunden, Minuten und Sekunden, z. B. `20:36:59`            |
 | g:i      | 12 Stunden ohne führende Nullen sowie Minuten, z. B. `8:36`   |
+
+{{% notice tip %}}
+Wenn du nur die Datumsanzeige im Frontend ändern möchtest, lass diese Einstellungen unverändert. Ändere das
+**Datumsformat** stattdessen auf der Website-Startseite unter
+[Globale Einstellungen]({{% relref "/site-structure/pages-as-central-elements/website-root#globale-einstellungen" %}}).
+{{% /notice %}}
 
 **Zeitzone:** Die Zeitzone solltest du unbedingt vor dem Erstellen deiner Webseite einstellen, da Contao alle 
 Zeitangaben als [Unix-Zeitstempel](https://www.php.net/time) speichert und Contao diese Zeitstempel bei einer Änderung 
