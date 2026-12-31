@@ -31,7 +31,7 @@ DDEV ist für alle Plattformen verfügbar, für die Installation deiner Plattfor
 
 {{% notice tip %}}
 Die [Contao Demo Webseite](https://demo.contao.org/) wird für die aktuell unterstützten Contao-Versionen gepflegt und kann [optional 
-installiert](https://github.com/contao/contao-demo) werden. Über den Contao Manager kannst du dazu, bei einer Erstinstalltion, einfach diese
+installiert](https://github.com/contao/contao-demo) werden. Über den Contao Manager kannst du dazu, bei einer Erstinstallation, einfach diese
 Option auswählen.
 {{% /notice %}}
 
@@ -216,7 +216,7 @@ services:
 
 Starte den Container mit `ddev restart` neu.
 
-Jetzt kannst du die im angegbenen Ordner abgelegten Bundles wie gewohnt als pfad-repository in deiner **composer.json** verwenden.
+Jetzt kannst du die im angegebenen Ordner abgelegten Bundles wie gewohnt als pfad-repository in deiner **composer.json** verwenden.
 ```
 "repositories": [
   {
