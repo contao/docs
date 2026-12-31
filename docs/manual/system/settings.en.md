@@ -30,9 +30,10 @@ Kevin Jones [kevin.jones@example.com]
 [date](https://www.php.net/manual/de/function.date.php) function. Contao processes only numeric formats in the backend, 
 i.e. the letters j, d, m, n, y, Y, g, G, h, H, i and s.
 
-{{% notice warning %}}
-The date format must be machine-readable so that Contao can identify each date unambiguously. For example, do not
-use `d.m.` because it omits the year. Use `d.m.Y` instead.
+{{% notice "warning" %}}
+Contao also uses this format for dates you enter in the back end. The format must therefore be machine-readable
+so that Contao can identify each date unambiguously. For example, do not use `d.m.` because it omits the year.
+Use `d.m.Y` instead.
 {{% /notice %}}
 
 Here are some examples of valid date and time specifications:
@@ -46,7 +47,7 @@ Here are some examples of valid date and time specifications:
 | H:i:s | 24 hours, minutes and seconds, e.g. `20:36:59` |
 | g:i | 12 hours without leading zeros and minutes, e.g. `8:36` |
 
-{{% notice tip %}}
+{{% notice "tip" %}}
 If you only want to change how dates appear in the front end, leave these settings unchanged. On your website's
 root page, set the **Date format** under
 [Global settings]({{% relref "/site-structure/pages-as-central-elements/website-root#global-settings" %}}).
